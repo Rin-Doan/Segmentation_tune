@@ -21,7 +21,8 @@ Idea
     - segmentation head: P(voxel is part of vertebra i)
     - position head: a heatmap of the NEXT vertebra's centroid; its soft-argmax gives C_{i+1}^pred (= C_i + dC_i)
 
-  Inference, per scan:
+  Inference, per scan (the chain runs on the volume padded with CHAIN_PAD air voxels on every side, so a window is
+  never pushed inside the scan at its border: outside the scan is air, as in training):
     0. TotalSegmentator -> 27-class probabilities; start C_1 = centroid of the most superior piece it found (any level,
        >= MIN_VERT_VOX voxels; the next pieces are tried if no vertebra is found there)
     for i = 1, 2, ...:
@@ -165,6 +166,7 @@ MIN_VERT_VOX = 300              # 1.5 mm voxels (~1 cm3): smaller = no vertebra 
 MAX_VERTEBRAE = 30
 START_TRIES = 3
 ALPHA = 0.5                     # C_{i+1} = ALPHA * provisional-mask centroid + (1 - ALPHA) * predicted centroid
+CHAIN_PAD = PATCH // 2          # air voxels around the volume for the chain: windows stay centred on the query
 COVER_FRAC = 0.1                # a TotalSegmentator piece touched by the chain more than this is decided by the chain
 
 # Evaluation
@@ -654,8 +656,10 @@ def vertebra_pass(model, ctp, point, prev_full):
     return sl, torch.sigmoid(seg.float())[0], soft_argmax(pos.float())[0] + off
 
 
-def follow(model, ctp, start):
-    """The chain from `start` downwards. -> (vertebrae [{sl, centroid}], owner map (-1 = none), P of the owner)."""
+def follow(model, ctp, start, lo, hi):
+    """The chain from `start` downwards in volume ctp (the scan padded with air); lo, hi: first and last voxel of the scan
+    in it (a next centroid outside them ends the chain). -> (vertebrae [{sl, centroid}], owner map (-1 = none), P of the
+    owner)."""
     pshape = ctp.shape
     dev = ctp.device
     owner = torch.full(pshape, -1, dtype=torch.int16, device=dev)
@@ -677,7 +681,7 @@ def follow(model, ctp, start):
         chain.append({'sl': sl, 'centroid': torch.nonzero(m).float().mean(0) + off})
         prev = torch.zeros_like(prev)
         prev[sl] = m
-        if bool(((nxt < 0) | (nxt > torch.tensor(pshape, device=dev) - 1)).any()):
+        if bool(((nxt < lo) | (nxt > hi)).any()):
             break
         sl2, q2, _ = vertebra_pass(model, ctp, nxt, prev)          # provisional mask of the next vertebra
         m2 = (q2 >= 0.5) & ~prev[sl2]
@@ -755,10 +759,17 @@ def predict(model, ct):
     ctp = F.pad(ct.float(), (lo[2], pad[2] - lo[2], lo[1], pad[1] - lo[1], lo[0], pad[0] - lo[0]), value=AIR)
     p_ts = ts_probs(model, ctp)
     chain, owner, best = [], None, None
+    m = CHAIN_PAD                                                  # the chain sees air around the scan, as in training
+    ctq = F.pad(ctp, (m,) * 6, value=AIR)
+    first = torch.full((3,), float(m), device=ctp.device)          # the scan inside ctq: first .. last voxel
+    last = first + torch.tensor(ctp.shape, dtype=torch.float32, device=ctp.device) - 1
     for start in start_points(p_ts)[:START_TRIES]:
-        chain, owner, best = follow(model, ctp, start)
+        chain, owner, best = follow(model, ctq, np.asarray(start) + m, first, last)
         if chain:
             break
+    if chain:
+        inner = tuple(slice(m, m + n) for n in ctp.shape)
+        owner, best = owner[inner], best[inner]
     outs = {'zero_shot': top_first(p_ts)}
     if chain:
         outs['chain'] = chain_instances(owner, best, len(chain))
@@ -1090,7 +1101,7 @@ def run_config(args, n_train, n_val):
             'P_ROTATE', 'MAX_ROTATE_DEG', 'P_SCALE', 'SCALE_RANGE', 'P_MIRROR', 'P_OFFCENTRE', 'MAX_OFFCENTRE',
             'JITTER_MM', 'BIG_JITTER_MM', 'P_BIG_JITTER', 'P_NO_PREV', 'P_DILATE', 'P_ERODE', 'P_CUT', 'P_CUT_TOP',
             'P_CLAMP_CUT', 'P_NO_PREV_CUT', 'HEAT_SIGMA_MM', 'MAX_DIST_MM', 'NEXT_SIGMA_MM', 'MIN_VERT_VOX',
-            'MAX_VERTEBRAE', 'START_TRIES', 'ALPHA', 'COVER_FRAC', 'FAIL_DICE', 'TS_SPACING', 'PATCH', 'SEED']
+            'MAX_VERTEBRAE', 'START_TRIES', 'ALPHA', 'COVER_FRAC', 'CHAIN_PAD', 'FAIL_DICE', 'TS_SPACING', 'PATCH', 'SEED']
     g = globals()
     return {**{k.lower(): g[k] for k in keys}, 'cut_eval': list(CUT_EVAL), 'labels': 'class-agnostic, 1 = top',
             'ts_model': TS_MODEL.split('/')[0], 'machine': 'spark' if args.spark else 'cluster',
