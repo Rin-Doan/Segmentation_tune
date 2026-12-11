@@ -184,7 +184,9 @@ def cache_study(job):
     seg = resample_data_or_seg_to_shape(seg[None], new_shape, is_seg=True, order=1, **spacing)[0]
     ct = (np.clip(ct, *CT_CLIP) - CT_MEAN) / CT_STD
     lab = np.where(seg > 0, N_CLASSES - seg, 0).astype(np.uint8)
-    tmp = out[:-4] + '.tmp.npz'
+    # A private temporary name: combine.py and finetune.py build this same cache, and
+    # os.replace of a shared *.tmp.npz deletes the file the other writer still needs.
+    tmp = f'{out[:-4]}.tmp.{os.getpid()}.npz'
     np.savez(tmp, ct=ct.astype(np.float16), lab=lab, shape=np.array(shape))
     os.replace(tmp, out)
     return study
