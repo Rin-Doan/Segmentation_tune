@@ -54,7 +54,7 @@ SPARK_OUT = '/home/rindoan/Documents/PhD/Data/Verse'
 # Paths on the cluster, used with -c / --cluster (edit to where VerSe is unzipped there).
 CLUSTER_DATA = '/vast/s222440401'
 CLUSTER_VERSE = os.path.join(CLUSTER_DATA, 'VerSe')
-CLUSTER_OUT = os.path.join(CLUSTER_DATA, 'Verse')
+CLUSTER_OUT = os.path.join(CLUSTER_DATA, 'Verse_validation')
 
 WORKERS = 4          # scans processed in parallel at most
 MEM_BUDGET_GB = 48   # estimated RAM of the scans running at the same time
