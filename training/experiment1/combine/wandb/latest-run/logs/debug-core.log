@@ -1,0 +1,6 @@
+{"time":"2026-12-11T01:11:08.669784196+11:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmp2oye4qfq/port-400055.txt","pid":400055,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-12-11T01:11:08.670468737+11:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-400055-400135-1419710550/socket","Net":"unix"}}
+{"time":"2026-12-11T01:11:08.670564993+11:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":400055}
+{"time":"2026-12-11T01:11:08.860984332+11:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-12-11T01:11:09.620723599+11:00","level":"INFO","msg":"handleInformInit: received","streamId":"jqy7ry2v","id":"1(@)"}
+{"time":"2026-12-11T01:11:09.632414687+11:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"jqy7ry2v","id":"1(@)"}

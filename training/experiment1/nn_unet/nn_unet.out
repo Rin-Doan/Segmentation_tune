@@ -1,0 +1,168 @@
+69 train / 18 val studies, out /vast/s222440401/segmentation/experiment1/nnunet
+wandb disabled: UsageError('No API key configured. Use `wandb login` to log in.')
+trainable parameters 31.2 M (whole nnU-Net, from scratch), 100 epochs x 250 iterations, 4 windows each, top cut in 50%
+epoch 1/100  loss 1.2027 (ce 0.2226 dice 0.9768)  train Dice 0.004  154 s
+epoch 2/100  loss 0.9941 (ce 0.0646 dice 0.9509)  train Dice 0.022  143 s
+epoch 3/100  loss 0.9207 (ce 0.0502 dice 0.9164)  train Dice 0.056  143 s
+epoch 4/100  loss 0.8232 (ce 0.0459 dice 0.8543)  train Dice 0.157  143 s
+epoch 5/100  loss 0.7235 (ce 0.0536 dice 0.7363)  train Dice 0.298  143 s
+epoch 6/100  loss 0.5999 (ce 0.0522 dice 0.5739)  train Dice 0.447  143 s
+epoch 7/100  loss 0.5647 (ce 0.0522 dice 0.5162)  train Dice 0.505  144 s
+epoch 8/100  loss 0.5364 (ce 0.0483 dice 0.4860)  train Dice 0.530  143 s
+epoch 9/100  loss 0.4779 (ce 0.0432 dice 0.4254)  train Dice 0.585  143 s
+epoch 10/100  loss 0.4497 (ce 0.0408 dice 0.4009)  train Dice 0.615  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.8150 nnunet_raw 0.8302  cut: zero_shot 0.9295 nnunet 0.4525 nnunet_raw 0.4432  143 s
+epoch 11/100  loss 0.4344 (ce 0.0422 dice 0.3831)  train Dice 0.633  143 s
+epoch 12/100  loss 0.4088 (ce 0.0412 dice 0.3599)  train Dice 0.655  143 s
+epoch 13/100  loss 0.3804 (ce 0.0376 dice 0.3354)  train Dice 0.678  143 s
+epoch 14/100  loss 0.3920 (ce 0.0382 dice 0.3484)  train Dice 0.665  143 s
+epoch 15/100  loss 0.3506 (ce 0.0345 dice 0.3098)  train Dice 0.702  143 s
+epoch 16/100  loss 0.3534 (ce 0.0319 dice 0.3153)  train Dice 0.697  143 s
+epoch 17/100  loss 0.3862 (ce 0.0390 dice 0.3418)  train Dice 0.669  143 s
+epoch 18/100  loss 0.3779 (ce 0.0363 dice 0.3377)  train Dice 0.675  143 s
+epoch 19/100  loss 0.3686 (ce 0.0360 dice 0.3287)  train Dice 0.683  143 s
+epoch 20/100  loss 0.3513 (ce 0.0357 dice 0.3104)  train Dice 0.701  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.8832 nnunet_raw 0.8832  cut: zero_shot 0.9295 nnunet 0.6320 nnunet_raw 0.6313  143 s
+epoch 21/100  loss 0.3609 (ce 0.0343 dice 0.3197)  train Dice 0.692  143 s
+epoch 22/100  loss 0.3587 (ce 0.0335 dice 0.3215)  train Dice 0.689  143 s
+epoch 23/100  loss 0.3620 (ce 0.0340 dice 0.3223)  train Dice 0.689  143 s
+epoch 24/100  loss 0.3421 (ce 0.0316 dice 0.3049)  train Dice 0.706  143 s
+epoch 25/100  loss 0.3531 (ce 0.0350 dice 0.3116)  train Dice 0.698  143 s
+epoch 26/100  loss 0.3209 (ce 0.0299 dice 0.2839)  train Dice 0.727  143 s
+epoch 27/100  loss 0.3177 (ce 0.0309 dice 0.2801)  train Dice 0.729  143 s
+epoch 28/100  loss 0.3186 (ce 0.0290 dice 0.2816)  train Dice 0.728  143 s
+epoch 29/100  loss 0.3159 (ce 0.0313 dice 0.2763)  train Dice 0.734  143 s
+epoch 30/100  loss 0.3513 (ce 0.0326 dice 0.3133)  train Dice 0.697  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9055 nnunet_raw 0.9055  cut: zero_shot 0.9295 nnunet 0.4944 nnunet_raw 0.4975  143 s
+epoch 31/100  loss 0.3293 (ce 0.0308 dice 0.2929)  train Dice 0.717  143 s
+epoch 32/100  loss 0.2977 (ce 0.0285 dice 0.2628)  train Dice 0.746  143 s
+epoch 33/100  loss 0.3175 (ce 0.0293 dice 0.2816)  train Dice 0.728  143 s
+epoch 34/100  loss 0.3094 (ce 0.0301 dice 0.2724)  train Dice 0.736  143 s
+epoch 35/100  loss 0.2755 (ce 0.0262 dice 0.2430)  train Dice 0.766  143 s
+epoch 36/100  loss 0.2735 (ce 0.0258 dice 0.2401)  train Dice 0.769  143 s
+epoch 37/100  loss 0.3144 (ce 0.0313 dice 0.2773)  train Dice 0.731  143 s
+epoch 38/100  loss 0.3007 (ce 0.0280 dice 0.2666)  train Dice 0.743  143 s
+epoch 39/100  loss 0.2856 (ce 0.0273 dice 0.2521)  train Dice 0.757  143 s
+epoch 40/100  loss 0.3041 (ce 0.0282 dice 0.2703)  train Dice 0.738  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9160 nnunet_raw 0.9160  cut: zero_shot 0.9295 nnunet 0.7809 nnunet_raw 0.6307  143 s
+epoch 41/100  loss 0.2905 (ce 0.0275 dice 0.2569)  train Dice 0.751  143 s
+epoch 42/100  loss 0.2953 (ce 0.0278 dice 0.2618)  train Dice 0.747  143 s
+epoch 43/100  loss 0.2857 (ce 0.0276 dice 0.2515)  train Dice 0.757  143 s
+epoch 44/100  loss 0.2753 (ce 0.0265 dice 0.2426)  train Dice 0.765  143 s
+epoch 45/100  loss 0.2682 (ce 0.0256 dice 0.2367)  train Dice 0.772  143 s
+epoch 46/100  loss 0.2673 (ce 0.0255 dice 0.2351)  train Dice 0.772  143 s
+epoch 47/100  loss 0.2969 (ce 0.0278 dice 0.2627)  train Dice 0.745  143 s
+epoch 48/100  loss 0.2772 (ce 0.0255 dice 0.2467)  train Dice 0.762  143 s
+epoch 49/100  loss 0.2862 (ce 0.0256 dice 0.2552)  train Dice 0.752  143 s
+epoch 50/100  loss 0.2640 (ce 0.0239 dice 0.2335)  train Dice 0.775  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9246 nnunet_raw 0.9246  cut: zero_shot 0.9295 nnunet 0.7221 nnunet_raw 0.6286  143 s
+epoch 51/100  loss 0.2883 (ce 0.0272 dice 0.2560)  train Dice 0.752  143 s
+epoch 52/100  loss 0.2909 (ce 0.0269 dice 0.2585)  train Dice 0.749  143 s
+epoch 53/100  loss 0.2883 (ce 0.0264 dice 0.2573)  train Dice 0.751  143 s
+epoch 54/100  loss 0.2523 (ce 0.0232 dice 0.2228)  train Dice 0.784  143 s
+epoch 55/100  loss 0.2508 (ce 0.0245 dice 0.2202)  train Dice 0.787  143 s
+epoch 56/100  loss 0.2905 (ce 0.0260 dice 0.2583)  train Dice 0.750  143 s
+epoch 57/100  loss 0.2760 (ce 0.0257 dice 0.2440)  train Dice 0.764  143 s
+epoch 58/100  loss 0.2591 (ce 0.0251 dice 0.2278)  train Dice 0.780  143 s
+epoch 59/100  loss 0.2833 (ce 0.0267 dice 0.2508)  train Dice 0.757  143 s
+epoch 60/100  loss 0.2512 (ce 0.0237 dice 0.2225)  train Dice 0.785  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9267 nnunet_raw 0.9267  cut: zero_shot 0.9295 nnunet 0.7380 nnunet_raw 0.7455  143 s
+epoch 61/100  loss 0.2440 (ce 0.0236 dice 0.2152)  train Dice 0.792  143 s
+epoch 62/100  loss 0.2798 (ce 0.0260 dice 0.2483)  train Dice 0.760  143 s
+epoch 63/100  loss 0.2714 (ce 0.0251 dice 0.2406)  train Dice 0.767  143 s
+epoch 64/100  loss 0.2449 (ce 0.0238 dice 0.2149)  train Dice 0.792  143 s
+epoch 65/100  loss 0.2545 (ce 0.0244 dice 0.2252)  train Dice 0.782  143 s
+epoch 66/100  loss 0.2484 (ce 0.0232 dice 0.2192)  train Dice 0.788  143 s
+epoch 67/100  loss 0.2667 (ce 0.0245 dice 0.2372)  train Dice 0.771  143 s
+epoch 68/100  loss 0.2693 (ce 0.0249 dice 0.2396)  train Dice 0.768  143 s
+epoch 69/100  loss 0.2776 (ce 0.0264 dice 0.2461)  train Dice 0.761  143 s
+epoch 70/100  loss 0.2574 (ce 0.0254 dice 0.2262)  train Dice 0.782  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9239 nnunet_raw 0.9239  cut: zero_shot 0.9295 nnunet 0.8442 nnunet_raw 0.8442  143 s
+epoch 71/100  loss 0.2567 (ce 0.0245 dice 0.2274)  train Dice 0.779  143 s
+epoch 72/100  loss 0.2482 (ce 0.0234 dice 0.2193)  train Dice 0.788  143 s
+epoch 73/100  loss 0.2455 (ce 0.0238 dice 0.2163)  train Dice 0.791  143 s
+epoch 74/100  loss 0.2580 (ce 0.0242 dice 0.2291)  train Dice 0.778  143 s
+epoch 75/100  loss 0.2415 (ce 0.0219 dice 0.2150)  train Dice 0.792  143 s
+epoch 76/100  loss 0.2690 (ce 0.0254 dice 0.2388)  train Dice 0.768  143 s
+epoch 77/100  loss 0.2530 (ce 0.0229 dice 0.2246)  train Dice 0.782  143 s
+epoch 78/100  loss 0.2681 (ce 0.0240 dice 0.2396)  train Dice 0.768  143 s
+epoch 79/100  loss 0.2371 (ce 0.0213 dice 0.2109)  train Dice 0.796  143 s
+epoch 80/100  loss 0.2492 (ce 0.0231 dice 0.2208)  train Dice 0.786  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9301 nnunet_raw 0.9302  cut: zero_shot 0.9295 nnunet 0.8622 nnunet_raw 0.8109  143 s
+epoch 81/100  loss 0.2537 (ce 0.0237 dice 0.2251)  train Dice 0.782  143 s
+epoch 82/100  loss 0.2439 (ce 0.0227 dice 0.2167)  train Dice 0.790  143 s
+epoch 83/100  loss 0.2422 (ce 0.0232 dice 0.2143)  train Dice 0.792  143 s
+epoch 84/100  loss 0.2320 (ce 0.0224 dice 0.2046)  train Dice 0.802  143 s
+epoch 85/100  loss 0.2436 (ce 0.0223 dice 0.2168)  train Dice 0.790  143 s
+epoch 86/100  loss 0.2340 (ce 0.0211 dice 0.2079)  train Dice 0.799  143 s
+epoch 87/100  loss 0.2350 (ce 0.0216 dice 0.2084)  train Dice 0.798  143 s
+epoch 88/100  loss 0.2194 (ce 0.0204 dice 0.1937)  train Dice 0.813  143 s
+epoch 89/100  loss 0.2394 (ce 0.0214 dice 0.2131)  train Dice 0.793  143 s
+epoch 90/100  loss 0.2159 (ce 0.0204 dice 0.1908)  train Dice 0.815  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9315 nnunet_raw 0.9315  cut: zero_shot 0.9295 nnunet 0.8426 nnunet_raw 0.7911  143 s
+epoch 91/100  loss 0.2522 (ce 0.0235 dice 0.2241)  train Dice 0.782  143 s
+epoch 92/100  loss 0.2334 (ce 0.0204 dice 0.2080)  train Dice 0.799  143 s
+epoch 93/100  loss 0.2416 (ce 0.0224 dice 0.2146)  train Dice 0.792  143 s
+epoch 94/100  loss 0.2276 (ce 0.0205 dice 0.2024)  train Dice 0.804  143 s
+epoch 95/100  loss 0.2251 (ce 0.0216 dice 0.1986)  train Dice 0.807  143 s
+epoch 96/100  loss 0.2176 (ce 0.0202 dice 0.1920)  train Dice 0.814  143 s
+epoch 97/100  loss 0.2263 (ce 0.0216 dice 0.2004)  train Dice 0.806  143 s
+epoch 98/100  loss 0.2280 (ce 0.0208 dice 0.2021)  train Dice 0.804  143 s
+epoch 99/100  loss 0.2394 (ce 0.0223 dice 0.2130)  train Dice 0.793  143 s
+epoch 100/100  loss 0.2412 (ce 0.0217 dice 0.2156)  train Dice 0.791  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9324 nnunet_raw 0.9324  cut: zero_shot 0.9295 nnunet 0.8246 nnunet_raw 0.7738  143 s
+evaluating on 18 val studies (0.7 mm), full scans + cuts 1..7
+  [1/18] 1.2.826.0.1.3680043.10633  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.924/0 cut 0.929  nnunet 0.923/0 cut 0.815  nnunet_raw 0.923/0 cut 0.815  (9 s)
+  [2/18] 1.2.826.0.1.3680043.12281  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.660  nnunet 0.934/0 cut 0.800  nnunet_raw 0.935/0 cut 0.800  (6 s)
+  [3/18] 1.2.826.0.1.3680043.15206  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.915/2 cut 0.910  nnunet 0.919/0 cut 0.894  nnunet_raw 0.919/0 cut 0.893  (10 s)
+  [4/18] 1.2.826.0.1.3680043.1573  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.931  nnunet 0.935/0 cut 0.786  nnunet_raw 0.935/0 cut 0.780  (13 s)
+  [5/18] 1.2.826.0.1.3680043.1868  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.920/1 cut 0.915  nnunet 0.926/0 cut 0.889  nnunet_raw 0.926/0 cut 0.757  (5 s)
+  [6/18] 1.2.826.0.1.3680043.19021  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.935/0 cut 0.938  nnunet 0.942/0 cut 0.753  nnunet_raw 0.942/0 cut 0.753  (21 s)
+  [7/18] 1.2.826.0.1.3680043.20647  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.911/2 cut 0.902  nnunet 0.917/0 cut 0.840  nnunet_raw 0.917/0 cut 0.840  (5 s)
+  [8/18] 1.2.826.0.1.3680043.24606  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.923/1 cut 0.930  nnunet 0.929/1 cut 0.930  nnunet_raw 0.929/1 cut 0.930  (28 s)
+  [9/18] 1.2.826.0.1.3680043.29425  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.921/0 cut 0.917  nnunet 0.929/0 cut 0.901  nnunet_raw 0.929/0 cut 0.766  (18 s)
+  [10/18] 1.2.826.0.1.3680043.32434  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.934/0 cut 0.939  nnunet 0.933/0 cut 0.914  nnunet_raw 0.933/0 cut 0.914  (33 s)
+  [11/18] 1.2.826.0.1.3680043.32436  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.902/4 cut 0.765  nnunet 0.819/5 cut 0.644  nnunet_raw 0.819/5 cut 0.647  (10 s)
+  [12/18] 1.2.826.0.1.3680043.32658  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.770  nnunet 0.936/0 cut 0.827  nnunet_raw 0.936/0 cut 0.827  (8 s)
+  [13/18] 1.2.826.0.1.3680043.3376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.804  nnunet 0.933/0 cut 0.804  nnunet_raw 0.933/0 cut 0.671  (29 s)
+  [14/18] 1.2.826.0.1.3680043.5783  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.909/4 cut 0.913  nnunet 0.913/3 cut 0.766  nnunet_raw 0.913/3 cut 0.766  (20 s)
+  [15/18] 1.2.826.0.1.3680043.6376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.925/0 cut 0.922  nnunet 0.930/0 cut 0.796  nnunet_raw 0.930/0 cut 0.796  (8 s)
+  [16/18] 1.2.826.0.1.3680043.780  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.780  nnunet 0.931/0 cut 0.908  nnunet_raw 0.931/0 cut 0.773  (8 s)
+  [17/18] 1.2.826.0.1.3680043.8574  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.929  nnunet 0.928/0 cut 0.917  nnunet_raw 0.928/0 cut 0.917  (13 s)
+  [18/18] 1.2.826.0.1.3680043.8744  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.917/1 cut 0.777  nnunet 0.920/0 cut 0.579  nnunet_raw 0.920/0 cut 0.579  (5 s)
+# Experiment 1: nnU-Net from scratch, class-agnostic labels
+
+18 val studies at 0.7 mm. Class-agnostic labels (1 = top vertebra). full = whole scans; cut = the same scans ending halfway between vertebra j and j+1 (j = 1..7, C1/C2 .. C7/T1), 126 scans. nnunet = renumbered by centroid from the top, nnunet_raw = the network's own numbering; zero_shot = TotalSegmentator (reference). Failing vertebra = Dice < 0.9; ordered = vertebra k vs vertebra k; matched = best one-to-one match (shape only); shifted = found but numbered wrongly; sliver_dropped = scans scored without a top vertebra that is < 25% visible.
+
+## full scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output                                                                                                                      
+zero_shot      18        0.9228        0.9228   0.9172     1.0       15             15        0            8               0
+nnunet         18        0.9220        0.9220   0.9315     1.0        9              9        0            3               0
+nnunet_raw     18        0.9221        0.9221   0.9314     1.0        9              9        0            4               0
+```
+
+- nnunet vs zero_shot (full): ordered Dice -0.0008, better in 15, worse in 3 of 18 scans
+- nnunet_raw vs zero_shot (full): ordered Dice -0.0008, better in 15, worse in 3 of 18 scans
+- nnunet vs nnunet_raw (full): ordered Dice -0.0000, better in 0, worse in 1 of 18 scans
+
+## cut scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output                                                                                                                      
+zero_shot     126        0.8683        0.9042   0.8932  0.9524      122            110       26           60              47
+nnunet        126        0.8202        0.8698   0.9254  0.9048      281            258       64           35              44
+nnunet_raw    126        0.7904        0.8699   0.9252  0.8651      297            258       83           52              43
+```
+
+- nnunet vs zero_shot (cut): ordered Dice -0.0481, better in 58, worse in 67 of 126 scans
+- nnunet_raw vs zero_shot (cut): ordered Dice -0.0780, better in 54, worse in 71 of 126 scans
+- nnunet vs nnunet_raw (cut): ordered Dice +0.0298, better in 12, worse in 7 of 126 scans
+
+## Ordered Dice per cut (0 = full scan)
+
+```
+output  zero_shot  nnunet  nnunet_raw
+cut                                  
+0          0.9228  0.9220      0.9221
+1          0.9225  0.7617      0.7593
+2          0.9182  0.7243      0.6725
+3          0.9209  0.8399      0.8399
+4          0.8173  0.7402      0.7411
+5          0.8688  0.8511      0.7999
+6          0.8641  0.9137      0.8616
+7          0.7664  0.9102      0.8581
+```

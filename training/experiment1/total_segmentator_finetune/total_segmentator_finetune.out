@@ -1,0 +1,168 @@
+69 train / 18 val studies, out /vast/s222440401/segmentation/experiment1/ts_finetune
+wandb disabled: UsageError('No API key configured. Use `wandb login` to log in.')
+trainable parameters 17.2 M (decoder; encoder frozen), 100 epochs x 250 iterations, 4 windows each, top cut in 50%
+epoch 1/100  loss 0.4230 (ce 0.0437 dice 0.3793)  train Dice 0.634  122 s
+epoch 2/100  loss 0.4103 (ce 0.0381 dice 0.3722)  train Dice 0.641  110 s
+epoch 3/100  loss 0.3664 (ce 0.0350 dice 0.3315)  train Dice 0.679  110 s
+epoch 4/100  loss 0.3932 (ce 0.0349 dice 0.3583)  train Dice 0.653  110 s
+epoch 5/100  loss 0.3590 (ce 0.0324 dice 0.3265)  train Dice 0.683  110 s
+epoch 6/100  loss 0.3150 (ce 0.0290 dice 0.2860)  train Dice 0.723  110 s
+epoch 7/100  loss 0.3467 (ce 0.0306 dice 0.3161)  train Dice 0.693  110 s
+epoch 8/100  loss 0.3430 (ce 0.0304 dice 0.3126)  train Dice 0.697  110 s
+epoch 9/100  loss 0.3137 (ce 0.0292 dice 0.2845)  train Dice 0.725  110 s
+epoch 10/100  loss 0.3197 (ce 0.0285 dice 0.2912)  train Dice 0.717  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9349 finetune_raw 0.9349  cut: zero_shot 0.9295 finetune 0.5058 finetune_raw 0.5058  110 s
+epoch 11/100  loss 0.3140 (ce 0.0278 dice 0.2862)  train Dice 0.722  110 s
+epoch 12/100  loss 0.3103 (ce 0.0279 dice 0.2824)  train Dice 0.726  110 s
+epoch 13/100  loss 0.2966 (ce 0.0268 dice 0.2698)  train Dice 0.738  110 s
+epoch 14/100  loss 0.3183 (ce 0.0282 dice 0.2901)  train Dice 0.718  110 s
+epoch 15/100  loss 0.2686 (ce 0.0249 dice 0.2437)  train Dice 0.764  110 s
+epoch 16/100  loss 0.2784 (ce 0.0234 dice 0.2550)  train Dice 0.753  110 s
+epoch 17/100  loss 0.3181 (ce 0.0289 dice 0.2891)  train Dice 0.719  110 s
+epoch 18/100  loss 0.3231 (ce 0.0285 dice 0.2946)  train Dice 0.713  110 s
+epoch 19/100  loss 0.3096 (ce 0.0278 dice 0.2818)  train Dice 0.727  110 s
+epoch 20/100  loss 0.2951 (ce 0.0275 dice 0.2675)  train Dice 0.740  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9361 finetune_raw 0.9361  cut: zero_shot 0.9295 finetune 0.4412 finetune_raw 0.4435  110 s
+epoch 21/100  loss 0.2990 (ce 0.0264 dice 0.2725)  train Dice 0.735  110 s
+epoch 22/100  loss 0.2967 (ce 0.0255 dice 0.2712)  train Dice 0.736  110 s
+epoch 23/100  loss 0.3119 (ce 0.0259 dice 0.2860)  train Dice 0.722  110 s
+epoch 24/100  loss 0.2955 (ce 0.0252 dice 0.2703)  train Dice 0.737  110 s
+epoch 25/100  loss 0.2845 (ce 0.0258 dice 0.2588)  train Dice 0.749  110 s
+epoch 26/100  loss 0.2629 (ce 0.0235 dice 0.2394)  train Dice 0.767  110 s
+epoch 27/100  loss 0.2751 (ce 0.0240 dice 0.2512)  train Dice 0.757  110 s
+epoch 28/100  loss 0.2682 (ce 0.0235 dice 0.2447)  train Dice 0.762  110 s
+epoch 29/100  loss 0.2884 (ce 0.0259 dice 0.2625)  train Dice 0.744  110 s
+epoch 30/100  loss 0.2941 (ce 0.0252 dice 0.2689)  train Dice 0.738  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9356 finetune_raw 0.9356  cut: zero_shot 0.9295 finetune 0.5695 finetune_raw 0.5695  110 s
+epoch 31/100  loss 0.2972 (ce 0.0249 dice 0.2723)  train Dice 0.735  110 s
+epoch 32/100  loss 0.2692 (ce 0.0243 dice 0.2449)  train Dice 0.763  110 s
+epoch 33/100  loss 0.2730 (ce 0.0234 dice 0.2496)  train Dice 0.757  110 s
+epoch 34/100  loss 0.2940 (ce 0.0255 dice 0.2686)  train Dice 0.738  110 s
+epoch 35/100  loss 0.2594 (ce 0.0234 dice 0.2360)  train Dice 0.771  110 s
+epoch 36/100  loss 0.2765 (ce 0.0240 dice 0.2525)  train Dice 0.755  110 s
+epoch 37/100  loss 0.2923 (ce 0.0252 dice 0.2671)  train Dice 0.739  110 s
+epoch 38/100  loss 0.3052 (ce 0.0270 dice 0.2781)  train Dice 0.730  110 s
+epoch 39/100  loss 0.2584 (ce 0.0230 dice 0.2354)  train Dice 0.772  110 s
+epoch 40/100  loss 0.2753 (ce 0.0236 dice 0.2518)  train Dice 0.755  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9384 finetune_raw 0.9384  cut: zero_shot 0.9295 finetune 0.5807 finetune_raw 0.5813  110 s
+epoch 41/100  loss 0.2666 (ce 0.0232 dice 0.2434)  train Dice 0.764  110 s
+epoch 42/100  loss 0.2991 (ce 0.0254 dice 0.2737)  train Dice 0.733  110 s
+epoch 43/100  loss 0.2727 (ce 0.0240 dice 0.2488)  train Dice 0.758  110 s
+epoch 44/100  loss 0.2629 (ce 0.0229 dice 0.2400)  train Dice 0.766  110 s
+epoch 45/100  loss 0.2543 (ce 0.0217 dice 0.2327)  train Dice 0.775  110 s
+epoch 46/100  loss 0.2612 (ce 0.0228 dice 0.2384)  train Dice 0.768  110 s
+epoch 47/100  loss 0.2735 (ce 0.0232 dice 0.2503)  train Dice 0.756  110 s
+epoch 48/100  loss 0.2591 (ce 0.0217 dice 0.2374)  train Dice 0.769  110 s
+epoch 49/100  loss 0.2620 (ce 0.0213 dice 0.2407)  train Dice 0.766  110 s
+epoch 50/100  loss 0.2613 (ce 0.0224 dice 0.2390)  train Dice 0.767  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9383 finetune_raw 0.9383  cut: zero_shot 0.9295 finetune 0.5913 finetune_raw 0.5940  110 s
+epoch 51/100  loss 0.2726 (ce 0.0238 dice 0.2488)  train Dice 0.758  110 s
+epoch 52/100  loss 0.2636 (ce 0.0223 dice 0.2413)  train Dice 0.765  110 s
+epoch 53/100  loss 0.2760 (ce 0.0230 dice 0.2530)  train Dice 0.754  110 s
+epoch 54/100  loss 0.2459 (ce 0.0208 dice 0.2250)  train Dice 0.781  110 s
+epoch 55/100  loss 0.2403 (ce 0.0211 dice 0.2192)  train Dice 0.787  110 s
+epoch 56/100  loss 0.2782 (ce 0.0229 dice 0.2553)  train Dice 0.751  110 s
+epoch 57/100  loss 0.2854 (ce 0.0238 dice 0.2616)  train Dice 0.745  110 s
+epoch 58/100  loss 0.2479 (ce 0.0216 dice 0.2263)  train Dice 0.780  110 s
+epoch 59/100  loss 0.2608 (ce 0.0222 dice 0.2386)  train Dice 0.768  110 s
+epoch 60/100  loss 0.2408 (ce 0.0204 dice 0.2203)  train Dice 0.786  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9346 finetune_raw 0.9346  cut: zero_shot 0.9295 finetune 0.7145 finetune_raw 0.7160  110 s
+epoch 61/100  loss 0.2290 (ce 0.0210 dice 0.2080)  train Dice 0.797  110 s
+epoch 62/100  loss 0.2653 (ce 0.0221 dice 0.2432)  train Dice 0.763  110 s
+epoch 63/100  loss 0.2633 (ce 0.0227 dice 0.2405)  train Dice 0.766  110 s
+epoch 64/100  loss 0.2374 (ce 0.0212 dice 0.2162)  train Dice 0.790  110 s
+epoch 65/100  loss 0.2505 (ce 0.0219 dice 0.2286)  train Dice 0.777  110 s
+epoch 66/100  loss 0.2391 (ce 0.0206 dice 0.2185)  train Dice 0.788  110 s
+epoch 67/100  loss 0.2619 (ce 0.0217 dice 0.2402)  train Dice 0.766  110 s
+epoch 68/100  loss 0.2589 (ce 0.0217 dice 0.2373)  train Dice 0.769  110 s
+epoch 69/100  loss 0.2456 (ce 0.0219 dice 0.2237)  train Dice 0.783  110 s
+epoch 70/100  loss 0.2404 (ce 0.0216 dice 0.2188)  train Dice 0.787  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9379 finetune_raw 0.9379  cut: zero_shot 0.9295 finetune 0.6562 finetune_raw 0.6573  110 s
+epoch 71/100  loss 0.2423 (ce 0.0210 dice 0.2213)  train Dice 0.785  110 s
+epoch 72/100  loss 0.2342 (ce 0.0203 dice 0.2138)  train Dice 0.792  110 s
+epoch 73/100  loss 0.2419 (ce 0.0215 dice 0.2205)  train Dice 0.785  110 s
+epoch 74/100  loss 0.2539 (ce 0.0210 dice 0.2329)  train Dice 0.773  110 s
+epoch 75/100  loss 0.2355 (ce 0.0192 dice 0.2163)  train Dice 0.789  110 s
+epoch 76/100  loss 0.2618 (ce 0.0220 dice 0.2397)  train Dice 0.766  110 s
+epoch 77/100  loss 0.2473 (ce 0.0204 dice 0.2269)  train Dice 0.779  110 s
+epoch 78/100  loss 0.2617 (ce 0.0216 dice 0.2401)  train Dice 0.766  110 s
+epoch 79/100  loss 0.2256 (ce 0.0190 dice 0.2067)  train Dice 0.799  110 s
+epoch 80/100  loss 0.2308 (ce 0.0196 dice 0.2113)  train Dice 0.794  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9370 finetune_raw 0.9371  cut: zero_shot 0.9295 finetune 0.6585 finetune_raw 0.6661  110 s
+epoch 81/100  loss 0.2566 (ce 0.0219 dice 0.2347)  train Dice 0.771  110 s
+epoch 82/100  loss 0.2262 (ce 0.0188 dice 0.2074)  train Dice 0.799  110 s
+epoch 83/100  loss 0.2388 (ce 0.0205 dice 0.2183)  train Dice 0.787  110 s
+epoch 84/100  loss 0.2248 (ce 0.0200 dice 0.2048)  train Dice 0.801  110 s
+epoch 85/100  loss 0.2428 (ce 0.0202 dice 0.2226)  train Dice 0.783  110 s
+epoch 86/100  loss 0.2171 (ce 0.0176 dice 0.1995)  train Dice 0.806  110 s
+epoch 87/100  loss 0.2260 (ce 0.0195 dice 0.2065)  train Dice 0.799  110 s
+epoch 88/100  loss 0.2173 (ce 0.0189 dice 0.1984)  train Dice 0.807  110 s
+epoch 89/100  loss 0.2311 (ce 0.0188 dice 0.2123)  train Dice 0.793  110 s
+epoch 90/100  loss 0.2148 (ce 0.0187 dice 0.1961)  train Dice 0.809  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9366 finetune_raw 0.9367  cut: zero_shot 0.9295 finetune 0.7190 finetune_raw 0.7310  110 s
+epoch 91/100  loss 0.2410 (ce 0.0206 dice 0.2204)  train Dice 0.785  110 s
+epoch 92/100  loss 0.2280 (ce 0.0182 dice 0.2097)  train Dice 0.796  110 s
+epoch 93/100  loss 0.2306 (ce 0.0193 dice 0.2113)  train Dice 0.794  110 s
+epoch 94/100  loss 0.2226 (ce 0.0187 dice 0.2038)  train Dice 0.802  110 s
+epoch 95/100  loss 0.2154 (ce 0.0185 dice 0.1968)  train Dice 0.808  110 s
+epoch 96/100  loss 0.2150 (ce 0.0190 dice 0.1960)  train Dice 0.809  110 s
+epoch 97/100  loss 0.2191 (ce 0.0192 dice 0.1999)  train Dice 0.805  110 s
+epoch 98/100  loss 0.2276 (ce 0.0188 dice 0.2089)  train Dice 0.796  110 s
+epoch 99/100  loss 0.2322 (ce 0.0194 dice 0.2128)  train Dice 0.792  110 s
+epoch 100/100  loss 0.2261 (ce 0.0188 dice 0.2074)  train Dice 0.799  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 finetune 0.9374 finetune_raw 0.9375  cut: zero_shot 0.9295 finetune 0.7587 finetune_raw 0.7300  110 s
+evaluating on 18 val studies (0.7 mm), full scans + cuts 1..7
+  [1/18] 1.2.826.0.1.3680043.10633  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.924/0 cut 0.929  finetune 0.930/0 cut 0.753  finetune_raw 0.930/0 cut 0.752  (9 s)
+  [2/18] 1.2.826.0.1.3680043.12281  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.660  finetune 0.936/0 cut 0.763  finetune_raw 0.937/0 cut 0.637  (6 s)
+  [3/18] 1.2.826.0.1.3680043.15206  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.915/2 cut 0.910  finetune 0.922/0 cut 0.767  finetune_raw 0.922/0 cut 0.767  (11 s)
+  [4/18] 1.2.826.0.1.3680043.1573  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.931  finetune 0.939/0 cut 0.712  finetune_raw 0.939/0 cut 0.712  (13 s)
+  [5/18] 1.2.826.0.1.3680043.1868  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.920/1 cut 0.915  finetune 0.930/0 cut 0.674  finetune_raw 0.930/0 cut 0.582  (5 s)
+  [6/18] 1.2.826.0.1.3680043.19021  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.935/0 cut 0.938  finetune 0.944/0 cut 0.834  finetune_raw 0.944/0 cut 0.834  (21 s)
+  [7/18] 1.2.826.0.1.3680043.20647  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.911/2 cut 0.902  finetune 0.922/0 cut 0.806  finetune_raw 0.922/0 cut 0.806  (5 s)
+  [8/18] 1.2.826.0.1.3680043.24606  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.923/1 cut 0.930  finetune 0.930/0 cut 0.792  finetune_raw 0.930/0 cut 0.792  (28 s)
+  [9/18] 1.2.826.0.1.3680043.29425  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.921/0 cut 0.917  finetune 0.931/0 cut 0.808  finetune_raw 0.931/0 cut 0.743  (18 s)
+  [10/18] 1.2.826.0.1.3680043.32434  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.934/0 cut 0.939  finetune 0.938/0 cut 0.567  finetune_raw 0.938/0 cut 0.596  (33 s)
+  [11/18] 1.2.826.0.1.3680043.32436  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.902/4 cut 0.765  finetune 0.824/5 cut 0.570  finetune_raw 0.824/5 cut 0.570  (10 s)
+  [12/18] 1.2.826.0.1.3680043.32658  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.770  finetune 0.940/0 cut 0.698  finetune_raw 0.940/0 cut 0.714  (8 s)
+  [13/18] 1.2.826.0.1.3680043.3376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.804  finetune 0.941/0 cut 0.721  finetune_raw 0.941/0 cut 0.588  (28 s)
+  [14/18] 1.2.826.0.1.3680043.5783  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.909/4 cut 0.913  finetune 0.920/3 cut 0.684  finetune_raw 0.920/3 cut 0.684  (20 s)
+  [15/18] 1.2.826.0.1.3680043.6376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.925/0 cut 0.922  finetune 0.932/0 cut 0.798  finetune_raw 0.932/0 cut 0.798  (8 s)
+  [16/18] 1.2.826.0.1.3680043.780  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.780  finetune 0.932/0 cut 0.825  finetune_raw 0.932/0 cut 0.844  (8 s)
+  [17/18] 1.2.826.0.1.3680043.8574  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.929  finetune 0.929/0 cut 0.854  finetune_raw 0.929/0 cut 0.761  (13 s)
+  [18/18] 1.2.826.0.1.3680043.8744  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.917/1 cut 0.777  finetune 0.922/0 cut 0.741  finetune_raw 0.922/0 cut 0.741  (5 s)
+# Experiment 1: TotalSegmentator fine-tune (frozen encoder, trained decoder), class-agnostic labels
+
+18 val studies at 0.7 mm. Class-agnostic labels (1 = top vertebra). full = whole scans; cut = the same scans ending halfway between vertebra j and j+1 (j = 1..7, C1/C2 .. C7/T1), 126 scans. finetune = renumbered by centroid from the top, finetune_raw = the decoder's own numbering. Failing vertebra = Dice < 0.9; ordered = vertebra k vs vertebra k; matched = best one-to-one match (shape only); shifted = found but numbered wrongly; sliver_dropped = scans scored without a top vertebra that is < 25% visible.
+
+## full scans
+
+```
+              scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output                                                                                                                        
+zero_shot        18        0.9228        0.9228   0.9172     1.0       15             15        0            8               0
+finetune         18        0.9257        0.9257   0.9294     1.0        8              8        0            7               0
+finetune_raw     18        0.9257        0.9257   0.9292     1.0        8              8        0           11               0
+```
+
+- finetune vs zero_shot (full): ordered Dice +0.0028, better in 17, worse in 1 of 18 scans
+- finetune_raw vs zero_shot (full): ordered Dice +0.0029, better in 17, worse in 1 of 18 scans
+- finetune vs finetune_raw (full): ordered Dice -0.0000, better in 0, worse in 1 of 18 scans
+
+## cut scans
+
+```
+              scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output                                                                                                                        
+zero_shot       126        0.8683        0.9042   0.8932  0.9524      122            110       26           60              47
+finetune        126        0.7427        0.8040   0.9236  0.8492      410            391       95           46              33
+finetune_raw    126        0.7178        0.8038   0.9236  0.8016      428            392      118           66              32
+```
+
+- finetune vs zero_shot (cut): ordered Dice -0.1256, better in 36, worse in 89 of 126 scans
+- finetune_raw vs zero_shot (cut): ordered Dice -0.1505, better in 35, worse in 90 of 126 scans
+- finetune vs finetune_raw (cut): ordered Dice +0.0249, better in 19, worse in 10 of 126 scans
+
+## Ordered Dice per cut (0 = full scan)
+
+```
+output  zero_shot  finetune  finetune_raw
+cut                                      
+0          0.9228    0.9257        0.9257
+1          0.9225    0.8054        0.8027
+2          0.9182    0.6618        0.5814
+3          0.9209    0.7248        0.6813
+4          0.8173    0.6602        0.6642
+5          0.8688    0.7335        0.7074
+6          0.8641    0.7945        0.7945
+7          0.7664    0.8187        0.7931
+```

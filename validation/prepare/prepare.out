@@ -1,0 +1,14 @@
+============================================================
+VerSe preparation (same preprocessing as the RSNA segmentation data)
+============================================================
+VerSe:      /vast/s222440401/VerSe
+Output:     /vast/s222440401/Verse
+Scans:      374 (374 with a mask)
+Layout:     ('I', 'P', 'L') (RSNA), spacing (0.7, 0.7, 0.7) mm, HU clip [-200, 1800]
+Parallel:   up to 4 scans within 48 GB (largest scan ~39 GB)
+============================================================
+
+============================================================
+Done: success 374
+Log: /vast/s222440401/Verse/prepare_log.csv
+============================================================

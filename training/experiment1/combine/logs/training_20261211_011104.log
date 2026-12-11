@@ -1,0 +1,15 @@
+combine.py -s (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== attempt 1/3 Fri Dec 11 01:11:04 AM AEDT 2026
+Uninstalled 1 package in 0.47ms
+Installed 1 package in 2ms
+69 train / 18 val studies, out /home/rindoan/Documents/PhD/Data/segmentation/experiment1/sequential
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/rindoan/.netrc.
+wandb: Currently logged in as: rindoan (rindoan-deakin-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run jqy7ry2v
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /home/rindoan/Documents/PhD/Code/segmentation/training/experiment1/combine/wandb/run-20261211_011109-jqy7ry2v
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run sequential
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/jqy7ry2v
+trainable parameters 17.3 M (TotalSegmentator frozen), 100 epochs x 250 iterations, 4 vertebra windows each, top cut in 50%
