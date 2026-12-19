@@ -1,0 +1,9 @@
+{
+ "run": "level",
+ "checkpoint": "best",
+ "epoch": 15,
+ "checkpoint_path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level/checkpoint_best.pth",
+ "scans": 67,
+ "seconds": 102,
+ "not_cached": []
+}

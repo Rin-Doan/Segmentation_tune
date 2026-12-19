@@ -1,0 +1,8 @@
+{
+ "run": "components_frozen_encoder_official",
+ "checkpoint": "best",
+ "path": "/home/rindoan/Documents/PhD/Data/segmentation/training_original/experiment2/components/components_frozen_encoder_official/checkpoint_best.pth",
+ "epoch": 100,
+ "mtime": 1797528141.914112,
+ "tta": true
+}

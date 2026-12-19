@@ -1,0 +1,8 @@
+{
+ "run": "four_colour_official",
+ "checkpoint": "best",
+ "path": "/home/rindoan/Documents/PhD/Data/segmentation/training_original/experiment2/four_colour/four_colour_official/checkpoint_best.pth",
+ "epoch": 60,
+ "mtime": 1797539340.9319308,
+ "tta": true
+}

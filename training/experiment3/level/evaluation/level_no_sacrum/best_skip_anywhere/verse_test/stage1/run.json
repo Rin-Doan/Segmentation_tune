@@ -1,0 +1,10 @@
+{
+ "run": "level_no_sacrum",
+ "checkpoint": "best",
+ "epoch": 45,
+ "decoder": "skip anywhere",
+ "checkpoint_path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level_no_sacrum/checkpoint_best.pth",
+ "scans": 67,
+ "seconds": 5,
+ "not_cached": []
+}

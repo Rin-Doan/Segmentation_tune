@@ -1,0 +1,133 @@
+_wandb:
+    value:
+        cli_version: 0.31.0
+        e:
+            01a27348-796a-7583-8a12-a31e23d9d0f5:
+                args:
+                    - -s
+                codePath: training/experiment2/four_colour/training.py
+                codePathLocal: training.py
+                cpu:
+                    model: Cortex-A725
+                cpu_count: 20
+                cpu_count_logical: 20
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "4031871553536"
+                        used: "1617837912064"
+                email: doanvanngoctuong@gmail.com
+                executable: /home/rindoan/Documents/PhD/.venv/bin/python
+                git:
+                    commit: df6b9d8241e8d1e13db64cc9c4af12a991185028
+                    remote: git@github.com:Rin-Doan/Segmentation_tune.git
+                gpu: NVIDIA GB10
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Blackwell
+                      cudaCores: 6144
+                      name: NVIDIA GB10
+                      pciBusId: 0000000F:01:00.0
+                      uuid: GPU-0899e36d-4e49-4bd3-2297-24631eb5dba5
+                host: spark-b506
+                memory:
+                    total: "128517693440"
+                os: Linux-7.0.0-1025-nvidia-aarch64-with-glibc2.39
+                program: /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/four_colour/training.py
+                python: CPython 3.12.3
+                root: /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/four_colour
+                startedAt: "2026-12-14T06:40:59.240452Z"
+                writerId: 01a27348-796a-7583-8a12-a31e23d9d0f5
+        m: []
+        python_version: 3.12.3
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 13
+                - 16
+                - 62
+            "4": 3.12.3
+            "5": 0.31.0
+            "12": 0.31.0
+            "13": linux-aarch64
+architecture:
+    value: nnU-Net v2 PlainConvUNet on the component mask, 4 colours (cyclic-shift loss)
+axial_shift:
+    value: 12
+batch:
+    value: 4
+boundary_amp:
+    value:
+        - 0.1
+        - 0.3
+epochs:
+    value: 100
+experiment:
+    value: experiment2
+grad_clip:
+    value: 12
+hole_radius:
+    value:
+        - 2
+        - 5
+input:
+    value: component mask (body / arch / spinous)
+iters_per_epoch:
+    value: 250
+labels:
+    value: 4 colours, slot mod 4, loss min over cyclic shifts
+lr:
+    value: 0.01
+machine:
+    value: spark
+max_holes:
+    value: 3
+max_rotate_deg:
+    value: 20
+min_inst_ml:
+    value: 0.5
+momentum:
+    value: 0.99
+n_colours:
+    value: 4
+n_train:
+    value: 222
+n_val:
+    value: 56
+p_boundary:
+    value: 0.3
+p_holes:
+    value: 0.2
+p_mirror:
+    value: 0.5
+p_rotate:
+    value: 0.3
+p_scale:
+    value: 0.3
+p_thick:
+    value: 0.3
+patch:
+    value:
+        - 128
+        - 112
+        - 96
+scale_range:
+    value:
+        - 0.7
+        - 1.4
+seed:
+    value: 0
+spacing:
+    value: 1.5
+task:
+    value: vertebra separation (4 colours)
+thick_range:
+    value:
+        - 0.2
+        - 0.8
+weight_decay:
+    value: 3e-05

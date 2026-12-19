@@ -1,0 +1,22 @@
+trainable parameters 1.33 M (head; TotalSegmentator frozen), 100 epochs x 250 iterations, 4 vertebra windows each, top cut in 50%
+epoch 1/100  loss 7.1197 (mask 0.9640 position 6.1557)  train Dice 0.062  next-centroid error 26.0 mm  270 s
+epoch 2/100  loss 5.0980 (mask 0.9208 position 4.1772)  train Dice 0.104  next-centroid error 19.2 mm  250 s
+epoch 3/100  loss 3.1320 (mask 0.8989 position 2.2332)  train Dice 0.136  next-centroid error 8.9 mm  251 s
+epoch 4/100  loss 2.3983 (mask 0.8713 position 1.5270)  train Dice 0.158  next-centroid error 5.8 mm  250 s
+epoch 5/100  loss 2.1925 (mask 0.8637 position 1.3341)  train Dice 0.168  next-centroid error 5.0 mm  250 s
+epoch 6/100  loss 1.9525 (mask 0.7908 position 1.1617)  train Dice 0.237  next-centroid error 4.4 mm  250 s
+epoch 7/100  loss 1.8644 (mask 0.6666 position 1.1978)  train Dice 0.359  next-centroid error 4.5 mm  250 s
+epoch 8/100  loss 1.7699 (mask 0.6167 position 1.1531)  train Dice 0.407  next-centroid error 4.4 mm  250 s
+epoch 9/100  loss 1.7008 (mask 0.6008 position 1.1000)  train Dice 0.422  next-centroid error 4.2 mm  250 s
+epoch 10/100  loss 1.7373 (mask 0.5806 position 1.1568)  train Dice 0.441  next-centroid error 4.4 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.3395 sequential 0.3566  cut: zero_shot 0.9295 chain 0.2444 sequential 0.2719  chain length 4.9  250 s
+epoch 11/100  loss 1.6887 (mask 0.5668 position 1.1219)  train Dice 0.455  next-centroid error 4.2 mm  251 s
+epoch 12/100  loss 1.6155 (mask 0.5519 position 1.0636)  train Dice 0.469  next-centroid error 4.1 mm  251 s
+epoch 13/100  loss 1.5684 (mask 0.5322 position 1.0363)  train Dice 0.488  next-centroid error 4.0 mm  251 s
+epoch 14/100  loss 1.5289 (mask 0.5247 position 1.0042)  train Dice 0.496  next-centroid error 3.8 mm  251 s
+epoch 15/100  loss 1.4492 (mask 0.4996 position 0.9496)  train Dice 0.519  next-centroid error 3.7 mm  251 s
+epoch 16/100  loss 1.4125 (mask 0.4994 position 0.9131)  train Dice 0.521  next-centroid error 3.6 mm  251 s
+epoch 17/100  loss 1.4115 (mask 0.4646 position 0.9468)  train Dice 0.554  next-centroid error 3.7 mm  252 s
+epoch 18/100  loss 1.3779 (mask 0.4487 position 0.9292)  train Dice 0.570  next-centroid error 3.6 mm  251 s
+epoch 19/100  loss 1.4020 (mask 0.4514 position 0.9506)  train Dice 0.567  next-centroid error 3.8 mm  251 s
+epoch 20/100  loss 1.2736 (mask 0.4315 position 0.8421)  train Dice 0.586  next-centroid error 3.3 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.2460 sequential 0.2461  cut: zero_shot 0.9295 chain 0.3995 sequential 0.4143  chain length 6.5  251 s
+epoch 21/100  loss 1.3516 (mask 0.4489 position 0.9027)  train Dice 0.570  next-centroid error 3.5 mm  251 s

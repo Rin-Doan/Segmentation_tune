@@ -1,0 +1,2 @@
+time,scan,stage,error
+2026-12-12 16:57:34,sub-verse401_split-verse253,inference,FileNotFoundError: [Errno 2] No such file or directory: '/home/rindoan/Documents/PhD/Data/segmentation/validation/zero_shot/predictions/sub-verse401_split-verse253.tmp.nii.gz' -> '/home/rindoan/Documents/PhD/Data/segmentation/validation/zero_shot/predictions/sub-verse401_split-verse253.nii.gz'

@@ -1,0 +1,24 @@
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_setup.py:_flush():81] Current SDK version is 0.31.0
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_setup.py:_flush():81] Configure stats pid to 1689800
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_init.py:setup_run_log_directory():740] Logging user logs to /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/four_colour/wandb/run-20261214_174059-2zlrg3jp/logs/debug.log
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/four_colour/wandb/run-20261214_174059-2zlrg3jp/logs/debug-internal.log
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_init.py:init():784] calling init triggers
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'architecture': 'nnU-Net v2 PlainConvUNet on the component mask, 4 colours (cyclic-shift loss)', 'task': 'vertebra separation (4 colours)', 'experiment': 'experiment2', 'epochs': 100, 'iters_per_epoch': 250, 'batch': 4, 'lr': 0.01, 'momentum': 0.99, 'weight_decay': 3e-05, 'grad_clip': 12.0, 'p_rotate': 0.3, 'max_rotate_deg': 20.0, 'p_scale': 0.3, 'scale_range': (0.7, 1.4), 'p_mirror': 0.5, 'axial_shift': 12, 'p_boundary': 0.3, 'boundary_amp': (0.1, 0.3), 'p_thick': 0.3, 'thick_range': (0.2, 0.8), 'p_holes': 0.2, 'max_holes': 3, 'hole_radius': (2.0, 5.0), 'spacing': 1.5, 'patch': (128, 112, 96), 'n_colours': 4, 'min_inst_ml': 0.5, 'seed': 0, 'input': 'component mask (body / arch / spinous)', 'labels': '4 colours, slot mod 4, loss min over cyclic shifts', 'machine': 'spark', 'n_train': 222, 'n_val': 56, '_wandb': {}}
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_init.py:init():832] starting backend
+2026-12-14 17:40:59,241 INFO    MainThread:1689800 [wandb_init.py:init():847] sending inform_init request
+2026-12-14 17:40:59,243 INFO    MainThread:1689800 [wandb_init.py:init():852] backend started and connected
+2026-12-14 17:40:59,249 INFO    MainThread:1689800 [wandb_init.py:init():922] updated telemetry
+2026-12-14 17:40:59,253 INFO    MainThread:1689800 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-12-14 17:40:59,783 INFO    MainThread:1689800 [wandb_init.py:init():977] starting run threads in backend
+2026-12-14 17:40:59,837 INFO    MainThread:1689800 [wandb_run.py:_console_start():2528] atexit reg
+2026-12-14 17:40:59,837 INFO    MainThread:1689800 [wandb_run.py:_redirect():2378] redirect: wrap_raw
+2026-12-14 17:40:59,837 INFO    MainThread:1689800 [wandb_run.py:_redirect():2447] Wrapping output streams.
+2026-12-14 17:40:59,837 INFO    MainThread:1689800 [wandb_run.py:_redirect():2470] Redirects installed.
+2026-12-14 17:40:59,838 INFO    MainThread:1689800 [wandb_init.py:init():1015] run started, returning control to user process
+2026-12-14 22:51:15,500 INFO    MainThread:1689800 [wandb_run.py:_finish():2300] finishing run rindoan-deakin-university/segmentation/2zlrg3jp
+2026-12-14 22:51:15,501 INFO    MainThread:1689800 [wandb_run.py:_atexit_cleanup():2495] got exitcode: 0
+2026-12-14 22:51:15,501 INFO    MainThread:1689800 [wandb_run.py:_restore():2477] restore
+2026-12-14 22:51:15,501 INFO    MainThread:1689800 [wandb_run.py:_restore():2483] restore done
+2026-12-14 22:51:17,334 INFO    MainThread:1689800 [wandb_run.py:_footer_sync_info():3908] logging synced files

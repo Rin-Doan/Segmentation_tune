@@ -1,0 +1,50 @@
+training.py -s --run-name components_frozen_encoder --freeze-encoder, then test.py (best checkpoint; TEST=1) (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== training.py -s --run-name components_frozen_encoder --freeze-encoder: attempt 1/3 Wed Dec 16 10:10:21 AM AEDT 2026
+Uninstalled 1 package in 0.47ms
+Installed 1 package in 2ms
+222 train / 56 VerSe val scans, out /home/rindoan/Documents/PhD/Data/segmentation/experiment2/components/components_frozen_encoder
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/rindoan/.netrc.
+wandb: Currently logged in as: rindoan (rindoan-deakin-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 0qqsymvg
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/components/wandb/run-20261216_101036-0qqsymvg
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run components_frozen_encoder
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/0qqsymvg
+trainable parameters 17.2 M (of 31.2 M), 100 epochs x 250 iterations x 2 windows 128^3 at 1.5 mm, warm-up 5 epochs
+epoch 1/100  loss 1.1383  train part Dice 0.176  92 s
+epoch 2/100  loss 0.4496  train part Dice 0.611  84 s
+epoch 3/100  loss 0.2090  train part Dice 0.846  84 s
+epoch 4/100  loss 0.1842  train part Dice 0.856  84 s
+epoch 5/100  loss 0.1552  train part Dice 0.874  84 s
+epoch 6/100  loss 0.1503  train part Dice 0.876  85 s
+epoch 7/100  loss 0.1650  train part Dice 0.862  85 s
+epoch 8/100  loss 0.1517  train part Dice 0.872  85 s
+epoch 9/100  loss 0.1458  train part Dice 0.878  84 s
+epoch 10/100  loss 0.1402  train part Dice 0.885  | verse: Dice body 0.952 arch 0.910 spinous 0.868 bone 0.947  * new best (val_verse_dice_mean 0.9101)  84 s
+epoch 11/100  loss 0.1369  train part Dice 0.880  84 s
+epoch 12/100  loss 0.1440  train part Dice 0.880  84 s
+epoch 13/100  loss 0.1428  train part Dice 0.882  84 s
+epoch 14/100  loss 0.1455  train part Dice 0.878  84 s
+epoch 15/100  loss 0.1440  train part Dice 0.879  85 s
+epoch 16/100  loss 0.1368  train part Dice 0.887  86 s
+epoch 17/100  loss 0.1477  train part Dice 0.875  91 s
+epoch 18/100  loss 0.1457  train part Dice 0.877  91 s
+epoch 19/100  loss 0.1541  train part Dice 0.873  91 s
+epoch 20/100  loss 0.1438  train part Dice 0.880  | verse: Dice body 0.948 arch 0.906 spinous 0.863 bone 0.948  91 s
+epoch 21/100  loss 0.1376  train part Dice 0.886  87 s
+epoch 22/100  loss 0.1341  train part Dice 0.887  84 s
+epoch 23/100  loss 0.1344  train part Dice 0.889  85 s
+epoch 24/100  loss 0.1325  train part Dice 0.889  85 s
+epoch 25/100  loss 0.1370  train part Dice 0.884  91 s
+epoch 26/100  loss 0.1535  train part Dice 0.869  91 s
+epoch 27/100  loss 0.1372  train part Dice 0.886  91 s
+epoch 28/100  loss 0.1374  train part Dice 0.884  91 s
+epoch 29/100  loss 0.1383  train part Dice 0.883  90 s
+epoch 30/100  loss 0.1409  train part Dice 0.882  | verse: Dice body 0.951 arch 0.914 spinous 0.874 bone 0.948  * new best (val_verse_dice_mean 0.9130)  91 s
+epoch 31/100  loss 0.1348  train part Dice 0.886  85 s
+=== training.py exited with 130; running it again (resumes) in 5 min
+               total        used        free      shared  buff/cache   available
+Mem:             119           6          25           0          88         112
+Swap:             15           0          15

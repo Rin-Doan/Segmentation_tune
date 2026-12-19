@@ -1,0 +1,78 @@
+trainable parameters 31.2 M (of 31.2 M), 100 epochs x 250 iterations x 2 windows 128^3 at 1.5 mm, warm-up 5 epochs
+epoch 1/100  loss 0.9538  train part Dice 0.270  123 s
+epoch 2/100  loss 0.4496  train part Dice 0.674  116 s
+epoch 3/100  loss 0.1967  train part Dice 0.844  116 s
+epoch 4/100  loss 0.1642  train part Dice 0.867  116 s
+epoch 5/100  loss 0.1712  train part Dice 0.858  116 s
+epoch 6/100  loss 0.1569  train part Dice 0.871  116 s
+epoch 7/100  loss 0.1655  train part Dice 0.862  116 s
+epoch 8/100  loss 0.1562  train part Dice 0.869  116 s
+epoch 9/100  loss 0.1486  train part Dice 0.876  116 s
+epoch 10/100  loss 0.1409  train part Dice 0.884  | verse: Dice body 0.951 arch 0.908 spinous 0.866 bone 0.946  | rsna: Dice body 0.929 arch 0.890 spinous 0.851 bone 0.924  116 s
+epoch 11/100  loss 0.1378  train part Dice 0.878  116 s
+epoch 12/100  loss 0.1534  train part Dice 0.871  116 s
+epoch 13/100  loss 0.1516  train part Dice 0.875  116 s
+epoch 14/100  loss 0.1468  train part Dice 0.877  116 s
+epoch 15/100  loss 0.1569  train part Dice 0.867  116 s
+epoch 16/100  loss 0.1426  train part Dice 0.881  116 s
+epoch 17/100  loss 0.1641  train part Dice 0.861  116 s
+epoch 18/100  loss 0.1568  train part Dice 0.869  116 s
+epoch 19/100  loss 0.1563  train part Dice 0.873  116 s
+epoch 20/100  loss 0.1440  train part Dice 0.879  | verse: Dice body 0.949 arch 0.904 spinous 0.867 bone 0.944  | rsna: Dice body 0.919 arch 0.883 spinous 0.862 bone 0.924  116 s
+epoch 21/100  loss 0.1401  train part Dice 0.883  117 s
+epoch 22/100  loss 0.1347  train part Dice 0.886  116 s
+epoch 23/100  loss 0.1353  train part Dice 0.887  116 s
+epoch 24/100  loss 0.1310  train part Dice 0.889  116 s
+epoch 25/100  loss 0.1527  train part Dice 0.872  116 s
+epoch 26/100  loss 0.1625  train part Dice 0.862  116 s
+epoch 27/100  loss 0.1414  train part Dice 0.882  116 s
+epoch 28/100  loss 0.1422  train part Dice 0.879  116 s
+epoch 29/100  loss 0.1460  train part Dice 0.874  116 s
+epoch 30/100  loss 0.1470  train part Dice 0.875  | verse: Dice body 0.949 arch 0.909 spinous 0.869 bone 0.944  | rsna: Dice body 0.932 arch 0.904 spinous 0.868 bone 0.933  116 s
+epoch 31/100  loss 0.1387  train part Dice 0.882  116 s
+epoch 32/100  loss 0.1348  train part Dice 0.884  116 s
+epoch 33/100  loss 0.1448  train part Dice 0.876  116 s
+epoch 34/100  loss 0.1515  train part Dice 0.874  116 s
+epoch 35/100  loss 0.1457  train part Dice 0.878  116 s
+epoch 36/100  loss 0.1328  train part Dice 0.888  116 s
+epoch 37/100  loss 0.1339  train part Dice 0.887  116 s
+epoch 38/100  loss 0.1398  train part Dice 0.882  116 s
+epoch 39/100  loss 0.1537  train part Dice 0.871  116 s
+epoch 40/100  loss 0.1429  train part Dice 0.879  | verse: Dice body 0.952 arch 0.914 spinous 0.874 bone 0.947  | rsna: Dice body 0.931 arch 0.901 spinous 0.863 bone 0.930  116 s
+epoch 41/100  loss 0.1430  train part Dice 0.879  116 s
+epoch 42/100  loss 0.1347  train part Dice 0.885  116 s
+epoch 43/100  loss 0.1342  train part Dice 0.887  116 s
+epoch 44/100  loss 0.1288  train part Dice 0.891  115 s
+epoch 45/100  loss 0.1278  train part Dice 0.891  115 s
+epoch 46/100  loss 0.1261  train part Dice 0.893  115 s
+epoch 47/100  loss 0.1396  train part Dice 0.883  115 s
+epoch 48/100  loss 0.1422  train part Dice 0.878  115 s
+epoch 49/100  loss 0.1350  train part Dice 0.886  116 s
+epoch 50/100  loss 0.1470  train part Dice 0.871  | verse: Dice body 0.939 arch 0.889 spinous 0.857 bone 0.931  | rsna: Dice body 0.907 arch 0.872 spinous 0.868 bone 0.908  116 s
+epoch 51/100  loss 0.1382  train part Dice 0.883  115 s
+epoch 52/100  loss 0.1259  train part Dice 0.891  116 s
+epoch 53/100  loss 0.1339  train part Dice 0.888  117 s
+epoch 54/100  loss 0.1340  train part Dice 0.887  116 s
+epoch 55/100  loss 0.1329  train part Dice 0.887  116 s
+epoch 56/100  loss 0.1440  train part Dice 0.876  116 s
+epoch 57/100  loss 0.1340  train part Dice 0.883  116 s
+epoch 58/100  loss 0.1340  train part Dice 0.885  116 s
+epoch 59/100  loss 0.1290  train part Dice 0.890  116 s
+epoch 60/100  loss 0.1269  train part Dice 0.891  | verse: Dice body 0.953 arch 0.915 spinous 0.876 bone 0.949  | rsna: Dice body 0.929 arch 0.905 spinous 0.874 bone 0.935  116 s
+epoch 61/100  loss 0.1291  train part Dice 0.887  116 s
+epoch 62/100  loss 0.1276  train part Dice 0.892  116 s
+epoch 63/100  loss 0.1368  train part Dice 0.884  116 s
+epoch 64/100  loss 0.1331  train part Dice 0.888  116 s
+epoch 65/100  loss 0.1263  train part Dice 0.893  116 s
+epoch 66/100  loss 0.1221  train part Dice 0.897  116 s
+epoch 67/100  loss 0.1250  train part Dice 0.894  116 s
+epoch 68/100  loss 0.1243  train part Dice 0.894  116 s
+epoch 69/100  loss 0.1258  train part Dice 0.893  116 s
+epoch 70/100  loss 0.1234  train part Dice 0.894  | verse: Dice body 0.955 arch 0.916 spinous 0.876 bone 0.949  | rsna: Dice body 0.934 arch 0.909 spinous 0.879 bone 0.935  116 s
+epoch 71/100  loss 0.1235  train part Dice 0.896  116 s
+epoch 72/100  loss 0.1272  train part Dice 0.890  116 s
+epoch 73/100  loss 0.1400  train part Dice 0.881  116 s
+epoch 74/100  loss 0.1398  train part Dice 0.879  116 s
+epoch 75/100  loss 0.1267  train part Dice 0.892  116 s
+epoch 76/100  loss 0.1204  train part Dice 0.898  117 s
+epoch 77/100  loss 0.1254  train part Dice 0.891  116 s

@@ -1,0 +1,27 @@
+[project]
+name = "payer-verse2020-baseline"
+version = "0.1.0"
+description = "Payer et al. (VISAPP 2020) VerSe 2020 code (TensorFlow 2 / Keras 2) as a baseline: own environment"
+requires-python = "==3.11.*"
+dependencies = [
+    # TensorFlow 2.15: the last release whose tf.keras is Keras 2 (the code's API); CUDA 12.2 libraries from pip
+    "tensorflow[and-cuda]==2.15.1; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    # CPU only on Linux aarch64 (DGX Spark smoke tests): tensorflow 2.15.1's aarch64 wheel needs
+    # tensorflow-cpu-aws 2.15.1, which was never published; 2.15.0 is the same API
+    "tensorflow-cpu-aws==2.15.0; sys_platform == 'linux' and platform_machine == 'aarch64'",
+    "numpy==1.26.4",
+    "scipy>=1.11,<1.14",
+    "SimpleITK==2.3.1",
+    "scikit-image>=0.22,<0.25",
+    "networkx>=3.2,<3.5",
+    "matplotlib>=3.8,<3.10",
+    "tqdm>=4.66",
+    "nibabel>=5.2,<5.4",
+    # imported at the top of the training scripts (datasets/pyro_dataset.py); only used with the optional
+    # separate data-augmentation server, which training.py does not start
+    "Pyro4==4.82",
+    "cachetools>=5.3,<6",        # datasources/cached_image_datasource.py
+]
+
+[tool.uv]
+package = false

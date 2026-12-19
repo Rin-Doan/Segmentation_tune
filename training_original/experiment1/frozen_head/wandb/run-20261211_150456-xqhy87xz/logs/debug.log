@@ -1,0 +1,25 @@
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_setup.py:_flush():81] Current SDK version is 0.31.0
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_setup.py:_flush():81] Configure stats pid to 1272968
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_init.py:setup_run_log_directory():740] Logging user logs to /home/rindoan/Documents/PhD/Code/segmentation/training/experiment1/frozen_head/wandb/run-20261211_150456-xqhy87xz/logs/debug.log
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to /home/rindoan/Documents/PhD/Code/segmentation/training/experiment1/frozen_head/wandb/run-20261211_150456-xqhy87xz/logs/debug-internal.log
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_init.py:init():784] calling init triggers
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'architecture': 'frozen TotalSegmentator (encoder + decoder) + sequential vertebra head (class-agnostic)', 'task': 'vertebra segmentation', 'experiment': 'experiment1', 'epochs': 200, 'iters_per_epoch': 250, 'batch': 4, 'lr': 0.01, 'momentum': 0.99, 'weight_decay': 3e-05, 'grad_clip': 12.0, 'pos_weight': 1.0, 'p_rotate': 0.3, 'max_rotate_deg': 20.0, 'p_scale': 0.3, 'scale_range': (0.8, 1.25), 'p_mirror': 0.5, 'p_offcentre': 0.5, 'max_offcentre': 24, 'jitter_mm': 3.0, 'big_jitter_mm': 8.0, 'p_big_jitter': 0.25, 'p_no_prev': 0.15, 'p_dilate': 0.25, 'p_erode': 0.25, 'p_cut': 0.5, 'p_cut_top': 0.5, 'p_clamp_cut': 0.5, 'p_no_prev_cut': 0.5, 'heat_sigma_mm': 5.0, 'max_dist_mm': 60.0, 'next_sigma_mm': 3.0, 'min_vert_vox': 300, 'max_vertebrae': 30, 'start_tries': 3, 'alpha': 0.5, 'cover_frac': 0.1, 'chain_pad': 64, 'head_stages': 4, 'head_widths': (64, 64, 32, 32), 'fail_dice': 0.9, 'ts_spacing': 1.5, 'patch': 128, 'seed': 0, 'cut_eval': [1, 2, 3, 4, 5, 6, 7], 'labels': 'class-agnostic, 1 = top', 'ts_model': 'Dataset292_TotalSegmentator_part2_vertebrae_1532subj', 'machine': 'spark', 'n_train': 69, 'n_val': 18, '_wandb': {}}
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_init.py:init():832] starting backend
+2026-12-11 15:04:56,813 INFO    MainThread:1272968 [wandb_init.py:init():847] sending inform_init request
+2026-12-11 15:04:56,816 INFO    MainThread:1272968 [wandb_init.py:init():852] backend started and connected
+2026-12-11 15:04:56,822 INFO    MainThread:1272968 [wandb_init.py:init():922] updated telemetry
+2026-12-11 15:04:56,826 INFO    MainThread:1272968 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-12-11 15:04:58,068 INFO    MainThread:1272968 [wandb_init.py:init():972] run resumed
+2026-12-11 15:04:58,070 INFO    MainThread:1272968 [wandb_init.py:init():977] starting run threads in backend
+2026-12-11 15:04:58,121 INFO    MainThread:1272968 [wandb_run.py:_console_start():2528] atexit reg
+2026-12-11 15:04:58,121 INFO    MainThread:1272968 [wandb_run.py:_redirect():2378] redirect: wrap_raw
+2026-12-11 15:04:58,122 INFO    MainThread:1272968 [wandb_run.py:_redirect():2447] Wrapping output streams.
+2026-12-11 15:04:58,122 INFO    MainThread:1272968 [wandb_run.py:_redirect():2470] Redirects installed.
+2026-12-11 15:04:58,122 INFO    MainThread:1272968 [wandb_init.py:init():1015] run started, returning control to user process
+2026-12-12 04:13:34,974 INFO    MainThread:1272968 [wandb_run.py:_finish():2300] finishing run rindoan-deakin-university/segmentation/xqhy87xz
+2026-12-12 04:13:34,974 INFO    MainThread:1272968 [wandb_run.py:_atexit_cleanup():2495] got exitcode: 0
+2026-12-12 04:13:34,974 INFO    MainThread:1272968 [wandb_run.py:_restore():2477] restore
+2026-12-12 04:13:34,974 INFO    MainThread:1272968 [wandb_run.py:_restore():2483] restore done
+2026-12-12 04:13:37,777 INFO    MainThread:1272968 [wandb_run.py:_footer_sync_info():3908] logging synced files

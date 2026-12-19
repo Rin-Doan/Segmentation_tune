@@ -1,0 +1,385 @@
+training.py -s, then prediction.py (verse val, rsna) (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== training.py -s: attempt 1/3 Mon Dec 14 05:40:55 PM AEDT 2026
+Uninstalled 1 package in 0.60ms
+Installed 1 package in 2ms
+222 train / 56 VerSe val / 87 RSNA scans, out /home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/rindoan/.netrc.
+wandb: Currently logged in as: rindoan (rindoan-deakin-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 2zlrg3jp
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/four_colour/wandb/run-20261214_174059-2zlrg3jp
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run four_colour
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/2zlrg3jp
+parameters 16.6 M, 100 epochs x 250 iterations x 4 windows (128, 112, 96) at 1.5 mm
+epoch 1/100  loss 0.9403  train colour Dice 0.211  193 s
+epoch 2/100  loss 0.7742  train colour Dice 0.296  183 s
+epoch 3/100  loss 0.6154  train colour Dice 0.446  182 s
+epoch 4/100  loss 0.4256  train colour Dice 0.654  182 s
+epoch 5/100  loss 0.2987  train colour Dice 0.773  182 s
+epoch 6/100  loss 0.2603  train colour Dice 0.800  183 s
+epoch 7/100  loss 0.2295  train colour Dice 0.824  184 s
+epoch 8/100  loss 0.1977  train colour Dice 0.851  184 s
+epoch 9/100  loss 0.1758  train colour Dice 0.866  184 s
+epoch 10/100  loss 0.1714  train colour Dice 0.870  | verse: clean vertebrae 0.938, clean scans 0.696, count ok 0.304, matched Dice 0.958  | rsna: clean vertebrae 0.852, clean scans 0.563, count ok 0.632, matched Dice 0.919  184 s
+epoch 11/100  loss 0.1564  train colour Dice 0.882  183 s
+epoch 12/100  loss 0.1290  train colour Dice 0.905  183 s
+epoch 13/100  loss 0.1388  train colour Dice 0.897  183 s
+epoch 14/100  loss 0.1246  train colour Dice 0.908  183 s
+epoch 15/100  loss 0.1630  train colour Dice 0.878  183 s
+epoch 16/100  loss 0.1368  train colour Dice 0.899  183 s
+epoch 17/100  loss 0.1157  train colour Dice 0.916  183 s
+epoch 18/100  loss 0.2542  train colour Dice 0.807  183 s
+epoch 19/100  loss 0.2029  train colour Dice 0.845  183 s
+epoch 20/100  loss 0.1474  train colour Dice 0.889  | verse: clean vertebrae 0.914, clean scans 0.643, count ok 0.393, matched Dice 0.956  | rsna: clean vertebrae 0.855, clean scans 0.678, count ok 0.828, matched Dice 0.930  183 s
+epoch 21/100  loss 0.1507  train colour Dice 0.886  184 s
+epoch 22/100  loss 0.1414  train colour Dice 0.892  183 s
+epoch 23/100  loss 0.1271  train colour Dice 0.905  183 s
+epoch 24/100  loss 0.1263  train colour Dice 0.905  183 s
+epoch 25/100  loss 0.1056  train colour Dice 0.922  183 s
+epoch 26/100  loss 0.1277  train colour Dice 0.904  183 s
+epoch 27/100  loss 0.1133  train colour Dice 0.915  183 s
+epoch 28/100  loss 0.1232  train colour Dice 0.908  183 s
+epoch 29/100  loss 0.1125  train colour Dice 0.916  183 s
+epoch 30/100  loss 0.1137  train colour Dice 0.915  | verse: clean vertebrae 0.883, clean scans 0.500, count ok 0.268, matched Dice 0.953  | rsna: clean vertebrae 0.639, clean scans 0.161, count ok 0.069, matched Dice 0.879  183 s
+epoch 31/100  loss 0.1200  train colour Dice 0.910  183 s
+epoch 32/100  loss 0.1275  train colour Dice 0.904  183 s
+epoch 33/100  loss 0.1133  train colour Dice 0.917  183 s
+epoch 34/100  loss 0.0943  train colour Dice 0.930  183 s
+epoch 35/100  loss 0.1004  train colour Dice 0.925  183 s
+epoch 36/100  loss 0.0976  train colour Dice 0.927  183 s
+epoch 37/100  loss 0.1149  train colour Dice 0.917  183 s
+epoch 38/100  loss 0.1264  train colour Dice 0.906  183 s
+epoch 39/100  loss 0.1026  train colour Dice 0.922  183 s
+epoch 40/100  loss 0.0981  train colour Dice 0.927  | verse: clean vertebrae 0.971, clean scans 0.857, count ok 0.768, matched Dice 0.982  | rsna: clean vertebrae 0.955, clean scans 0.862, count ok 0.920, matched Dice 0.972  185 s
+epoch 41/100  loss 0.0965  train colour Dice 0.928  183 s
+epoch 42/100  loss 0.1010  train colour Dice 0.925  183 s
+epoch 43/100  loss 0.1034  train colour Dice 0.924  183 s
+epoch 44/100  loss 0.1019  train colour Dice 0.926  183 s
+epoch 45/100  loss 0.0917  train colour Dice 0.932  183 s
+epoch 46/100  loss 0.0909  train colour Dice 0.933  184 s
+epoch 47/100  loss 0.0913  train colour Dice 0.932  184 s
+epoch 48/100  loss 0.0869  train colour Dice 0.936  184 s
+epoch 49/100  loss 0.0847  train colour Dice 0.937  184 s
+epoch 50/100  loss 0.0775  train colour Dice 0.942  | verse: clean vertebrae 0.986, clean scans 0.946, count ok 0.821, matched Dice 0.987  | rsna: clean vertebrae 0.957, clean scans 0.874, count ok 0.908, matched Dice 0.978  184 s
+epoch 51/100  loss 0.0963  train colour Dice 0.929  184 s
+epoch 52/100  loss 0.0973  train colour Dice 0.929  184 s
+epoch 53/100  loss 0.0908  train colour Dice 0.935  184 s
+epoch 54/100  loss 0.0800  train colour Dice 0.940  184 s
+epoch 55/100  loss 0.0808  train colour Dice 0.940  184 s
+epoch 56/100  loss 0.0798  train colour Dice 0.942  184 s
+epoch 57/100  loss 0.0824  train colour Dice 0.938  184 s
+epoch 58/100  loss 0.0730  train colour Dice 0.946  184 s
+epoch 59/100  loss 0.0864  train colour Dice 0.937  185 s
+epoch 60/100  loss 0.0889  train colour Dice 0.934  | verse: clean vertebrae 0.941, clean scans 0.696, count ok 0.661, matched Dice 0.969  | rsna: clean vertebrae 0.964, clean scans 0.897, count ok 0.885, matched Dice 0.976  184 s
+epoch 61/100  loss 0.0797  train colour Dice 0.942  183 s
+epoch 62/100  loss 0.0788  train colour Dice 0.942  183 s
+epoch 63/100  loss 0.0891  train colour Dice 0.933  183 s
+epoch 64/100  loss 0.0773  train colour Dice 0.944  183 s
+epoch 65/100  loss 0.0840  train colour Dice 0.937  183 s
+epoch 66/100  loss 0.0745  train colour Dice 0.945  183 s
+epoch 67/100  loss 0.0723  train colour Dice 0.947  183 s
+epoch 68/100  loss 0.0759  train colour Dice 0.944  183 s
+epoch 69/100  loss 0.0738  train colour Dice 0.946  183 s
+epoch 70/100  loss 0.0756  train colour Dice 0.945  | verse: clean vertebrae 0.984, clean scans 0.893, count ok 0.857, matched Dice 0.990  | rsna: clean vertebrae 0.977, clean scans 0.943, count ok 0.885, matched Dice 0.982  183 s
+epoch 71/100  loss 0.0730  train colour Dice 0.947  183 s
+epoch 72/100  loss 0.0715  train colour Dice 0.947  183 s
+epoch 73/100  loss 0.0760  train colour Dice 0.944  183 s
+epoch 74/100  loss 0.0685  train colour Dice 0.951  183 s
+epoch 75/100  loss 0.0713  train colour Dice 0.948  183 s
+epoch 76/100  loss 0.0743  train colour Dice 0.945  183 s
+epoch 77/100  loss 0.0687  train colour Dice 0.950  183 s
+epoch 78/100  loss 0.0716  train colour Dice 0.948  183 s
+epoch 79/100  loss 0.0670  train colour Dice 0.950  184 s
+epoch 80/100  loss 0.0671  train colour Dice 0.950  | verse: clean vertebrae 0.982, clean scans 0.911, count ok 0.857, matched Dice 0.989  | rsna: clean vertebrae 0.945, clean scans 0.851, count ok 0.931, matched Dice 0.975  184 s
+epoch 81/100  loss 0.0722  train colour Dice 0.946  184 s
+epoch 82/100  loss 0.0683  train colour Dice 0.949  184 s
+epoch 83/100  loss 0.0690  train colour Dice 0.949  184 s
+epoch 84/100  loss 0.0693  train colour Dice 0.949  184 s
+epoch 85/100  loss 0.0681  train colour Dice 0.949  184 s
+epoch 86/100  loss 0.0680  train colour Dice 0.951  183 s
+epoch 87/100  loss 0.0661  train colour Dice 0.952  183 s
+epoch 88/100  loss 0.0666  train colour Dice 0.951  183 s
+epoch 89/100  loss 0.0691  train colour Dice 0.949  183 s
+epoch 90/100  loss 0.0733  train colour Dice 0.946  | verse: clean vertebrae 0.990, clean scans 0.946, count ok 0.839, matched Dice 0.992  | rsna: clean vertebrae 0.982, clean scans 0.954, count ok 0.966, matched Dice 0.985  183 s
+epoch 91/100  loss 0.0707  train colour Dice 0.948  183 s
+epoch 92/100  loss 0.0742  train colour Dice 0.946  183 s
+epoch 93/100  loss 0.0643  train colour Dice 0.953  183 s
+epoch 94/100  loss 0.0675  train colour Dice 0.950  183 s
+epoch 95/100  loss 0.0653  train colour Dice 0.951  183 s
+epoch 96/100  loss 0.0596  train colour Dice 0.956  183 s
+epoch 97/100  loss 0.0624  train colour Dice 0.954  183 s
+epoch 98/100  loss 0.0666  train colour Dice 0.951  184 s
+epoch 99/100  loss 0.0650  train colour Dice 0.952  183 s
+epoch 100/100  loss 0.0639  train colour Dice 0.953  | verse: clean vertebrae 0.990, clean scans 0.964, count ok 0.929, matched Dice 0.995  | rsna: clean vertebrae 0.991, clean scans 0.977, count ok 0.966, matched Dice 0.988  183 s
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log
+wandb: 
+wandb: Run history:
+wandb:                 epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇███
+wandb:                    lr ████▇▇▇▇▇▆▆▆▆▆▅▅▅▅▅▅▄▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▂▁▁
+wandb:               seconds ▁▄▂▂▃▃▆▂▂▂▂▃▃▃▂▇▃▃▆▆▆▆▆▅█▂▂▂▃▃▂▂▇▅▅▄▁▂▁▁
+wandb:            train_dice ▁▅▇▇▇▇▇▇████████████████████████████████
+wandb:            train_loss █▇▃▃▂▂▂▁▂▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:       train_loss_full █▆▄▃▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:        val_rsna_clean ▅▅▁▇▇▇█▇██
+wandb:     val_rsna_count_ok ▅▇▁██▇▇███
+wandb:    val_rsna_low_agree ▁▁█▁▁█▁▁▁▁
+wandb: val_rsna_matched_dice ▄▄▁▇▇▇█▇██
+wandb:                   +10 ...
+wandb: 
+wandb: Run summary:
+wandb:                 epoch 100
+wandb:                    lr 0.00016
+wandb:               seconds 183.07441
+wandb:            train_dice 0.95286
+wandb:            train_loss 0.06393
+wandb:       train_loss_full 0.0602
+wandb:        val_rsna_clean 0.99107
+wandb:     val_rsna_count_ok 0.96552
+wandb:    val_rsna_low_agree 0
+wandb: val_rsna_matched_dice 0.98762
+wandb:                   +10 ...
+wandb: 
+wandb: 🚀 View run four_colour at: https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/2zlrg3jp
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261214_174059-2zlrg3jp/logs
+=== prediction.py -s --dataset verse --split val: attempt 1/3 Mon Dec 14 10:51:18 PM AEDT 2026
+Uninstalled 1 package in 0.69ms
+Installed 1 package in 3ms
+/home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/checkpoint_final.pth (epoch 100): 56 of 56 verse val scans to predict -> /home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/predict_verse_val
+[1/56] sub-gl047_dir-ax: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.981, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[2/56] sub-gl059: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.985, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[3/56] sub-gl090_dir-ax: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.988, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[4/56] sub-gl240_dir-ax: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.988, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[5/56] sub-gl295_dir-ax: 10 vertebrae, 10 predicted, clean 1.00, matched Dice 0.990, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[6/56] sub-verse005: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 3 windows (min agreement 1.00), 2 s
+[7/56] sub-verse009: 16 vertebrae, 17 predicted, clean 1.00, matched Dice 0.997, colour steps off 2, 4 windows (min agreement 1.00), 3 s
+[8/56] sub-verse032: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.994, colour steps off 0, 3 windows (min agreement 0.98), 1 s
+[9/56] sub-verse040: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.993, colour steps off 0, 4 windows (min agreement 0.92), 3 s
+[10/56] sub-verse043: 15 vertebrae, 15 predicted, clean 1.00, matched Dice 0.988, colour steps off 0, 4 windows (min agreement 0.93), 2 s
+[11/56] sub-verse051: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 3 windows (min agreement 0.99), 3 s
+[12/56] sub-verse060: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[13/56] sub-verse063: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.999, colour steps off 1, 3 windows (min agreement 0.99), 1 s
+[14/56] sub-verse064: 15 vertebrae, 15 predicted, clean 1.00, matched Dice 0.993, colour steps off 1, 5 windows (min agreement 0.98), 2 s
+[15/56] sub-verse071: 4 vertebrae, 4 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 2 windows (min agreement 1.00), 2 s
+[16/56] sub-verse089: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 3 windows (min agreement 1.00), 1 s
+[17/56] sub-verse091: 16 vertebrae, 16 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 5 windows (min agreement 1.00), 4 s
+[18/56] sub-verse093: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 3 windows (min agreement 0.99), 2 s
+[19/56] sub-verse100: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 3 windows (min agreement 1.00), 4 s
+[20/56] sub-verse102: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.995, colour steps off 1, 3 windows (min agreement 0.99), 1 s
+[21/56] sub-verse104: 15 vertebrae, 16 predicted, clean 1.00, matched Dice 0.993, colour steps off 3, 5 windows (min agreement 0.94), 3 s
+[22/56] sub-verse116: 1 vertebrae, 1 predicted, clean 1.00, matched Dice 1.000, colour steps off 0, 1 windows (min agreement nan), 2 s
+[23/56] sub-verse119: 11 vertebrae, 11 predicted, clean 1.00, matched Dice 0.994, colour steps off 0, 3 windows (min agreement 0.99), 1 s
+[24/56] sub-verse130: 10 vertebrae, 10 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 3 windows (min agreement 1.00), 1 s
+[25/56] sub-verse137: 6 vertebrae, 7 predicted, clean 1.00, matched Dice 0.996, colour steps off 1, 2 windows (min agreement 0.87), 1 s
+[26/56] sub-verse138: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 3 windows (min agreement 1.00), 3 s
+[27/56] sub-verse153: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 3 windows (min agreement 1.00), 2 s
+[28/56] sub-verse230: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.990, colour steps off 0, 1 windows (min agreement nan), 1 s
+[29/56] sub-verse236: 21 vertebrae, 21 predicted, clean 0.81, matched Dice 0.956, colour steps off 0, 7 windows (min agreement 0.73), 6 s
+[30/56] sub-verse269: 16 vertebrae, 16 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 6 windows (min agreement 1.00), 3 s
+[31/56] sub-verse411_split-verse232: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.972, colour steps off 0, 1 windows (min agreement nan), 1 s
+[32/56] sub-verse411_split-verse270: 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 5 windows (min agreement 1.00), 4 s
+[33/56] sub-verse413_split-verse239: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.995, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[34/56] sub-verse413_split-verse272: 17 vertebrae, 17 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 6 windows (min agreement 0.99), 3 s
+[35/56] sub-verse415_split-verse243: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 1 windows (min agreement nan), 0 s
+[36/56] sub-verse415_split-verse275: 19 vertebrae, 19 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 7 windows (min agreement 1.00), 3 s
+[37/56] sub-verse506_dir-iso: 19 vertebrae, 19 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 7 windows (min agreement 0.98), 6 s
+[38/56] sub-verse533_dir-ax: 16 vertebrae, 16 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 6 windows (min agreement 1.00), 6 s
+[39/56] sub-verse540_dir-iso: 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 6 windows (min agreement 1.00), 7 s
+[40/56] sub-verse555_dir-iso: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 1.000, colour steps off 0, 5 windows (min agreement 1.00), 5 s
+[41/56] sub-verse558_dir-sag: 19 vertebrae, 19 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 6 windows (min agreement 1.00), 3 s
+[42/56] sub-verse570_dir-iso: 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 6 windows (min agreement 1.00), 6 s
+[43/56] sub-verse592_dir-ax: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 1.000, colour steps off 0, 4 windows (min agreement 1.00), 3 s
+[44/56] sub-verse603: 16 vertebrae, 16 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 6 windows (min agreement 0.99), 5 s
+[45/56] sub-verse618: 19 vertebrae, 19 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 6 windows (min agreement 1.00), 8 s
+[46/56] sub-verse619_dir-ax: 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 5 windows (min agreement 0.99), 4 s
+[47/56] sub-verse648_dir-iso: 9 vertebrae, 9 predicted, clean 0.78, matched Dice 0.972, colour steps off 0, 2 windows (min agreement 0.97), 2 s
+[48/56] sub-verse714_dir-iso: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 4 windows (min agreement 1.00), 3 s
+[49/56] sub-verse757: 13 vertebrae, 13 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 4 windows (min agreement 1.00), 2 s
+[50/56] sub-verse764_dir-iso: 10 vertebrae, 10 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[51/56] sub-verse805: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 4 windows (min agreement 1.00), 3 s
+[52/56] sub-verse815: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 3 windows (min agreement 1.00), 3 s
+[53/56] sub-verse817: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 4 windows (min agreement 1.00), 3 s
+[54/56] sub-verse823_dir-iso: 22 vertebrae, 22 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 7 windows (min agreement 0.99), 7 s
+[55/56] sub-verse826: 16 vertebrae, 16 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 5 windows (min agreement 1.00), 4 s
+[56/56] sub-verse835_dir-iso: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 4 windows (min agreement 1.00), 3 s
+# 4-colour vertebra separation: four_colour, verse val
+
+checkpoint final, tta True, input = ground-truth component mask, 0.7 mm
+
+## Per vertebra
+
+| vertebrae | n | clean | split | merged | matched Dice | main share |
+|---|---|---|---|---|---|---|
+| all | 626 | 0.990 | 0.005 | 0.005 | 0.994 | 0.994 |
+| cervical | 67 | 0.910 | 0.045 | 0.045 | 0.973 | 0.973 |
+| thoracic | 347 | 1.000 | 0.000 | 0.000 | 0.997 | 0.997 |
+| lumbar | 212 | 1.000 | 0.000 | 0.000 | 0.997 | 0.997 |
+
+## Per scan
+
+| scans | n | all clean | count ok | order ok | matched Dice | alignment flagged |
+|---|---|---|---|---|---|---|
+| all | 56 | 0.964 | 0.946 | 1.000 | 0.995 | 0.000 |
+| <= 6 vertebrae | 11 | 1.000 | 0.909 | 1.000 | 0.995 | 0.000 |
+| 7-12 | 24 | 0.958 | 1.000 | 1.000 | 0.994 | 0.000 |
+| 13+ | 21 | 0.952 | 0.905 | 1.000 | 0.995 | 0.000 |
+
+## Worst scans (share of clean vertebrae)
+
+| scan | n_gt | n_pred | clean | split | merged | steps_bad | min_agree |
+|---|---|---|---|---|---|---|---|
+| sub-verse648_dir-iso | 9 | 9 | 0.78 | 1 | 1 | 0 | 0.97 |
+| sub-verse236 | 21 | 21 | 0.81 | 2 | 2 | 0 | 0.73 |
+| sub-gl047_dir-ax | 9 | 9 | 1.00 | 0 | 0 | 0 | 0.99 |
+| sub-gl059 | 8 | 8 | 1.00 | 0 | 0 | 0 | 0.99 |
+| sub-gl090_dir-ax | 8 | 8 | 1.00 | 0 | 0 | 0 | 0.99 |
+| sub-gl240_dir-ax | 8 | 8 | 1.00 | 0 | 0 | 0 | 0.99 |
+| sub-gl295_dir-ax | 10 | 10 | 1.00 | 0 | 0 | 0 | 0.99 |
+| sub-verse005 | 5 | 5 | 1.00 | 0 | 0 | 0 | 1.00 |
+| sub-verse009 | 16 | 17 | 1.00 | 0 | 0 | 2 | 1.00 |
+| sub-verse032 | 5 | 5 | 1.00 | 0 | 0 | 0 | 0.98 |
+| sub-verse040 | 9 | 9 | 1.00 | 0 | 0 | 0 | 0.92 |
+| sub-verse043 | 15 | 15 | 1.00 | 0 | 0 | 0 | 0.93 |
+| sub-verse051 | 8 | 8 | 1.00 | 0 | 0 | 0 | 0.99 |
+| sub-verse060 | 6 | 6 | 1.00 | 0 | 0 | 0 | 1.00 |
+| sub-verse063 | 5 | 5 | 1.00 | 0 | 0 | 1 | 0.99 |
+
+=== prediction.py -s --dataset rsna: attempt 1/3 Mon Dec 14 10:53:56 PM AEDT 2026
+Uninstalled 1 package in 0.69ms
+Installed 1 package in 3ms
+/home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/checkpoint_final.pth (epoch 100): 87 of 87 rsna all scans to predict -> /home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/predict_rsna_all
+[1/87] 1.2.826.0.1.3680043.10633: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.984, colour steps off 0, 1 windows (min agreement nan), 1 s
+[2/87] 1.2.826.0.1.3680043.10921: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 0 s
+[3/87] 1.2.826.0.1.3680043.11827: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.991, colour steps off 0, 1 windows (min agreement nan), 1 s
+[4/87] 1.2.826.0.1.3680043.11988: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[5/87] 1.2.826.0.1.3680043.12281: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.994, colour steps off 0, 1 windows (min agreement nan), 0 s
+[6/87] 1.2.826.0.1.3680043.12292: 4 vertebrae, 5 predicted, clean 1.00, matched Dice 0.966, colour steps off 0, 1 windows (min agreement nan), 0 s
+[7/87] 1.2.826.0.1.3680043.12833: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.993, colour steps off 0, 2 windows (min agreement 0.95), 1 s
+[8/87] 1.2.826.0.1.3680043.1363: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 1 s
+[9/87] 1.2.826.0.1.3680043.14267: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[10/87] 1.2.826.0.1.3680043.1480: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.993, colour steps off 0, 1 windows (min agreement nan), 0 s
+[11/87] 1.2.826.0.1.3680043.15206: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.992, colour steps off 1, 1 windows (min agreement nan), 0 s
+[12/87] 1.2.826.0.1.3680043.1542: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[13/87] 1.2.826.0.1.3680043.1573: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 1 s
+[14/87] 1.2.826.0.1.3680043.16092: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.982, colour steps off 0, 1 windows (min agreement nan), 1 s
+[15/87] 1.2.826.0.1.3680043.16919: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.993, colour steps off 0, 1 windows (min agreement nan), 0 s
+[16/87] 1.2.826.0.1.3680043.17481: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 1 windows (min agreement nan), 0 s
+[17/87] 1.2.826.0.1.3680043.17960: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 0 s
+[18/87] 1.2.826.0.1.3680043.18480: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[19/87] 1.2.826.0.1.3680043.1868: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.992, colour steps off 0, 1 windows (min agreement nan), 0 s
+[20/87] 1.2.826.0.1.3680043.18906: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 0 s
+[21/87] 1.2.826.0.1.3680043.18935: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[22/87] 1.2.826.0.1.3680043.18968: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.984, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[23/87] 1.2.826.0.1.3680043.19021: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[24/87] 1.2.826.0.1.3680043.19333: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[25/87] 1.2.826.0.1.3680043.19388: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[26/87] 1.2.826.0.1.3680043.20120: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 1 s
+[27/87] 1.2.826.0.1.3680043.20647: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.982, colour steps off 0, 1 windows (min agreement nan), 0 s
+[28/87] 1.2.826.0.1.3680043.20928: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.992, colour steps off 0, 1 windows (min agreement nan), 0 s
+[29/87] 1.2.826.0.1.3680043.21321: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.991, colour steps off 0, 1 windows (min agreement nan), 0 s
+[30/87] 1.2.826.0.1.3680043.21651: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[31/87] 1.2.826.0.1.3680043.2243: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[32/87] 1.2.826.0.1.3680043.23904: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.984, colour steps off 0, 1 windows (min agreement nan), 1 s
+[33/87] 1.2.826.0.1.3680043.24140: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.980, colour steps off 0, 1 windows (min agreement nan), 0 s
+[34/87] 1.2.826.0.1.3680043.24606: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[35/87] 1.2.826.0.1.3680043.24617: 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.973, colour steps off 0, 2 windows (min agreement 0.97), 1 s
+[36/87] 1.2.826.0.1.3680043.24891: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.991, colour steps off 0, 1 windows (min agreement nan), 0 s
+[37/87] 1.2.826.0.1.3680043.25704: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[38/87] 1.2.826.0.1.3680043.25833: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 1 s
+[39/87] 1.2.826.0.1.3680043.26068: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[40/87] 1.2.826.0.1.3680043.26110: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[41/87] 1.2.826.0.1.3680043.26442: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[42/87] 1.2.826.0.1.3680043.26492: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 0 s
+[43/87] 1.2.826.0.1.3680043.26498: 8 vertebrae, 10 predicted, clean 1.00, matched Dice 0.944, colour steps off 5, 2 windows (min agreement 0.82), 1 s
+[44/87] 1.2.826.0.1.3680043.26740: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[45/87] 1.2.826.0.1.3680043.26898: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 1 s
+[46/87] 1.2.826.0.1.3680043.26979: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.980, colour steps off 0, 1 windows (min agreement nan), 0 s
+[47/87] 1.2.826.0.1.3680043.26990: 7 vertebrae, 7 predicted, clean 0.71, matched Dice 0.944, colour steps off 0, 1 windows (min agreement nan), 0 s
+[48/87] 1.2.826.0.1.3680043.27016: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[49/87] 1.2.826.0.1.3680043.27292: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[50/87] 1.2.826.0.1.3680043.27752: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[51/87] 1.2.826.0.1.3680043.28025: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.980, colour steps off 0, 1 windows (min agreement nan), 0 s
+[52/87] 1.2.826.0.1.3680043.28327: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.977, colour steps off 0, 1 windows (min agreement nan), 0 s
+[53/87] 1.2.826.0.1.3680043.28665: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 1 windows (min agreement nan), 0 s
+[54/87] 1.2.826.0.1.3680043.29425: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 1 windows (min agreement nan), 0 s
+[55/87] 1.2.826.0.1.3680043.30067: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.988, colour steps off 0, 1 windows (min agreement nan), 0 s
+[56/87] 1.2.826.0.1.3680043.30487: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.994, colour steps off 0, 1 windows (min agreement nan), 0 s
+[57/87] 1.2.826.0.1.3680043.30524: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.994, colour steps off 0, 1 windows (min agreement nan), 0 s
+[58/87] 1.2.826.0.1.3680043.30565: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[59/87] 1.2.826.0.1.3680043.30640: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.965, colour steps off 0, 1 windows (min agreement nan), 0 s
+[60/87] 1.2.826.0.1.3680043.31077: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.999, colour steps off 1, 2 windows (min agreement 0.99), 1 s
+[61/87] 1.2.826.0.1.3680043.3168: 4 vertebrae, 4 predicted, clean 1.00, matched Dice 0.987, colour steps off 0, 1 windows (min agreement nan), 0 s
+[62/87] 1.2.826.0.1.3680043.32071: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.974, colour steps off 0, 1 windows (min agreement nan), 0 s
+[63/87] 1.2.826.0.1.3680043.32280: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 0 s
+[64/87] 1.2.826.0.1.3680043.32370: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.991, colour steps off 0, 1 windows (min agreement nan), 1 s
+[65/87] 1.2.826.0.1.3680043.32434: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[66/87] 1.2.826.0.1.3680043.32436: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.937, colour steps off 0, 1 windows (min agreement nan), 0 s
+[67/87] 1.2.826.0.1.3680043.32590: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.980, colour steps off 0, 1 windows (min agreement nan), 0 s
+[68/87] 1.2.826.0.1.3680043.32658: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.995, colour steps off 0, 1 windows (min agreement nan), 0 s
+[69/87] 1.2.826.0.1.3680043.3376: 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.994, colour steps off 0, 2 windows (min agreement 0.99), 1 s
+[70/87] 1.2.826.0.1.3680043.3882: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 1 s
+[71/87] 1.2.826.0.1.3680043.3992: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.990, colour steps off 0, 1 windows (min agreement nan), 0 s
+[72/87] 1.2.826.0.1.3680043.4202: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 2 windows (min agreement 1.00), 1 s
+[73/87] 1.2.826.0.1.3680043.4769: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.991, colour steps off 0, 1 windows (min agreement nan), 1 s
+[74/87] 1.2.826.0.1.3680043.5002: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[75/87] 1.2.826.0.1.3680043.5671: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.997, colour steps off 0, 1 windows (min agreement nan), 0 s
+[76/87] 1.2.826.0.1.3680043.5782: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.999, colour steps off 0, 1 windows (min agreement nan), 0 s
+[77/87] 1.2.826.0.1.3680043.5783: 5 vertebrae, 5 predicted, clean 0.40, matched Dice 0.761, colour steps off 1, 1 windows (min agreement nan), 0 s
+[78/87] 1.2.826.0.1.3680043.6078: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.984, colour steps off 0, 1 windows (min agreement nan), 0 s
+[79/87] 1.2.826.0.1.3680043.6125: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.946, colour steps off 1, 1 windows (min agreement nan), 0 s
+[80/87] 1.2.826.0.1.3680043.6376: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 0 s
+[81/87] 1.2.826.0.1.3680043.780: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[82/87] 1.2.826.0.1.3680043.8024: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.990, colour steps off 0, 1 windows (min agreement nan), 0 s
+[83/87] 1.2.826.0.1.3680043.8330: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[84/87] 1.2.826.0.1.3680043.8574: 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.996, colour steps off 0, 1 windows (min agreement nan), 0 s
+[85/87] 1.2.826.0.1.3680043.8744: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.974, colour steps off 0, 1 windows (min agreement nan), 0 s
+[86/87] 1.2.826.0.1.3680043.8884: 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.998, colour steps off 0, 1 windows (min agreement nan), 0 s
+[87/87] 1.2.826.0.1.3680043.9926: 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.990, colour steps off 0, 1 windows (min agreement nan), 0 s
+# 4-colour vertebra separation: four_colour, rsna all
+
+checkpoint final, tta True, input = ground-truth component mask, 0.7 mm
+
+## Per vertebra
+
+| vertebrae | n | clean | split | merged | matched Dice | main share |
+|---|---|---|---|---|---|---|
+| all | 560 | 0.991 | 0.005 | 0.007 | 0.988 | 0.989 |
+| cervical | 430 | 0.993 | 0.005 | 0.007 | 0.986 | 0.987 |
+| thoracic | 130 | 0.985 | 0.008 | 0.008 | 0.994 | 0.994 |
+| lumbar | 0 | | | | | |
+
+## Per scan
+
+| scans | n | all clean | count ok | order ok | matched Dice | alignment flagged |
+|---|---|---|---|---|---|---|
+| all | 87 | 0.977 | 0.977 | 0.989 | 0.987 | 0.000 |
+| <= 6 vertebrae | 49 | 0.980 | 0.980 | 0.980 | 0.986 | 0.000 |
+| 7-12 | 38 | 0.974 | 0.974 | 1.000 | 0.989 | 0.000 |
+| 13+ | 0 | | | | | |
+
+## Worst scans (share of clean vertebrae)
+
+| scan | n_gt | n_pred | clean | split | merged | steps_bad | min_agree |
+|---|---|---|---|---|---|---|---|
+| 1.2.826.0.1.3680043.5783 | 5 | 5 | 0.40 | 2 | 3 | 1 | nan |
+| 1.2.826.0.1.3680043.26990 | 7 | 7 | 0.71 | 1 | 1 | 0 | nan |
+| 1.2.826.0.1.3680043.10633 | 7 | 7 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.10921 | 8 | 8 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.11827 | 7 | 7 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.11988 | 6 | 6 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.12281 | 5 | 5 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.12292 | 4 | 5 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.12833 | 9 | 9 | 1.00 | 0 | 0 | 0 | 0.95 |
+| 1.2.826.0.1.3680043.1363 | 6 | 6 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.14267 | 7 | 7 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.1480 | 5 | 5 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.15206 | 6 | 6 | 1.00 | 0 | 0 | 1 | nan |
+| 1.2.826.0.1.3680043.1542 | 6 | 6 | 1.00 | 0 | 0 | 0 | nan |
+| 1.2.826.0.1.3680043.1573 | 6 | 6 | 1.00 | 0 | 0 | 0 | nan |
+
+=== finished Mon Dec 14 10:54:42 PM AEDT 2026: training exit 0, VerSe val exit 0, RSNA exit 0

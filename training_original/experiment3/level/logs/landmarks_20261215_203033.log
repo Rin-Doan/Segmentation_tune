@@ -1,0 +1,32 @@
+landmarks.py -s (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== landmarks.py -s: attempt 1/3 Tue Dec 15 08:30:33 PM AEDT 2026
+Uninstalled 1 package in 0.48ms
+Installed 1 package in 3ms
+461 scans; models ribs (27 labels), muscles (24 labels) -> /home/rindoan/Documents/PhD/Data/segmentation/experiment3/landmarks
+  20 scans (370 s)
+  40 scans (497 s)
+  60 scans (935 s)
+  80 scans (1436 s)
+  100 scans (1816 s)
+  120 scans (2153 s)
+  140 scans (2445 s)
+  160 scans (2716 s)
+  180 scans (2984 s)
+  200 scans (3196 s)
+  220 scans (3372 s)
+  240 scans (3516 s)
+  260 scans (3621 s)
+  280 scans (3680 s)
+  300 scans (3720 s)
+  320 scans (3752 s)
+  340 scans (3775 s)
+  360 scans (3793 s)
+  380 scans (3806 s)
+  400 scans (3820 s)
+  420 scans (3832 s)
+  440 scans (3842 s)
+  460 scans (3851 s)
+  461 scans (3851 s)
+finished: 461 ok, 0 failed []
+=== finished Tue Dec 15 09:34:48 PM AEDT 2026: exit 0
+NOTIFY=0: no email. Subject would be: DGX Spark: Landmarks completed (segmentation experiment3 level)

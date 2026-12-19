@@ -1,0 +1,802 @@
+VerSe /vast/s222440401/Verse_validation: 374 scans, 0 already scored, 374 to do
+checkpoint /vast/s222440401/segmentation/experiment1/ts_finetune/checkpoint_final.pth
+results /home/s222440401/project/segmentation/training/experiment1/total_segmentator_finetune/verse
+building the 1.5 mm VerSe cache for 374 scans -> /vast/s222440401/segmentation/experiment1/ts_finetune/verse_cache_1.5mm
+  [1/374] sub-gl003_dir-ax
+  [2/374] sub-gl016_dir-ax
+  [3/374] sub-gl017
+  [4/374] sub-gl045
+  [5/374] sub-gl047_dir-ax
+  [6/374] sub-gl059
+  [7/374] sub-gl068
+  [8/374] sub-gl090_dir-ax
+  [9/374] sub-gl099
+  [10/374] sub-gl108_dir-ax
+  [11/374] sub-gl124_dir-ax
+  [12/374] sub-gl144
+  [13/374] sub-gl146_dir-ax
+  [14/374] sub-gl153
+  [15/374] sub-gl195_dir-ax
+  [16/374] sub-gl216_dir-ax
+  [17/374] sub-gl217_dir-ax
+  [18/374] sub-gl240_dir-ax
+  [19/374] sub-gl247_dir-ax
+  [20/374] sub-gl279_dir-ax
+  [21/374] sub-gl295_dir-ax
+  [22/374] sub-gl348_dir-ax
+  [23/374] sub-gl352
+  [24/374] sub-gl364_dir-ax
+  [25/374] sub-gl380
+  [26/374] sub-gl419_dir-ax
+  [27/374] sub-gl428_dir-ax
+  [28/374] sub-gl453_dir-ax
+  [29/374] sub-gl479
+  [30/374] sub-gl492_dir-ax
+  [31/374] sub-verse004
+  [32/374] sub-verse005
+  [33/374] sub-verse006
+  [34/374] sub-verse007
+  [35/374] sub-verse008
+  [36/374] sub-verse009
+  [37/374] sub-verse010
+  [38/374] sub-verse011
+  [39/374] sub-verse012
+  [40/374] sub-verse013
+  [41/374] sub-verse014
+  [42/374] sub-verse015
+  [43/374] sub-verse016
+  [44/374] sub-verse018
+  [45/374] sub-verse020
+  [46/374] sub-verse022
+  [47/374] sub-verse023
+  [48/374] sub-verse024
+  [49/374] sub-verse026
+  [50/374] sub-verse029
+  [51/374] sub-verse030
+  [52/374] sub-verse031
+  [53/374] sub-verse032
+  [54/374] sub-verse033
+  [55/374] sub-verse034
+  [56/374] sub-verse036
+  [57/374] sub-verse038
+  [58/374] sub-verse040
+  [59/374] sub-verse041
+  [60/374] sub-verse043
+  [61/374] sub-verse046
+  [62/374] sub-verse047
+  [63/374] sub-verse048
+  [64/374] sub-verse050
+  [65/374] sub-verse051
+  [66/374] sub-verse053
+  [67/374] sub-verse054
+  [68/374] sub-verse055
+  [69/374] sub-verse056
+  [70/374] sub-verse058
+  [71/374] sub-verse059
+  [72/374] sub-verse060
+  [73/374] sub-verse061
+  [74/374] sub-verse063
+  [75/374] sub-verse064
+  [76/374] sub-verse065
+  [77/374] sub-verse066
+  [78/374] sub-verse067
+  [79/374] sub-verse068
+  [80/374] sub-verse070
+  [81/374] sub-verse071
+  [82/374] sub-verse072
+  [83/374] sub-verse073
+  [84/374] sub-verse074
+  [85/374] sub-verse075
+  [86/374] sub-verse076
+  [87/374] sub-verse078
+  [88/374] sub-verse080
+  [89/374] sub-verse081
+  [90/374] sub-verse082
+  [91/374] sub-verse083
+  [92/374] sub-verse085
+  [93/374] sub-verse088
+  [94/374] sub-verse089
+  [95/374] sub-verse091
+  [96/374] sub-verse092
+  [97/374] sub-verse093
+  [98/374] sub-verse095
+  [99/374] sub-verse096
+  [100/374] sub-verse097
+  [101/374] sub-verse100
+  [102/374] sub-verse101
+  [103/374] sub-verse102
+  [104/374] sub-verse104
+  [105/374] sub-verse105
+  [106/374] sub-verse107
+  [107/374] sub-verse108
+  [108/374] sub-verse111
+  [109/374] sub-verse112
+  [110/374] sub-verse113
+  [111/374] sub-verse116
+  [112/374] sub-verse119
+  [113/374] sub-verse122
+  [114/374] sub-verse124
+  [115/374] sub-verse125
+  [116/374] sub-verse127
+  [117/374] sub-verse130
+  [118/374] sub-verse131
+  [119/374] sub-verse133
+  [120/374] sub-verse134
+  [121/374] sub-verse135
+  [122/374] sub-verse137
+  [123/374] sub-verse138
+  [124/374] sub-verse139
+  [125/374] sub-verse141
+  [126/374] sub-verse143
+  [127/374] sub-verse144
+  [128/374] sub-verse145
+  [129/374] sub-verse146
+  [130/374] sub-verse147
+  [131/374] sub-verse149
+  [132/374] sub-verse150
+  [133/374] sub-verse151
+  [134/374] sub-verse152
+  [135/374] sub-verse153
+  [136/374] sub-verse154
+  [137/374] sub-verse205
+  [138/374] sub-verse207
+  [139/374] sub-verse217
+  [140/374] sub-verse221
+  [141/374] sub-verse225
+  [142/374] sub-verse230
+  [143/374] sub-verse236
+  [144/374] sub-verse242
+  [145/374] sub-verse250
+  [146/374] sub-verse252
+  [147/374] sub-verse254
+  [148/374] sub-verse257
+  [149/374] sub-verse260
+  [150/374] sub-verse264
+  [151/374] sub-verse269
+  [152/374] sub-verse271
+  [153/374] sub-verse276
+  [154/374] sub-verse400_split-verse090
+  [155/374] sub-verse400_split-verse155
+  [156/374] sub-verse401_split-verse201
+  [157/374] sub-verse401_split-verse253
+  [158/374] sub-verse402_split-verse202
+  [159/374] sub-verse402_split-verse251
+  [160/374] sub-verse403_split-verse208
+  [161/374] sub-verse403_split-verse255
+  [162/374] sub-verse404_split-verse209
+  [163/374] sub-verse404_split-verse256
+  [164/374] sub-verse405_split-verse212
+  [165/374] sub-verse405_split-verse258
+  [166/374] sub-verse405_split-verse259
+  [167/374] sub-verse406_split-verse214
+  [168/374] sub-verse406_split-verse261
+  [169/374] sub-verse407_split-verse215
+  [170/374] sub-verse407_split-verse262
+  [171/374] sub-verse408_split-verse223
+  [172/374] sub-verse408_split-verse265
+  [173/374] sub-verse409_split-verse226
+  [174/374] sub-verse409_split-verse266
+  [175/374] sub-verse410_split-verse227
+  [176/374] sub-verse410_split-verse267
+  [177/374] sub-verse411_split-verse232
+  [178/374] sub-verse411_split-verse270
+  [179/374] sub-verse412_split-verse235
+  [180/374] sub-verse412_split-verse290
+  [181/374] sub-verse413_split-verse239
+  [182/374] sub-verse413_split-verse272
+  [183/374] sub-verse414_split-verse241
+  [184/374] sub-verse414_split-verse273
+  [185/374] sub-verse415_split-verse243
+  [186/374] sub-verse415_split-verse275
+  [187/374] sub-verse416_split-verse247
+  [188/374] sub-verse416_split-verse279
+  [189/374] sub-verse417_split-verse277
+  [190/374] sub-verse417_split-verse278
+  [191/374] sub-verse500_dir-ax
+  [192/374] sub-verse502_dir-iso
+  [193/374] sub-verse503_dir-ax
+  [194/374] sub-verse504_dir-iso
+  [195/374] sub-verse505
+  [196/374] sub-verse506_dir-iso
+  [197/374] sub-verse507_dir-ax
+  [198/374] sub-verse508_dir-ax
+  [199/374] sub-verse509_dir-iso
+  [200/374] sub-verse510_dir-ax
+  [201/374] sub-verse511_dir-ax
+  [202/374] sub-verse512_dir-iso
+  [203/374] sub-verse513
+  [204/374] sub-verse514_dir-ax
+  [205/374] sub-verse517_dir-iso
+  [206/374] sub-verse518_dir-ax
+  [207/374] sub-verse519_dir-iso
+  [208/374] sub-verse521_dir-ax
+  [209/374] sub-verse522
+  [210/374] sub-verse524_dir-iso
+  [211/374] sub-verse525_dir-sag
+  [212/374] sub-verse526_dir-iso
+  [213/374] sub-verse527_dir-ax
+  [214/374] sub-verse529
+  [215/374] sub-verse530
+  [216/374] sub-verse531
+  [217/374] sub-verse532_dir-ax
+  [218/374] sub-verse533_dir-ax
+  [219/374] sub-verse534_dir-iso
+  [220/374] sub-verse535_dir-iso
+  [221/374] sub-verse536_dir-ax
+  [222/374] sub-verse537_dir-iso
+  [223/374] sub-verse539_dir-ax
+  [224/374] sub-verse540_dir-iso
+  [225/374] sub-verse541_dir-ax
+  [226/374] sub-verse542_dir-iso
+  [227/374] sub-verse544_dir-ax
+  [228/374] sub-verse545_dir-ax
+  [229/374] sub-verse546_dir-ax
+  [230/374] sub-verse547
+  [231/374] sub-verse549
+  [232/374] sub-verse550_dir-iso
+  [233/374] sub-verse551_dir-iso
+  [234/374] sub-verse552_dir-ax
+  [235/374] sub-verse553
+  [236/374] sub-verse554
+  [237/374] sub-verse555_dir-iso
+  [238/374] sub-verse556_dir-ax
+  [239/374] sub-verse557_dir-ax
+  [240/374] sub-verse558_dir-sag
+  [241/374] sub-verse559
+  [242/374] sub-verse560_dir-iso
+  [243/374] sub-verse561_dir-sag
+  [244/374] sub-verse563_dir-iso
+  [245/374] sub-verse564_dir-iso
+  [246/374] sub-verse565_dir-ax
+  [247/374] sub-verse569
+  [248/374] sub-verse570_dir-iso
+  [249/374] sub-verse571
+  [250/374] sub-verse572_dir-sag
+  [251/374] sub-verse573
+  [252/374] sub-verse576
+  [253/374] sub-verse577_dir-ax
+  [254/374] sub-verse578_dir-iso
+  [255/374] sub-verse580
+  [256/374] sub-verse581_dir-ax
+  [257/374] sub-verse582_dir-iso
+  [258/374] sub-verse584_dir-ax
+  [259/374] sub-verse585
+  [260/374] sub-verse586_dir-iso
+  [261/374] sub-verse587_dir-iso
+  [262/374] sub-verse588
+  [263/374] sub-verse590_dir-iso
+  [264/374] sub-verse591_dir-iso
+  [265/374] sub-verse592_dir-ax
+  [266/374] sub-verse593_dir-sag
+  [267/374] sub-verse594_dir-ax
+  [268/374] sub-verse596_dir-ax
+  [269/374] sub-verse597_dir-iso
+  [270/374] sub-verse598
+  [271/374] sub-verse599_dir-iso
+  [272/374] sub-verse600_dir-ax
+  [273/374] sub-verse601
+  [274/374] sub-verse602_dir-iso
+  [275/374] sub-verse603
+  [276/374] sub-verse604_dir-iso
+  [277/374] sub-verse605_dir-sag
+  [278/374] sub-verse606
+  [279/374] sub-verse607_dir-sag
+  [280/374] sub-verse609
+  [281/374] sub-verse612
+  [282/374] sub-verse613_dir-iso
+  [283/374] sub-verse614
+  [284/374] sub-verse615
+  [285/374] sub-verse616_dir-iso
+  [286/374] sub-verse617_dir-iso
+  [287/374] sub-verse618
+  [288/374] sub-verse619_dir-ax
+  [289/374] sub-verse620_dir-iso
+  [290/374] sub-verse621
+  [291/374] sub-verse623
+  [292/374] sub-verse626_dir-iso
+  [293/374] sub-verse627
+  [294/374] sub-verse629_dir-ax
+  [295/374] sub-verse631
+  [296/374] sub-verse635
+  [297/374] sub-verse636
+  [298/374] sub-verse640
+  [299/374] sub-verse641_dir-ax
+  [300/374] sub-verse642_dir-sag
+  [301/374] sub-verse643
+  [302/374] sub-verse644
+  [303/374] sub-verse645
+  [304/374] sub-verse646_dir-iso
+  [305/374] sub-verse647_dir-sag
+  [306/374] sub-verse648_dir-iso
+  [307/374] sub-verse649_dir-sag
+  [308/374] sub-verse650_dir-iso
+  [309/374] sub-verse651_dir-iso
+  [310/374] sub-verse700_dir-sag
+  [311/374] sub-verse701
+  [312/374] sub-verse702_dir-sag
+  [313/374] sub-verse703
+  [314/374] sub-verse704_dir-iso
+  [315/374] sub-verse705
+  [316/374] sub-verse706_dir-sag
+  [317/374] sub-verse707
+  [318/374] sub-verse708_dir-iso
+  [319/374] sub-verse709
+  [320/374] sub-verse710_dir-iso
+  [321/374] sub-verse711
+  [322/374] sub-verse712_dir-iso
+  [323/374] sub-verse713
+  [324/374] sub-verse714_dir-iso
+  [325/374] sub-verse715
+  [326/374] sub-verse716_dir-iso
+  [327/374] sub-verse717
+  [328/374] sub-verse718_dir-iso
+  [329/374] sub-verse719
+  [330/374] sub-verse750_dir-ax
+  [331/374] sub-verse751_dir-sag
+  [332/374] sub-verse752_dir-ax
+  [333/374] sub-verse753
+  [334/374] sub-verse754_dir-sag
+  [335/374] sub-verse755
+  [336/374] sub-verse756_dir-iso
+  [337/374] sub-verse757
+  [338/374] sub-verse758_dir-sag
+  [339/374] sub-verse759
+  [340/374] sub-verse760_dir-iso
+  [341/374] sub-verse761
+  [342/374] sub-verse762_dir-iso
+  [343/374] sub-verse763
+  [344/374] sub-verse764_dir-iso
+  [345/374] sub-verse765
+  [346/374] sub-verse766_dir-ax
+  [347/374] sub-verse767
+  [348/374] sub-verse768_dir-ax
+  [349/374] sub-verse769
+  [350/374] sub-verse801_dir-iso
+  [351/374] sub-verse802
+  [352/374] sub-verse803_dir-iso
+  [353/374] sub-verse804_dir-iso
+  [354/374] sub-verse805
+  [355/374] sub-verse806
+  [356/374] sub-verse807_dir-ax
+  [357/374] sub-verse808_dir-iso
+  [358/374] sub-verse809_dir-iso
+  [359/374] sub-verse810_dir-iso
+  [360/374] sub-verse811_dir-ax
+  [361/374] sub-verse813_dir-sag
+  [362/374] sub-verse814
+  [363/374] sub-verse815
+  [364/374] sub-verse816
+  [365/374] sub-verse817
+  [366/374] sub-verse818_dir-ax
+  [367/374] sub-verse820_dir-ax
+  [368/374] sub-verse821
+  [369/374] sub-verse823_dir-iso
+  [370/374] sub-verse824_dir-ax
+  [371/374] sub-verse825_dir-ax
+  [372/374] sub-verse826
+  [373/374] sub-verse833_dir-ax
+  [374/374] sub-verse835_dir-iso
+loaded /vast/s222440401/segmentation/experiment1/ts_finetune/checkpoint_final.pth
+  [1/374] sub-gl003_dir-ax  finetune ordered Dice full 0.765 cut 0.592  (14 s)
+  [2/374] sub-gl016_dir-ax  finetune ordered Dice full 0.874 cut 0.669  (14 s)
+  [3/374] sub-gl017  finetune ordered Dice full 0.846 cut 0.621  (19 s)
+  [4/374] sub-gl045  finetune ordered Dice full 0.828 cut 0.576  (15 s)
+  [5/374] sub-gl047_dir-ax  finetune ordered Dice full 0.858 cut 0.645  (11 s)
+  [6/374] sub-gl059  finetune ordered Dice full 0.883 cut 0.754  (9 s)
+  [7/374] sub-gl068  finetune ordered Dice full 0.785 cut 0.586  (24 s)
+  [8/374] sub-gl090_dir-ax  finetune ordered Dice full 0.912 cut 0.697  (8 s)
+  [9/374] sub-gl099  finetune ordered Dice full 0.570 cut 0.405  (14 s)
+  [10/374] sub-gl108_dir-ax  finetune ordered Dice full 0.928 cut 0.721  (14 s)
+  [11/374] sub-gl124_dir-ax  finetune ordered Dice full 0.913 cut 0.681  (14 s)
+  [12/374] sub-gl144  finetune ordered Dice full 0.838 cut 0.550  (10 s)
+  [13/374] sub-gl146_dir-ax  finetune ordered Dice full 0.810 cut 0.525  (21 s)
+  [14/374] sub-gl153  finetune ordered Dice full 0.907 cut 0.633  (17 s)
+  [15/374] sub-gl195_dir-ax  finetune ordered Dice full 0.859 cut 0.615  (13 s)
+  [16/374] sub-gl216_dir-ax  finetune ordered Dice full 0.902 cut 0.682  (13 s)
+  [17/374] sub-gl217_dir-ax  finetune ordered Dice full 0.912 cut 0.780  (10 s)
+  [18/374] sub-gl240_dir-ax  finetune ordered Dice full 0.911 cut 0.622  (11 s)
+  [19/374] sub-gl247_dir-ax  finetune ordered Dice full 0.698 cut 0.505  (15 s)
+  [20/374] sub-gl279_dir-ax  finetune ordered Dice full 0.017 cut 0.037  (58 s)
+  [21/374] sub-gl295_dir-ax  finetune ordered Dice full 0.811 cut 0.481  (11 s)
+  [22/374] sub-gl348_dir-ax  finetune ordered Dice full 0.920 cut 0.671  (8 s)
+  [23/374] sub-gl352  finetune ordered Dice full 0.772 cut 0.536  (18 s)
+  [24/374] sub-gl364_dir-ax  finetune ordered Dice full 0.913 cut 0.804  (6 s)
+  [25/374] sub-gl380  finetune ordered Dice full 0.913 cut 0.690  (21 s)
+  [26/374] sub-gl419_dir-ax  finetune ordered Dice full 0.800 cut 0.495  (10 s)
+  [27/374] sub-gl428_dir-ax  finetune ordered Dice full 0.733 cut 0.441  (16 s)
+  [28/374] sub-gl453_dir-ax  finetune ordered Dice full 0.911 cut 0.681  (8 s)
+  [29/374] sub-gl479  finetune ordered Dice full 0.886 cut 0.651  (21 s)
+  [30/374] sub-gl492_dir-ax  finetune ordered Dice full 0.794 cut 0.487  (7 s)
+  [31/374] sub-verse004  finetune ordered Dice full 0.038 cut 0.251  (15 s)
+  [32/374] sub-verse005  finetune ordered Dice full 0.077 cut 0.291  (11 s)
+  [33/374] FAILED sub-verse006: OutOfMemoryError: CUDA out of memory. Tried to allocate 11.78 GiB. GPU 0 has a total capacity of 31.73 GiB of which 5.50 GiB is free. Including non-PyTorch memory, this process has 26.23 GiB memory in use. Of the allocated memory 25.53 GiB is allocated by PyTorch, and 340.53 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [34/374] sub-verse007  finetune ordered Dice full 0.090 cut 0.310  (21 s)
+  [35/374] sub-verse008  finetune ordered Dice full 0.113 cut 0.383  (28 s)
+  [36/374] sub-verse009  finetune ordered Dice full 0.081 cut 0.047  (75 s)
+  [37/374] sub-verse010  finetune ordered Dice full 0.036 cut 0.505  (11 s)
+  [38/374] sub-verse011  finetune ordered Dice full 0.005 cut 0.079  (19 s)
+  [39/374] sub-verse012  finetune ordered Dice full 0.075 cut 0.306  (10 s)
+  [40/374] sub-verse013  finetune ordered Dice full 0.004 cut 0.035  (304 s)
+  [41/374] sub-verse014  finetune ordered Dice full 0.004 cut 0.600  (5 s)
+  [42/374] sub-verse015  finetune ordered Dice full 0.033 cut 0.196  (17 s)
+  [43/374] sub-verse016  finetune ordered Dice full 0.002 cut 0.045  (122 s)
+  [44/374] sub-verse018  finetune ordered Dice full 0.003 cut 0.036  (189 s)
+  [45/374] sub-verse020  finetune ordered Dice full 0.006 cut 0.056  (78 s)
+  [46/374] sub-verse022  finetune ordered Dice full 0.002 cut 0.557  (15 s)
+  [47/374] sub-verse023  finetune ordered Dice full 0.037 cut 0.346  (29 s)
+  [48/374] sub-verse024  finetune ordered Dice full 0.080 cut 0.120  (51 s)
+  [49/374] sub-verse026  finetune ordered Dice full 0.016 cut 0.093  (29 s)
+  [50/374] sub-verse029  finetune ordered Dice full 0.059 cut 0.025  (244 s)
+  [51/374] sub-verse030  finetune ordered Dice full 0.006 cut 0.512  (10 s)
+  [52/374] sub-verse031  finetune ordered Dice full 0.059 cut 0.447  (12 s)
+  [53/374] sub-verse032  finetune ordered Dice full 0.132 cut 0.259  (13 s)
+  [54/374] sub-verse033  finetune ordered Dice full 0.044 cut 0.026  (75 s)
+  [55/374] sub-verse034  finetune ordered Dice full 0.037 cut 0.259  (92 s)
+  [56/374] sub-verse036  finetune ordered Dice full 0.028 cut 0.271  (13 s)
+  [57/374] sub-verse038  finetune ordered Dice full 0.025 cut 0.227  (190 s)
+  [58/374] sub-verse040  finetune ordered Dice full 0.181 cut 0.245  (178 s)
+  [59/374] FAILED sub-verse041: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.06 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.06 GiB is free. Including non-PyTorch memory, this process has 28.67 GiB memory in use. Of the allocated memory 10.47 GiB is allocated by PyTorch, and 17.84 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [60/374] sub-verse043  finetune ordered Dice full 0.034 cut 0.068  (72 s)
+  [61/374] sub-verse046  finetune ordered Dice full 0.001 cut 0.518  (7 s)
+  [62/374] sub-verse047  finetune ordered Dice full 0.024 cut 0.031  (36 s)
+  [63/374] sub-verse048  finetune ordered Dice full 0.218 cut 0.576  (5 s)
+  [64/374] sub-verse050  finetune ordered Dice full 0.029 cut 0.048  (164 s)
+  [65/374] sub-verse051  finetune ordered Dice full 0.087 cut 0.283  (208 s)
+  [66/374] sub-verse053  finetune ordered Dice full 0.016 cut 0.337  (20 s)
+  [67/374] sub-verse054  finetune ordered Dice full 0.001 cut 0.536  (7 s)
+  [68/374] sub-verse055  finetune ordered Dice full 0.007 cut 0.061  (264 s)
+  [69/374] sub-verse056  finetune ordered Dice full 0.120 cut 0.209  (36 s)
+  [70/374] sub-verse058  finetune ordered Dice full 0.010 cut 0.400  (20 s)
+  [71/374] sub-verse059  finetune ordered Dice full 0.099 cut 0.149  (8 s)
+  [72/374] sub-verse060  finetune ordered Dice full 0.193 cut 0.409  (14 s)
+  [73/374] sub-verse061  finetune ordered Dice full 0.056 cut 0.203  (310 s)
+  [74/374] sub-verse063  finetune ordered Dice full 0.046 cut 0.242  (14 s)
+  [75/374] sub-verse064  finetune ordered Dice full 0.012 cut 0.034  (60 s)
+  [76/374] sub-verse065  finetune ordered Dice full 0.009 cut 0.620  (8 s)
+  [77/374] sub-verse066  finetune ordered Dice full 0.145 cut 0.420  (26 s)
+  [78/374] sub-verse067  finetune ordered Dice full 0.000 cut 0.134  (37 s)
+  [79/374] sub-verse068  finetune ordered Dice full 0.004 cut 0.128  (269 s)
+  [80/374] sub-verse070  finetune ordered Dice full 0.041 cut 0.354  (21 s)
+  [81/374] sub-verse071  finetune ordered Dice full 0.180 cut 0.365  (62 s)
+  [82/374] sub-verse072  finetune ordered Dice full 0.003 cut 0.412  (13 s)
+  [83/374] sub-verse073  finetune ordered Dice full 0.071 cut 0.569  (21 s)
+  [84/374] FAILED sub-verse074: OutOfMemoryError: CUDA out of memory. Tried to allocate 11.20 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.48 GiB is free. Including non-PyTorch memory, this process has 30.25 GiB memory in use. Of the allocated memory 20.36 GiB is allocated by PyTorch, and 9.52 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [85/374] sub-verse075  finetune ordered Dice full 0.122 cut 0.385  (62 s)
+  [86/374] sub-verse076  finetune ordered Dice full 0.035 cut 0.516  (15 s)
+  [87/374] sub-verse078  finetune ordered Dice full 0.219 cut 0.434  (11 s)
+  [88/374] sub-verse080  finetune ordered Dice full 0.008 cut 0.032  (62 s)
+  [89/374] sub-verse081  finetune ordered Dice full 0.116 cut 0.382  (5 s)
+  [90/374] FAILED sub-verse082: OutOfMemoryError: CUDA out of memory. Tried to allocate 3.97 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.48 GiB is free. Including non-PyTorch memory, this process has 30.25 GiB memory in use. Of the allocated memory 22.50 GiB is allocated by PyTorch, and 7.38 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [91/374] sub-verse083  finetune ordered Dice full 0.003 cut 0.394  (12 s)
+  [92/374] sub-verse085  finetune ordered Dice full 0.111 cut 0.352  (13 s)
+  [93/374] sub-verse088  finetune ordered Dice full 0.067 cut 0.215  (64 s)
+  [94/374] sub-verse089  finetune ordered Dice full 0.145 cut 0.319  (17 s)
+  [95/374] sub-verse091  finetune ordered Dice full 0.000 cut 0.028  (210 s)
+  [96/374] FAILED sub-verse092: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.92 GiB. GPU 0 has a total capacity of 31.73 GiB of which 6.60 GiB is free. Including non-PyTorch memory, this process has 25.13 GiB memory in use. Of the allocated memory 13.90 GiB is allocated by PyTorch, and 10.86 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [97/374] sub-verse093  finetune ordered Dice full 0.020 cut 0.130  (52 s)
+  [98/374] sub-verse095  finetune ordered Dice full 0.004 cut 0.047  (78 s)
+  [99/374] sub-verse096  finetune ordered Dice full 0.000 cut 0.024  (245 s)
+  [100/374] sub-verse097  finetune ordered Dice full 0.000 cut 0.014  (203 s)
+  [101/374] sub-verse100  finetune ordered Dice full 0.081 cut 0.235  (248 s)
+  [102/374] sub-verse101  finetune ordered Dice full 0.001 cut 0.033  (219 s)
+  [103/374] sub-verse102  finetune ordered Dice full 0.226 cut 0.327  (23 s)
+  [104/374] sub-verse104  finetune ordered Dice full 0.036 cut 0.052  (144 s)
+  [105/374] sub-verse105  finetune ordered Dice full 0.108 cut 0.251  (19 s)
+  [106/374] sub-verse107  finetune ordered Dice full 0.171 cut 0.305  (74 s)
+  [107/374] FAILED sub-verse108: OutOfMemoryError: CUDA out of memory. Tried to allocate 10.84 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.65 GiB is free. Including non-PyTorch memory, this process has 30.08 GiB memory in use. Of the allocated memory 21.90 GiB is allocated by PyTorch, and 7.82 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [108/374] sub-verse111  finetune ordered Dice full 0.060 cut 0.391  (26 s)
+  [109/374] sub-verse112  finetune ordered Dice full 0.013 cut 0.028  (156 s)
+  [110/374] sub-verse113  finetune ordered Dice full 0.070 cut 0.516  (11 s)
+  [111/374] sub-verse116  finetune ordered Dice full 0.000 cut n/a  (15 s)
+  [112/374] sub-verse119  finetune ordered Dice full 0.094 cut 0.067  (9 s)
+  [113/374] sub-verse122  finetune ordered Dice full 0.001 cut 0.024  (39 s)
+  [114/374] sub-verse124  finetune ordered Dice full 0.073 cut 0.403  (18 s)
+  [115/374] sub-verse125  finetune ordered Dice full 0.023 cut 0.084  (97 s)
+  [116/374] sub-verse127  finetune ordered Dice full 0.004 cut 0.035  (201 s)
+  [117/374] sub-verse130  finetune ordered Dice full 0.067 cut 0.169  (22 s)
+  [118/374] sub-verse131  finetune ordered Dice full 0.051 cut 0.235  (12 s)
+  [119/374] sub-verse133  finetune ordered Dice full 0.061 cut 0.170  (258 s)
+  [120/374] sub-verse134  finetune ordered Dice full 0.090 cut 0.530  (9 s)
+  [121/374] sub-verse135  finetune ordered Dice full 0.036 cut 0.025  (253 s)
+  [122/374] sub-verse137  finetune ordered Dice full 0.091 cut 0.387  (19 s)
+  [123/374] sub-verse138  finetune ordered Dice full 0.038 cut 0.247  (138 s)
+  [124/374] sub-verse139  finetune ordered Dice full 0.004 cut 0.433  (9 s)
+  [125/374] sub-verse141  finetune ordered Dice full 0.053 cut 0.024  (33 s)
+  [126/374] sub-verse143  finetune ordered Dice full 0.001 cut 0.548  (9 s)
+  [127/374] sub-verse144  finetune ordered Dice full 0.119 cut 0.261  (35 s)
+  [128/374] sub-verse145  finetune ordered Dice full 0.044 cut 0.038  (202 s)
+  [129/374] sub-verse146  finetune ordered Dice full 0.115 cut 0.516  (4 s)
+  [130/374] sub-verse147  finetune ordered Dice full 0.203 cut 0.550  (7 s)
+  [131/374] sub-verse149  finetune ordered Dice full 0.159 cut 0.412  (19 s)
+  [132/374] sub-verse150  finetune ordered Dice full 0.160 cut 0.249  (14 s)
+  [133/374] sub-verse151  finetune ordered Dice full 0.041 cut 0.013  (321 s)
+  [134/374] sub-verse152  finetune ordered Dice full 0.138 cut 0.386  (15 s)
+  [135/374] sub-verse153  finetune ordered Dice full 0.087 cut 0.224  (28 s)
+  [136/374] FAILED sub-verse154: OutOfMemoryError: CUDA out of memory. Tried to allocate 1.67 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.65 GiB is free. Including non-PyTorch memory, this process has 30.08 GiB memory in use. Of the allocated memory 27.99 GiB is allocated by PyTorch, and 1.72 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [137/374] sub-verse205  finetune ordered Dice full 0.891 cut 0.840  (2 s)
+  [138/374] sub-verse207  finetune ordered Dice full 0.868 cut 0.773  (7 s)
+  [139/374] sub-verse217  finetune ordered Dice full 0.904 cut 0.721  (23 s)
+  [140/374] sub-verse221  finetune ordered Dice full 0.913 cut 0.691  (53 s)
+  [141/374] sub-verse225  finetune ordered Dice full 0.911 cut 0.879  (10 s)
+  [142/374] sub-verse230  finetune ordered Dice full 0.903 cut 0.617  (13 s)
+  [143/374] FAILED sub-verse236: OutOfMemoryError: CUDA out of memory. Tried to allocate 6.98 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.65 GiB is free. Including non-PyTorch memory, this process has 30.08 GiB memory in use. Of the allocated memory 13.08 GiB is allocated by PyTorch, and 16.64 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [144/374] sub-verse242  finetune ordered Dice full 0.888 cut 0.703  (8 s)
+  [145/374] sub-verse250  finetune ordered Dice full 0.909 cut 0.799  (8 s)
+  [146/374] sub-verse252  finetune ordered Dice full 0.015 cut 0.037  (37 s)
+  [147/374] sub-verse254  finetune ordered Dice full 0.046 cut 0.021  (45 s)
+  [148/374] sub-verse257  finetune ordered Dice full 0.013 cut 0.330  (14 s)
+  [149/374] sub-verse260  finetune ordered Dice full 0.052 cut 0.033  (31 s)
+  [150/374] sub-verse264  finetune ordered Dice full 0.001 cut 0.030  (430 s)
+  [151/374] sub-verse269  finetune ordered Dice full 0.000 cut 0.044  (42 s)
+  [152/374] sub-verse271  finetune ordered Dice full 0.029 cut 0.016  (117 s)
+  [153/374] sub-verse276  finetune ordered Dice full 0.049 cut 0.045  (48 s)
+  [154/374] sub-verse400_split-verse090  finetune ordered Dice full 0.911 cut 0.785  (7 s)
+  [155/374] sub-verse400_split-verse155  finetune ordered Dice full 0.036 cut 0.061  (37 s)
+  [156/374] sub-verse401_split-verse201  finetune ordered Dice full 0.866 cut 0.656  (13 s)
+  [157/374] sub-verse401_split-verse253  finetune ordered Dice full 0.011 cut 0.054  (221 s)
+  [158/374] sub-verse402_split-verse202  finetune ordered Dice full 0.914 cut 0.659  (5 s)
+  [159/374] sub-verse402_split-verse251  finetune ordered Dice full 0.045 cut 0.027  (123 s)
+  [160/374] sub-verse403_split-verse208  finetune ordered Dice full 0.905 cut 0.666  (15 s)
+  [161/374] sub-verse403_split-verse255  finetune ordered Dice full 0.031 cut 0.019  (249 s)
+  [162/374] sub-verse404_split-verse209  finetune ordered Dice full 0.910 cut 0.745  (8 s)
+  [163/374] sub-verse404_split-verse256  finetune ordered Dice full 0.006 cut 0.022  (67 s)
+  [164/374] sub-verse405_split-verse212  finetune ordered Dice full 0.917 cut 0.730  (18 s)
+  [165/374] sub-verse405_split-verse258  finetune ordered Dice full 0.000 cut 0.050  (16 s)
+  [166/374] sub-verse405_split-verse259  finetune ordered Dice full 0.114 cut 0.341  (40 s)
+  [167/374] sub-verse406_split-verse214  finetune ordered Dice full 0.913 cut 0.757  (23 s)
+  [168/374] sub-verse406_split-verse261  finetune ordered Dice full 0.042 cut 0.025  (49 s)
+  [169/374] sub-verse407_split-verse215  finetune ordered Dice full 0.904 cut 0.818  (4 s)
+  [170/374] sub-verse407_split-verse262  finetune ordered Dice full 0.081 cut 0.036  (32 s)
+  [171/374] sub-verse408_split-verse223  finetune ordered Dice full 0.899 cut 0.760  (22 s)
+  [172/374] sub-verse408_split-verse265  finetune ordered Dice full 0.001 cut 0.027  (102 s)
+  [173/374] sub-verse409_split-verse226  finetune ordered Dice full 0.874 cut 0.765  (59 s)
+  [174/374] sub-verse409_split-verse266  finetune ordered Dice full 0.000 cut 0.050  (86 s)
+  [175/374] sub-verse410_split-verse227  finetune ordered Dice full 0.903 cut 0.853  (31 s)
+  [176/374] sub-verse410_split-verse267  finetune ordered Dice full 0.000 cut 0.031  (62 s)
+  [177/374] sub-verse411_split-verse232  finetune ordered Dice full 0.884 cut 0.744  (12 s)
+  [178/374] sub-verse411_split-verse270  finetune ordered Dice full 0.022 cut 0.032  (151 s)
+  [179/374] sub-verse412_split-verse235  finetune ordered Dice full 0.928 cut 0.724  (25 s)
+  [180/374] sub-verse412_split-verse290  finetune ordered Dice full 0.074 cut 0.015  (122 s)
+  [181/374] sub-verse413_split-verse239  finetune ordered Dice full 0.900 cut 0.662  (22 s)
+  [182/374] sub-verse413_split-verse272  finetune ordered Dice full 0.013 cut 0.059  (66 s)
+  [183/374] sub-verse414_split-verse241  finetune ordered Dice full 0.900 cut 0.809  (8 s)
+  [184/374] sub-verse414_split-verse273  finetune ordered Dice full 0.024 cut 0.030  (29 s)
+  [185/374] sub-verse415_split-verse243  finetune ordered Dice full 0.921 cut 0.733  (7 s)
+  [186/374] sub-verse415_split-verse275  finetune ordered Dice full 0.001 cut 0.027  (55 s)
+  [187/374] sub-verse416_split-verse247  finetune ordered Dice full 0.911 cut 0.786  (6 s)
+  [188/374] sub-verse416_split-verse279  finetune ordered Dice full 0.039 cut 0.017  (223 s)
+  [189/374] sub-verse417_split-verse277  finetune ordered Dice full 0.016 cut 0.050  (19 s)
+  [190/374] sub-verse417_split-verse278  finetune ordered Dice full 0.050 cut 0.312  (14 s)
+  [191/374] sub-verse500_dir-ax  finetune ordered Dice full 0.034 cut 0.195  (170 s)
+  [192/374] FAILED sub-verse502_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 10.93 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.60 GiB is free. Including non-PyTorch memory, this process has 30.12 GiB memory in use. Of the allocated memory 19.87 GiB is allocated by PyTorch, and 9.89 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [193/374] sub-verse503_dir-ax  finetune ordered Dice full 0.044 cut 0.360  (31 s)
+  [194/374] sub-verse504_dir-iso  finetune ordered Dice full 0.147 cut 0.260  (206 s)
+  [195/374] FAILED sub-verse505: OutOfMemoryError: CUDA out of memory. Tried to allocate 8.79 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.60 GiB is free. Including non-PyTorch memory, this process has 30.12 GiB memory in use. Of the allocated memory 14.20 GiB is allocated by PyTorch, and 15.56 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [196/374] FAILED sub-verse506_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 9.40 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.98 GiB is free. Including non-PyTorch memory, this process has 29.75 GiB memory in use. Of the allocated memory 17.41 GiB is allocated by PyTorch, and 11.97 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [197/374] sub-verse507_dir-ax  finetune ordered Dice full 0.070 cut 0.350  (43 s)
+  [198/374] FAILED sub-verse508_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 11.20 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.86 GiB is free. Including non-PyTorch memory, this process has 29.87 GiB memory in use. Of the allocated memory 20.74 GiB is allocated by PyTorch, and 8.77 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [199/374] sub-verse509_dir-iso  finetune ordered Dice full 0.025 cut 0.028  (273 s)
+  [200/374] FAILED sub-verse510_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 3.06 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.86 GiB is free. Including non-PyTorch memory, this process has 29.87 GiB memory in use. Of the allocated memory 20.23 GiB is allocated by PyTorch, and 9.28 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [201/374] sub-verse511_dir-ax  finetune ordered Dice full 0.000 cut 0.019  (330 s)
+  [202/374] FAILED sub-verse512_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 10.30 GiB. GPU 0 has a total capacity of 31.73 GiB of which 82.44 MiB is free. Including non-PyTorch memory, this process has 31.65 GiB memory in use. Of the allocated memory 19.43 GiB is allocated by PyTorch, and 11.85 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [203/374] FAILED sub-verse513: OutOfMemoryError: CUDA out of memory. Tried to allocate 10.54 GiB. GPU 0 has a total capacity of 31.73 GiB of which 82.44 MiB is free. Including non-PyTorch memory, this process has 31.65 GiB memory in use. Of the allocated memory 19.57 GiB is allocated by PyTorch, and 11.71 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [204/374] sub-verse514_dir-ax  finetune ordered Dice full 0.024 cut 0.027  (222 s)
+  [205/374] sub-verse517_dir-iso  finetune ordered Dice full 0.024 cut 0.044  (229 s)
+  [206/374] FAILED sub-verse518_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 8.21 GiB. GPU 0 has a total capacity of 31.73 GiB of which 6.98 GiB is free. Including non-PyTorch memory, this process has 24.75 GiB memory in use. Of the allocated memory 14.01 GiB is allocated by PyTorch, and 10.37 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [207/374] FAILED sub-verse519_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 3.67 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.54 GiB is free. Including non-PyTorch memory, this process has 28.19 GiB memory in use. Of the allocated memory 24.73 GiB is allocated by PyTorch, and 3.10 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [208/374] sub-verse521_dir-ax  finetune ordered Dice full 0.026 cut 0.020  (178 s)
+  [209/374] sub-verse522  finetune ordered Dice full 0.112 cut 0.175  (187 s)
+  [210/374] FAILED sub-verse524_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.99 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.54 GiB is free. Including non-PyTorch memory, this process has 28.19 GiB memory in use. Of the allocated memory 21.24 GiB is allocated by PyTorch, and 6.59 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [211/374] sub-verse525_dir-sag  finetune ordered Dice full 0.058 cut 0.263  (72 s)
+  [212/374] sub-verse526_dir-iso  finetune ordered Dice full 0.003 cut 0.025  (281 s)
+  [213/374] sub-verse527_dir-ax  finetune ordered Dice full 0.048 cut 0.122  (260 s)
+  [214/374] sub-verse529  finetune ordered Dice full 0.006 cut 0.085  (157 s)
+  [215/374] sub-verse530  finetune ordered Dice full 0.050 cut 0.257  (403 s)
+  [216/374] sub-verse531  finetune ordered Dice full 0.030 cut 0.024  (238 s)
+  [217/374] FAILED sub-verse532_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.04 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.48 GiB is free. Including non-PyTorch memory, this process has 29.25 GiB memory in use. Of the allocated memory 17.34 GiB is allocated by PyTorch, and 11.54 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [218/374] sub-verse533_dir-ax  finetune ordered Dice full 0.043 cut 0.015  (282 s)
+  [219/374] sub-verse534_dir-iso  finetune ordered Dice full 0.130 cut 0.255  (285 s)
+  [220/374] sub-verse535_dir-iso  finetune ordered Dice full 0.065 cut 0.148  (332 s)
+  [221/374] sub-verse536_dir-ax  finetune ordered Dice full 0.020 cut 0.070  (325 s)
+  [222/374] sub-verse537_dir-iso  finetune ordered Dice full 0.010 cut 0.186  (260 s)
+  [223/374] FAILED sub-verse539_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.54 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.34 GiB is free. Including non-PyTorch memory, this process has 27.39 GiB memory in use. Of the allocated memory 19.40 GiB is allocated by PyTorch, and 7.63 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [224/374] FAILED sub-verse540_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 10.80 GiB. GPU 0 has a total capacity of 31.73 GiB of which 8.15 GiB is free. Including non-PyTorch memory, this process has 23.58 GiB memory in use. Of the allocated memory 19.62 GiB is allocated by PyTorch, and 3.60 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [225/374] sub-verse541_dir-ax  finetune ordered Dice full 0.084 cut 0.241  (195 s)
+  [226/374] FAILED sub-verse542_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 9.95 GiB. GPU 0 has a total capacity of 31.73 GiB of which 8.53 GiB is free. Including non-PyTorch memory, this process has 23.20 GiB memory in use. Of the allocated memory 18.45 GiB is allocated by PyTorch, and 4.39 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [227/374] sub-verse544_dir-ax  finetune ordered Dice full 0.007 cut 0.057  (100 s)
+  [228/374] sub-verse545_dir-ax  finetune ordered Dice full 0.048 cut 0.221  (192 s)
+  [229/374] sub-verse546_dir-ax  finetune ordered Dice full 0.051 cut 0.321  (118 s)
+  [230/374] FAILED sub-verse547: OutOfMemoryError: CUDA out of memory. Tried to allocate 11.82 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.38 GiB is free. Including non-PyTorch memory, this process has 30.35 GiB memory in use. Of the allocated memory 23.83 GiB is allocated by PyTorch, and 6.16 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [231/374] FAILED sub-verse549: OutOfMemoryError: CUDA out of memory. Tried to allocate 6.85 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.26 GiB is free. Including non-PyTorch memory, this process has 30.47 GiB memory in use. Of the allocated memory 28.87 GiB is allocated by PyTorch, and 1.23 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [232/374] sub-verse550_dir-iso  finetune ordered Dice full 0.025 cut 0.324  (146 s)
+  [233/374] FAILED sub-verse551_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.67 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.55 GiB is free. Including non-PyTorch memory, this process has 29.18 GiB memory in use. Of the allocated memory 14.37 GiB is allocated by PyTorch, and 14.44 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [234/374] FAILED sub-verse552_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 6.46 GiB. GPU 0 has a total capacity of 31.73 GiB of which 5.94 GiB is free. Including non-PyTorch memory, this process has 25.79 GiB memory in use. Of the allocated memory 11.27 GiB is allocated by PyTorch, and 14.16 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [235/374] sub-verse553  finetune ordered Dice full 0.000 cut 0.031  (235 s)
+  [236/374] FAILED sub-verse554: OutOfMemoryError: CUDA out of memory. Tried to allocate 5.06 GiB. GPU 0 has a total capacity of 31.73 GiB of which 900.44 MiB is free. Including non-PyTorch memory, this process has 30.85 GiB memory in use. Of the allocated memory 21.52 GiB is allocated by PyTorch, and 8.97 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [237/374] sub-verse555_dir-iso  finetune ordered Dice full 0.036 cut 0.118  (329 s)
+  [238/374] FAILED sub-verse556_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 5.24 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.03 GiB is free. Including non-PyTorch memory, this process has 27.70 GiB memory in use. Of the allocated memory 17.04 GiB is allocated by PyTorch, and 10.30 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [239/374] sub-verse557_dir-ax  finetune ordered Dice full 0.030 cut 0.021  (267 s)
+  [240/374] sub-verse558_dir-sag  finetune ordered Dice full 0.000 cut 0.033  (48 s)
+  [241/374] sub-verse559  finetune ordered Dice full 0.000 cut 0.034  (169 s)
+  [242/374] sub-verse560_dir-iso  finetune ordered Dice full 0.097 cut 0.037  (199 s)
+  [243/374] sub-verse561_dir-sag  finetune ordered Dice full 0.054 cut 0.024  (133 s)
+  [244/374] FAILED sub-verse563_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.22 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.72 GiB is free. Including non-PyTorch memory, this process has 28.01 GiB memory in use. Of the allocated memory 13.46 GiB is allocated by PyTorch, and 14.19 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [245/374] sub-verse564_dir-iso  finetune ordered Dice full 0.084 cut 0.196  (248 s)
+  [246/374] sub-verse565_dir-ax  finetune ordered Dice full 0.045 cut 0.097  (278 s)
+  [247/374] sub-verse569  finetune ordered Dice full 0.002 cut 0.025  (199 s)
+  [248/374] FAILED sub-verse570_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.59 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.00 GiB is free. Including non-PyTorch memory, this process has 29.73 GiB memory in use. Of the allocated memory 19.62 GiB is allocated by PyTorch, and 9.75 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [249/374] sub-verse571  finetune ordered Dice full 0.003 cut 0.035  (190 s)
+  [250/374] sub-verse572_dir-sag  finetune ordered Dice full 0.076 cut 0.384  (24 s)
+  [251/374] FAILED sub-verse573: OutOfMemoryError: CUDA out of memory. Tried to allocate 12.87 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.62 GiB is free. Including non-PyTorch memory, this process has 29.11 GiB memory in use. Of the allocated memory 27.83 GiB is allocated by PyTorch, and 937.99 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [252/374] sub-verse576  finetune ordered Dice full 0.029 cut 0.029  (317 s)
+  [253/374] FAILED sub-verse577_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.42 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.62 GiB is free. Including non-PyTorch memory, this process has 29.11 GiB memory in use. Of the allocated memory 18.89 GiB is allocated by PyTorch, and 9.86 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [254/374] sub-verse578_dir-iso  finetune ordered Dice full 0.049 cut 0.150  (118 s)
+  [255/374] sub-verse580  finetune ordered Dice full 0.073 cut 0.148  (225 s)
+  [256/374] FAILED sub-verse581_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.12 GiB. GPU 0 has a total capacity of 31.73 GiB of which 6.32 GiB is free. Including non-PyTorch memory, this process has 25.41 GiB memory in use. Of the allocated memory 13.37 GiB is allocated by PyTorch, and 11.68 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [257/374] FAILED sub-verse582_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 5.89 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.44 GiB is free. Including non-PyTorch memory, this process has 27.29 GiB memory in use. Of the allocated memory 24.94 GiB is allocated by PyTorch, and 1.99 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [258/374] FAILED sub-verse584_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.99 GiB. GPU 0 has a total capacity of 31.73 GiB of which 7.38 GiB is free. Including non-PyTorch memory, this process has 24.35 GiB memory in use. Of the allocated memory 13.53 GiB is allocated by PyTorch, and 10.46 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [259/374] sub-verse585  finetune ordered Dice full 0.049 cut 0.035  (199 s)
+  [260/374] FAILED sub-verse586_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.71 GiB. GPU 0 has a total capacity of 31.73 GiB of which 958.44 MiB is free. Including non-PyTorch memory, this process has 30.79 GiB memory in use. Of the allocated memory 20.10 GiB is allocated by PyTorch, and 10.33 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [261/374] FAILED sub-verse587_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.31 GiB. GPU 0 has a total capacity of 31.73 GiB of which 5.52 GiB is free. Including non-PyTorch memory, this process has 26.21 GiB memory in use. Of the allocated memory 13.46 GiB is allocated by PyTorch, and 12.39 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [262/374] sub-verse588  finetune ordered Dice full 0.059 cut 0.035  (249 s)
+  [263/374] sub-verse590_dir-iso  finetune ordered Dice full 0.008 cut 0.192  (246 s)
+  [264/374] sub-verse591_dir-iso  finetune ordered Dice full 0.021 cut 0.238  (219 s)
+  [265/374] sub-verse592_dir-ax  finetune ordered Dice full 0.022 cut 0.176  (188 s)
+  [266/374] FAILED sub-verse593_dir-sag: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.80 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.03 GiB is free. Including non-PyTorch memory, this process has 27.70 GiB memory in use. Of the allocated memory 14.88 GiB is allocated by PyTorch, and 12.46 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [267/374] sub-verse594_dir-ax  finetune ordered Dice full 0.015 cut 0.153  (197 s)
+  [268/374] sub-verse596_dir-ax  finetune ordered Dice full 0.003 cut 0.151  (137 s)
+  [269/374] sub-verse597_dir-iso  finetune ordered Dice full 0.088 cut 0.279  (238 s)
+  [270/374] FAILED sub-verse598: OutOfMemoryError: CUDA out of memory. Tried to allocate 5.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.03 GiB is free. Including non-PyTorch memory, this process has 27.70 GiB memory in use. Of the allocated memory 16.28 GiB is allocated by PyTorch, and 11.06 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [271/374] FAILED sub-verse599_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 8.21 GiB. GPU 0 has a total capacity of 31.73 GiB of which 8.08 GiB is free. Including non-PyTorch memory, this process has 23.64 GiB memory in use. Of the allocated memory 15.79 GiB is allocated by PyTorch, and 7.49 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [272/374] sub-verse600_dir-ax  finetune ordered Dice full 0.008 cut 0.240  (275 s)
+  [273/374] FAILED sub-verse601: OutOfMemoryError: CUDA out of memory. Tried to allocate 9.50 GiB. GPU 0 has a total capacity of 31.73 GiB of which 8.80 GiB is free. Including non-PyTorch memory, this process has 22.93 GiB memory in use. Of the allocated memory 17.62 GiB is allocated by PyTorch, and 4.95 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [274/374] FAILED sub-verse602_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 13.54 GiB. GPU 0 has a total capacity of 31.73 GiB of which 13.26 GiB is free. Including non-PyTorch memory, this process has 18.47 GiB memory in use. Of the allocated memory 14.61 GiB is allocated by PyTorch, and 3.49 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [275/374] sub-verse603  finetune ordered Dice full 0.081 cut 0.032  (420 s)
+  [276/374] sub-verse604_dir-iso  finetune ordered Dice full 0.031 cut 0.199  (205 s)
+  [277/374] sub-verse605_dir-sag  finetune ordered Dice full 0.028 cut 0.025  (182 s)
+  [278/374] sub-verse606  finetune ordered Dice full 0.000 cut 0.051  (229 s)
+  [279/374] sub-verse607_dir-sag  finetune ordered Dice full 0.034 cut 0.011  (200 s)
+  [280/374] sub-verse609  finetune ordered Dice full 0.022 cut 0.134  (164 s)
+  [281/374] sub-verse612  finetune ordered Dice full 0.013 cut 0.301  (127 s)
+  [282/374] sub-verse613_dir-iso  finetune ordered Dice full 0.025 cut 0.038  (99 s)
+  [283/374] sub-verse614  finetune ordered Dice full 0.085 cut 0.137  (270 s)
+  [284/374] sub-verse615  finetune ordered Dice full 0.010 cut 0.028  (347 s)
+  [285/374] sub-verse616_dir-iso  finetune ordered Dice full 0.064 cut 0.138  (181 s)
+  [286/374] sub-verse617_dir-iso  finetune ordered Dice full 0.078 cut 0.178  (202 s)
+  [287/374] FAILED sub-verse618: OutOfMemoryError: CUDA out of memory. Tried to allocate 5.72 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.45 GiB is free. Including non-PyTorch memory, this process has 30.28 GiB memory in use. Of the allocated memory 24.25 GiB is allocated by PyTorch, and 5.66 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [288/374] sub-verse619_dir-ax  finetune ordered Dice full 0.033 cut 0.038  (269 s)
+  [289/374] sub-verse620_dir-iso  finetune ordered Dice full 0.032 cut 0.021  (46 s)
+  [290/374] sub-verse621  finetune ordered Dice full 0.113 cut 0.225  (230 s)
+  [291/374] sub-verse623  finetune ordered Dice full 0.019 cut 0.020  (284 s)
+  [292/374] sub-verse626_dir-iso  finetune ordered Dice full 0.040 cut 0.023  (311 s)
+  [293/374] sub-verse627  finetune ordered Dice full 0.065 cut 0.210  (247 s)
+  [294/374] sub-verse629_dir-ax  finetune ordered Dice full 0.112 cut 0.356  (121 s)
+  [295/374] sub-verse631  finetune ordered Dice full 0.044 cut 0.037  (268 s)
+  [296/374] sub-verse635  finetune ordered Dice full 0.081 cut 0.261  (291 s)
+  [297/374] sub-verse636  finetune ordered Dice full 0.016 cut 0.034  (275 s)
+  [298/374] sub-verse640  finetune ordered Dice full 0.104 cut 0.071  (199 s)
+  [299/374] sub-verse641_dir-ax  finetune ordered Dice full 0.896 cut 0.817  (85 s)
+  [300/374] sub-verse642_dir-sag  finetune ordered Dice full 0.036 cut 0.023  (121 s)
+  [301/374] sub-verse643  finetune ordered Dice full 0.000 cut 0.132  (140 s)
+  [302/374] sub-verse644  finetune ordered Dice full 0.061 cut 0.039  (71 s)
+  [303/374] sub-verse645  finetune ordered Dice full 0.034 cut 0.081  (88 s)
+  [304/374] FAILED sub-verse646_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 8.86 GiB. GPU 0 has a total capacity of 31.73 GiB of which 7.24 GiB is free. Including non-PyTorch memory, this process has 24.49 GiB memory in use. Of the allocated memory 16.44 GiB is allocated by PyTorch, and 7.69 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [305/374] sub-verse647_dir-sag  finetune ordered Dice full 0.875 cut 0.749  (5 s)
+  [306/374] sub-verse648_dir-iso  finetune ordered Dice full 0.831 cut 0.605  (109 s)
+  [307/374] sub-verse649_dir-sag  finetune ordered Dice full 0.003 cut 0.032  (190 s)
+  [308/374] sub-verse650_dir-iso  finetune ordered Dice full 0.799 cut 0.626  (96 s)
+  [309/374] sub-verse651_dir-iso  finetune ordered Dice full 0.906 cut 0.841  (41 s)
+  [310/374] FAILED sub-verse700_dir-sag: OutOfMemoryError: CUDA out of memory. Tried to allocate 3.94 GiB. GPU 0 has a total capacity of 31.73 GiB of which 292.44 MiB is free. Including non-PyTorch memory, this process has 31.44 GiB memory in use. Of the allocated memory 25.66 GiB is allocated by PyTorch, and 5.43 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [311/374] sub-verse701  finetune ordered Dice full 0.043 cut 0.282  (307 s)
+  [312/374] sub-verse702_dir-sag  finetune ordered Dice full 0.045 cut 0.162  (289 s)
+  [313/374] sub-verse703  finetune ordered Dice full 0.064 cut 0.181  (156 s)
+  [314/374] sub-verse704_dir-iso  finetune ordered Dice full 0.001 cut 0.038  (357 s)
+  [315/374] sub-verse705  finetune ordered Dice full 0.000 cut 0.031  (276 s)
+  [316/374] FAILED sub-verse706_dir-sag: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.04 GiB. GPU 0 has a total capacity of 31.73 GiB of which 1.73 GiB is free. Including non-PyTorch memory, this process has 30.00 GiB memory in use. Of the allocated memory 17.33 GiB is allocated by PyTorch, and 12.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [317/374] sub-verse707  finetune ordered Dice full 0.007 cut 0.216  (236 s)
+  [318/374] sub-verse708_dir-iso  finetune ordered Dice full 0.022 cut 0.058  (270 s)
+  [319/374] sub-verse709  finetune ordered Dice full 0.057 cut 0.252  (198 s)
+  [320/374] sub-verse710_dir-iso  finetune ordered Dice full 0.070 cut 0.090  (105 s)
+  [321/374] sub-verse711  finetune ordered Dice full 0.012 cut 0.164  (298 s)
+  [322/374] sub-verse712_dir-iso  finetune ordered Dice full 0.015 cut 0.166  (201 s)
+  [323/374] sub-verse713  finetune ordered Dice full 0.014 cut 0.143  (235 s)
+  [324/374] sub-verse714_dir-iso  finetune ordered Dice full 0.060 cut 0.141  (190 s)
+  [325/374] sub-verse715  finetune ordered Dice full 0.052 cut 0.142  (387 s)
+  [326/374] sub-verse716_dir-iso  finetune ordered Dice full 0.093 cut 0.213  (287 s)
+  [327/374] FAILED sub-verse717: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.50 GiB. GPU 0 has a total capacity of 31.73 GiB of which 5.60 GiB is free. Including non-PyTorch memory, this process has 26.13 GiB memory in use. Of the allocated memory 13.66 GiB is allocated by PyTorch, and 12.11 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [328/374] sub-verse718_dir-iso  finetune ordered Dice full 0.101 cut 0.326  (125 s)
+  [329/374] sub-verse719  finetune ordered Dice full 0.149 cut 0.247  (171 s)
+  [330/374] sub-verse750_dir-ax  finetune ordered Dice full 0.033 cut 0.024  (349 s)
+  [331/374] sub-verse751_dir-sag  finetune ordered Dice full 0.029 cut 0.098  (280 s)
+  [332/374] FAILED sub-verse752_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 5.31 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.26 GiB is free. Including non-PyTorch memory, this process has 29.47 GiB memory in use. Of the allocated memory 22.55 GiB is allocated by PyTorch, and 6.56 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [333/374] sub-verse753  finetune ordered Dice full 0.124 cut 0.174  (188 s)
+  [334/374] sub-verse754_dir-sag  finetune ordered Dice full 0.045 cut 0.261  (95 s)
+  [335/374] FAILED sub-verse755: OutOfMemoryError: CUDA out of memory. Tried to allocate 8.31 GiB. GPU 0 has a total capacity of 31.73 GiB of which 7.56 GiB is free. Including non-PyTorch memory, this process has 24.17 GiB memory in use. Of the allocated memory 14.25 GiB is allocated by PyTorch, and 9.56 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [336/374] FAILED sub-verse756_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 6.40 GiB. GPU 0 has a total capacity of 31.73 GiB of which 6.17 GiB is free. Including non-PyTorch memory, this process has 25.56 GiB memory in use. Of the allocated memory 11.70 GiB is allocated by PyTorch, and 13.50 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [337/374] sub-verse757  finetune ordered Dice full 0.065 cut 0.030  (168 s)
+  [338/374] FAILED sub-verse758_dir-sag: OutOfMemoryError: CUDA out of memory. Tried to allocate 14.26 GiB. GPU 0 has a total capacity of 31.73 GiB of which 13.01 GiB is free. Including non-PyTorch memory, this process has 18.72 GiB memory in use. Of the allocated memory 15.38 GiB is allocated by PyTorch, and 2.98 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [339/374] FAILED sub-verse759: OutOfMemoryError: CUDA out of memory. Tried to allocate 9.21 GiB. GPU 0 has a total capacity of 31.73 GiB of which 8.84 GiB is free. Including non-PyTorch memory, this process has 22.89 GiB memory in use. Of the allocated memory 20.15 GiB is allocated by PyTorch, and 2.38 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [340/374] sub-verse760_dir-iso  finetune ordered Dice full 0.027 cut 0.199  (193 s)
+  [341/374] FAILED sub-verse761: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.11 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.56 GiB is free. Including non-PyTorch memory, this process has 29.17 GiB memory in use. Of the allocated memory 23.06 GiB is allocated by PyTorch, and 5.75 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [342/374] sub-verse762_dir-iso  finetune ordered Dice full 0.005 cut 0.247  (237 s)
+  [343/374] sub-verse763  finetune ordered Dice full 0.026 cut 0.091  (333 s)
+  [344/374] sub-verse764_dir-iso  finetune ordered Dice full 0.041 cut 0.093  (89 s)
+  [345/374] FAILED sub-verse765: OutOfMemoryError: CUDA out of memory. Tried to allocate 3.92 GiB. GPU 0 has a total capacity of 31.73 GiB of which 240.44 MiB is free. Including non-PyTorch memory, this process has 31.49 GiB memory in use. Of the allocated memory 26.05 GiB is allocated by PyTorch, and 5.08 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [346/374] FAILED sub-verse766_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 6.58 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.15 GiB is free. Including non-PyTorch memory, this process has 27.58 GiB memory in use. Of the allocated memory 12.67 GiB is allocated by PyTorch, and 14.55 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [347/374] sub-verse767  finetune ordered Dice full 0.116 cut 0.076  (116 s)
+  [348/374] FAILED sub-verse768_dir-ax: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.22 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.15 GiB is free. Including non-PyTorch memory, this process has 27.58 GiB memory in use. Of the allocated memory 12.00 GiB is allocated by PyTorch, and 15.21 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [349/374] FAILED sub-verse769: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.44 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.15 GiB is free. Including non-PyTorch memory, this process has 27.58 GiB memory in use. Of the allocated memory 11.80 GiB is allocated by PyTorch, and 15.41 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [350/374] sub-verse801_dir-iso  finetune ordered Dice full 0.117 cut 0.293  (133 s)
+  [351/374] sub-verse802  finetune ordered Dice full 0.022 cut 0.093  (176 s)
+  [352/374] sub-verse803_dir-iso  finetune ordered Dice full 0.031 cut 0.025  (181 s)
+  [353/374] FAILED sub-verse804_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.08 GiB. GPU 0 has a total capacity of 31.73 GiB of which 4.15 GiB is free. Including non-PyTorch memory, this process has 27.58 GiB memory in use. Of the allocated memory 11.30 GiB is allocated by PyTorch, and 15.91 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [354/374] sub-verse805  finetune ordered Dice full 0.037 cut 0.162  (193 s)
+  [355/374] sub-verse806  finetune ordered Dice full 0.057 cut 0.238  (194 s)
+  [356/374] sub-verse807_dir-ax  finetune ordered Dice full 0.112 cut 0.250  (301 s)
+  [357/374] sub-verse808_dir-iso  finetune ordered Dice full 0.041 cut 0.271  (154 s)
+  [358/374] FAILED sub-verse809_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 7.07 GiB. GPU 0 has a total capacity of 31.73 GiB of which 5.90 GiB is free. Including non-PyTorch memory, this process has 25.83 GiB memory in use. Of the allocated memory 15.64 GiB is allocated by PyTorch, and 9.83 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [359/374] sub-verse810_dir-iso  finetune ordered Dice full 0.040 cut 0.142  (259 s)
+  [360/374] sub-verse811_dir-ax  finetune ordered Dice full 0.011 cut 0.134  (302 s)
+  [361/374] sub-verse813_dir-sag  finetune ordered Dice full 0.122 cut 0.160  (18 s)
+  [362/374] sub-verse814  finetune ordered Dice full 0.001 cut 0.036  (345 s)
+  [363/374] sub-verse815  finetune ordered Dice full 0.019 cut 0.165  (137 s)
+  [364/374] sub-verse816  finetune ordered Dice full 0.114 cut 0.195  (183 s)
+  [365/374] sub-verse817  finetune ordered Dice full 0.036 cut 0.150  (246 s)
+  [366/374] sub-verse818_dir-ax  finetune ordered Dice full 0.128 cut 0.154  (234 s)
+  [367/374] sub-verse820_dir-ax  finetune ordered Dice full 0.071 cut 0.177  (165 s)
+  [368/374] sub-verse821  finetune ordered Dice full 0.058 cut 0.016  (223 s)
+  [369/374] FAILED sub-verse823_dir-iso: OutOfMemoryError: CUDA out of memory. Tried to allocate 3.31 GiB. GPU 0 has a total capacity of 31.73 GiB of which 2.24 GiB is free. Including non-PyTorch memory, this process has 29.49 GiB memory in use. Of the allocated memory 22.72 GiB is allocated by PyTorch, and 6.40 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  [370/374] sub-verse824_dir-ax  finetune ordered Dice full 0.110 cut 0.156  (151 s)
+  [371/374] sub-verse825_dir-ax  finetune ordered Dice full 0.039 cut 0.260  (291 s)
+  [372/374] sub-verse826  finetune ordered Dice full 0.003 cut 0.037  (283 s)
+  [373/374] sub-verse833_dir-ax  finetune ordered Dice full 0.072 cut 0.079  (300 s)
+  [374/374] sub-verse835_dir-iso  finetune ordered Dice full 0.044 cut 0.254  (184 s)
+
+# VerSe validation: TotalSegmentator fine-tune, class-agnostic labels
+
+314 VerSe scans at 0.7 mm from /vast/s222440401/Verse_validation. Ground truth is class-agnostic, as in training: 1 = most superior vertebra with at least 300 voxels at 1.5 mm, then +1 downwards (centroid order, so T13 / label 28 stays between T12 and L1). full = whole scans; cut = the same scans ending halfway between vertebra j and j+1 (j = 1..7), 2044 scans. finetune = renumbered by centroid from the top, finetune_raw = the decoder's own numbering; zero_shot = TotalSegmentator. Failing vertebra = Dice < 0.9; sliver_dropped = scans scored without a top vertebra that is < 25% visible. Scans that failed to run: 60.
+
+## full scans
+
+```
+              scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output                                                                                                                        
+zero_shot       314        0.1945        0.9088   0.7813  0.2006     3062            566     2749          314               0
+finetune        314        0.2041        0.3495   0.5731  0.2261     3141           3136      321          300               0
+finetune_raw    314        0.1890        0.3495   0.5732  0.1975     3142           3136      344          300               0
+```
+
+- finetune vs zero_shot (full): ordered Dice +0.0096, better in 244, worse in 61 of 314 scans
+- finetune_raw vs zero_shot (full): ordered Dice -0.0055, better in 219, worse in 80 of 314 scans
+- finetune vs finetune_raw (full): ordered Dice +0.0150, better in 173, worse in 69 of 314 scans
+
+## cut scans
+
+```
+              scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output                                                                                                                        
+zero_shot      2044        0.8512        0.9035   0.7305  0.9618     3733           2654     1501         2040            1367
+finetune       2044        0.2601        0.3602   0.5780  0.2779    16073          16029     1161         1864             977
+finetune_raw   2044        0.2422        0.3556   0.5786  0.2334    16545          16384     1426         1889             625
+```
+
+- finetune vs zero_shot (cut): ordered Dice -0.5911, better in 84, worse in 1960 of 2044 scans
+- finetune_raw vs zero_shot (cut): ordered Dice -0.6091, better in 80, worse in 1964 of 2044 scans
+- finetune vs finetune_raw (cut): ordered Dice +0.0180, better in 838, worse in 666 of 2044 scans
+
+## Ordered Dice per cut (0 = full scan)
+
+```
+output  zero_shot  finetune  finetune_raw
+cut                                      
+0          0.1945    0.2041        0.1890
+1          0.8496    0.2143        0.1959
+2          0.8470    0.2046        0.1797
+3          0.8600    0.2395        0.2283
+4          0.8568    0.2662        0.2496
+5          0.8482    0.2643        0.2518
+6          0.8315    0.3092        0.2932
+7          0.8657    0.3502        0.3227
+```
+
+

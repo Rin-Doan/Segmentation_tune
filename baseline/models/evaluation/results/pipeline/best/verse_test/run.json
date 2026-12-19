@@ -1,0 +1,10 @@
+{
+  "name": "pipeline",
+  "title": "pipeline (stage 1 + level model, training_original)",
+  "checkpoint": "best",
+  "test_set": "verse_test",
+  "pred_dir": "/home/rindoan/Documents/PhD/Data/segmentation/training_original/inference/pipeline/stage2/levels/level_no_sacrum_official/best/verse_test",
+  "scored": 113,
+  "missing": [],
+  "time": "2026-12-18 16:40:49"
+}

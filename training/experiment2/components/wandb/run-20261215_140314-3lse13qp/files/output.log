@@ -1,0 +1,6 @@
+resumed from /home/rindoan/Documents/PhD/Data/segmentation/experiment2/components/components/checkpoint_latest.pth (epoch 77)
+trainable parameters 31.2 M (of 31.2 M), 100 epochs x 250 iterations x 2 windows 128^3 at 1.5 mm, warm-up 5 epochs
+epoch 78/100  loss 0.1250  train part Dice 0.893  123 s
+epoch 79/100  loss 0.1218  train part Dice 0.898  116 s
+epoch 80/100  loss 0.1279  train part Dice 0.890  | verse: Dice body 0.955 arch 0.918 spinous 0.876 bone 0.950  * new best (val_verse_dice_mean 0.9165)  116 s
+epoch 81/100  loss 0.1279  train part Dice 0.892  116 s

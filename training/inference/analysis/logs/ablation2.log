@@ -1,0 +1,287 @@
+Uninstalled 1 package in 0.64ms
+Installed 1 package in 2ms
+/home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/checkpoint_best.pth epoch 100; 87 rsna scans, variants ['gt', 'pred', 'pred_no255', 'pred_in_gt', 'gtlab_infoot', 'gt_plus255']
+[1/87] 1.2.826.0.1.3680043.10633 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[2/87] 1.2.826.0.1.3680043.10921 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[3/87] 1.2.826.0.1.3680043.11827 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[4/87] 1.2.826.0.1.3680043.11988 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[5/87] 1.2.826.0.1.3680043.12281 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[6/87] 1.2.826.0.1.3680043.12292 (2 s): gt +1/+1, pred +2/+2, pred_no255 +0/+0, pred_in_gt +1/+1, gtlab_infoot +1/+1, gt_plus255 +2/+2
+[7/87] 1.2.826.0.1.3680043.12833 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[8/87] 1.2.826.0.1.3680043.1363 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[9/87] 1.2.826.0.1.3680043.14267 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[10/87] 1.2.826.0.1.3680043.1480 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[11/87] 1.2.826.0.1.3680043.15206 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[12/87] 1.2.826.0.1.3680043.1542 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[13/87] 1.2.826.0.1.3680043.1573 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[14/87] 1.2.826.0.1.3680043.16092 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[15/87] 1.2.826.0.1.3680043.16919 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[16/87] 1.2.826.0.1.3680043.17481 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[17/87] 1.2.826.0.1.3680043.17960 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[18/87] 1.2.826.0.1.3680043.18480 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[19/87] 1.2.826.0.1.3680043.1868 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[20/87] 1.2.826.0.1.3680043.18906 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[21/87] 1.2.826.0.1.3680043.18935 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[22/87] 1.2.826.0.1.3680043.18968 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[23/87] 1.2.826.0.1.3680043.19021 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[24/87] 1.2.826.0.1.3680043.19333 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[25/87] 1.2.826.0.1.3680043.19388 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[26/87] 1.2.826.0.1.3680043.20120 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[27/87] 1.2.826.0.1.3680043.20647 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[28/87] 1.2.826.0.1.3680043.20928 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[29/87] 1.2.826.0.1.3680043.21321 (3 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[30/87] 1.2.826.0.1.3680043.21651 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[31/87] 1.2.826.0.1.3680043.2243 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[32/87] 1.2.826.0.1.3680043.23904 (3 s): gt +0/+0, pred +1/+1, pred_no255 +1/+1, pred_in_gt +1/+1, gtlab_infoot +1/+1, gt_plus255 +0/+0
+[33/87] 1.2.826.0.1.3680043.24140 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[34/87] 1.2.826.0.1.3680043.24606 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[35/87] 1.2.826.0.1.3680043.24617 (4 s): gt +0/+0, pred -1/-1, pred_no255 -1/-1, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[36/87] 1.2.826.0.1.3680043.24891 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[37/87] 1.2.826.0.1.3680043.25704 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[38/87] 1.2.826.0.1.3680043.25833 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[39/87] 1.2.826.0.1.3680043.26068 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[40/87] 1.2.826.0.1.3680043.26110 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[41/87] 1.2.826.0.1.3680043.26442 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[42/87] 1.2.826.0.1.3680043.26492 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[43/87] 1.2.826.0.1.3680043.26498 (6 s): gt +2/+2, pred +2/+2, pred_no255 +0/+0, pred_in_gt +2/+2, gtlab_infoot +1/+1, gt_plus255 +1/+0
+[44/87] 1.2.826.0.1.3680043.26740 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[45/87] 1.2.826.0.1.3680043.26898 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[46/87] 1.2.826.0.1.3680043.26979 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[47/87] 1.2.826.0.1.3680043.26990 (2 s): gt +0/+0, pred +1/+1, pred_no255 +1/+1, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[48/87] 1.2.826.0.1.3680043.27016 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[49/87] 1.2.826.0.1.3680043.27292 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[50/87] 1.2.826.0.1.3680043.27752 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[51/87] 1.2.826.0.1.3680043.28025 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[52/87] 1.2.826.0.1.3680043.28327 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[53/87] 1.2.826.0.1.3680043.28665 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[54/87] 1.2.826.0.1.3680043.29425 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[55/87] 1.2.826.0.1.3680043.30067 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[56/87] 1.2.826.0.1.3680043.30487 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[57/87] 1.2.826.0.1.3680043.30524 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[58/87] 1.2.826.0.1.3680043.30565 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[59/87] 1.2.826.0.1.3680043.30640 (3 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[60/87] 1.2.826.0.1.3680043.31077 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +1/+1, gt_plus255 +0/+0
+[61/87] 1.2.826.0.1.3680043.3168 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +1/+1
+[62/87] 1.2.826.0.1.3680043.32071 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[63/87] 1.2.826.0.1.3680043.32280 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[64/87] 1.2.826.0.1.3680043.32370 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[65/87] 1.2.826.0.1.3680043.32434 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[66/87] 1.2.826.0.1.3680043.32436 (2 s): gt +0/+0, pred +0/-1, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[67/87] 1.2.826.0.1.3680043.32590 (3 s): gt +0/+0, pred +0/+0, pred_no255 +3/+3, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[68/87] 1.2.826.0.1.3680043.32658 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[69/87] 1.2.826.0.1.3680043.3376 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[70/87] 1.2.826.0.1.3680043.3882 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[71/87] 1.2.826.0.1.3680043.3992 (2 s): gt +0/+0, pred +1/+1, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +2/+2
+[72/87] 1.2.826.0.1.3680043.4202 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[73/87] 1.2.826.0.1.3680043.4769 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[74/87] 1.2.826.0.1.3680043.5002 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[75/87] 1.2.826.0.1.3680043.5671 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[76/87] 1.2.826.0.1.3680043.5782 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[77/87] 1.2.826.0.1.3680043.5783 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +1/+0
+[78/87] 1.2.826.0.1.3680043.6078 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[79/87] 1.2.826.0.1.3680043.6125 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[80/87] 1.2.826.0.1.3680043.6376 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[81/87] 1.2.826.0.1.3680043.780 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[82/87] 1.2.826.0.1.3680043.8024 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[83/87] 1.2.826.0.1.3680043.8330 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[84/87] 1.2.826.0.1.3680043.8574 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[85/87] 1.2.826.0.1.3680043.8744 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[86/87] 1.2.826.0.1.3680043.8884 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+[87/87] 1.2.826.0.1.3680043.9926 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, pred_in_gt +0/+0, gtlab_infoot +0/+0, gt_plus255 +0/+0
+Uninstalled 1 package in 10ms
+Installed 1 package in 3ms
+/home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/checkpoint_best.pth epoch 100; 96 verse_test scans, variants ['gt', 'pred', 'pred_no255', 'gt_plus255']
+[1/96] sub-gl144 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[2/96] sub-gl279_dir-ax (17 s): gt +0/+0, pred +2/+0, pred_no255 +0/+0, gt_plus255 +2/+0
+[3/96] sub-verse023 (9 s): gt +0/+0, pred +0/-1, pred_no255 +0/+0, gt_plus255 +1/+0
+[4/96] sub-verse024 (11 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[5/96] sub-verse067 (10 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[6/96] sub-verse070 (12 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[7/96] sub-verse083 (11 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[8/96] sub-verse085 (11 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[9/96] sub-verse088 (16 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[10/96] sub-verse108 (122 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[11/96] sub-verse113 (8 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[12/96] sub-verse252 (23 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[13/96] sub-verse260 (26 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[14/96] sub-verse403_split-verse208 (7 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[15/96] sub-verse403_split-verse255 (31 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[16/96] sub-verse406_split-verse214 (5 s): gt +0/+0, pred +1/+1, pred_no255 +0/+0, gt_plus255 +1/+1
+[17/96] sub-verse406_split-verse261 (15 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[18/96] sub-verse410_split-verse227 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[19/96] sub-verse410_split-verse267 (19 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[20/96] sub-verse417_split-verse277 (13 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[21/96] sub-verse417_split-verse278 (12 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[22/96] sub-verse503_dir-ax (14 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[23/96] sub-verse505 (23 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[24/96] sub-verse507_dir-ax (12 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[25/96] sub-verse509_dir-iso (27 s): gt +0/+0, pred +2/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[26/96] sub-verse517_dir-iso (19 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[27/96] sub-verse519_dir-iso (52 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[28/96] sub-verse522 (18 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[29/96] sub-verse524_dir-iso (38 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[30/96] sub-verse525_dir-sag (18 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[31/96] sub-verse529 (20 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[32/96] sub-verse530 (18 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[33/96] sub-verse531 (33 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[34/96] sub-verse532_dir-ax (22 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[35/96] sub-verse544_dir-ax (11 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[36/96] sub-verse547 (39 s): gt +0/+0, pred +1/+0, pred_no255 -1/-1, gt_plus255 +1/+0
+[37/96] sub-verse549 (37 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[38/96] sub-verse551_dir-iso (43 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[39/96] sub-verse552_dir-ax (32 s): gt +0/+0, pred +0/-1, pred_no255 +0/+0, gt_plus255 +1/+0
+[40/96] sub-verse559 (29 s): gt +0/+0, pred +4/+3, pred_no255 +0/+0, gt_plus255 +4/+3
+[41/96] sub-verse560_dir-iso (26 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[42/96] sub-verse564_dir-iso (16 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[43/96] sub-verse565_dir-ax (23 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[44/96] sub-verse569 (27 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[45/96] sub-verse571 (23 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[46/96] sub-verse573 (49 s): gt +0/+0, pred -1/-1, pred_no255 +0/+0, gt_plus255 -1/-1
+[47/96] sub-verse576 (29 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[48/96] sub-verse577_dir-ax (33 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[49/96] sub-verse580 (22 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[50/96] sub-verse581_dir-ax (31 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[51/96] sub-verse582_dir-iso (51 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[52/96] sub-verse584_dir-ax (24 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[53/96] sub-verse585 (44 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[54/96] sub-verse586_dir-iso (32 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[55/96] sub-verse588 (38 s): gt +0/+0, pred +2/+0, pred_no255 -1/-1, gt_plus255 +1/+0
+[56/96] sub-verse590_dir-iso (21 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[57/96] sub-verse591_dir-iso (18 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[58/96] sub-verse593_dir-sag (72 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[59/96] sub-verse594_dir-ax (19 s): gt +1/+1, pred +0/+0, pred_no255 +1/+1, gt_plus255 +0/+0
+[60/96] sub-verse596_dir-ax (12 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[61/96] sub-verse597_dir-iso (17 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[62/96] sub-verse598 (25 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[63/96] sub-verse601 (38 s): gt +0/+0, pred +2/+1, pred_no255 +0/+0, gt_plus255 +2/+1
+[64/96] sub-verse602_dir-iso (250 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[65/96] sub-verse604_dir-iso (18 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[66/96] sub-verse606 (27 s): gt +0/+0, pred +0/-1, pred_no255 +0/+0, gt_plus255 +1/+0
+[67/96] sub-verse607_dir-sag (35 s): gt +0/+0, pred -1/-1, pred_no255 -1/-1, gt_plus255 -1/-1
+[68/96] sub-verse609 (18 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[69/96] sub-verse612 (18 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +2/+1
+[70/96] sub-verse613_dir-iso (26 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[71/96] sub-verse614 (21 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[72/96] sub-verse615 (28 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[73/96] sub-verse616_dir-iso (17 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[74/96] sub-verse620_dir-iso (26 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[75/96] sub-verse623 (86 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[76/96] sub-verse626_dir-iso (29 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[77/96] sub-verse627 (20 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[78/96] sub-verse631 (40 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[79/96] sub-verse635 (18 s): gt +0/+0, pred +1/+1, pred_no255 +0/+0, gt_plus255 +1/+1
+[80/96] sub-verse636 (22 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[81/96] sub-verse642_dir-sag (25 s): gt +0/+0, pred +1/+1, pred_no255 +0/+0, gt_plus255 +1/+1
+[82/96] sub-verse643 (9 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[83/96] sub-verse644 (26 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[84/96] sub-verse646_dir-iso (31 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[85/96] sub-verse647_dir-sag (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[86/96] sub-verse649_dir-sag (34 s): gt +0/+0, pred +2/+2, pred_no255 +0/+0, gt_plus255 +2/+2
+[87/96] sub-verse650_dir-iso (6 s): gt -1/-1, pred +0/+0, pred_no255 -1/-1, gt_plus255 +0/+0
+[88/96] sub-verse707 (19 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[89/96] sub-verse751_dir-sag (17 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[90/96] sub-verse766_dir-ax (41 s): gt +0/+0, pred +2/+1, pred_no255 +1/+1, gt_plus255 +1/+0
+[91/96] sub-verse768_dir-ax (21 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[92/96] sub-verse803_dir-iso (20 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[93/96] sub-verse810_dir-iso (21 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[94/96] sub-verse814 (24 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +1/+0
+[95/96] sub-verse816 (16 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[96/96] sub-verse821 (32 s): gt +0/+0, pred +2/+1, pred_no255 +0/+0, gt_plus255 +2/+1
+Uninstalled 1 package in 1ms
+Installed 1 package in 9ms
+/home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/checkpoint_best.pth epoch 100; 87 rsna scans, variants ['gt', 'pred', 'pred_no255', 'gt_plus255']
+[1/87] 1.2.826.0.1.3680043.10633 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[2/87] 1.2.826.0.1.3680043.10921 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[3/87] 1.2.826.0.1.3680043.11827 (7 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[4/87] 1.2.826.0.1.3680043.11988 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[5/87] 1.2.826.0.1.3680043.12281 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[6/87] 1.2.826.0.1.3680043.12292 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[7/87] 1.2.826.0.1.3680043.12833 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[8/87] 1.2.826.0.1.3680043.1363 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[9/87] 1.2.826.0.1.3680043.14267 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[10/87] 1.2.826.0.1.3680043.1480 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[11/87] 1.2.826.0.1.3680043.15206 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[12/87] 1.2.826.0.1.3680043.1542 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[13/87] 1.2.826.0.1.3680043.1573 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[14/87] 1.2.826.0.1.3680043.16092 (7 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[15/87] 1.2.826.0.1.3680043.16919 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[16/87] 1.2.826.0.1.3680043.17481 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[17/87] 1.2.826.0.1.3680043.17960 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[18/87] 1.2.826.0.1.3680043.18480 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[19/87] 1.2.826.0.1.3680043.1868 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[20/87] 1.2.826.0.1.3680043.18906 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[21/87] 1.2.826.0.1.3680043.18935 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[22/87] 1.2.826.0.1.3680043.18968 (7 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[23/87] 1.2.826.0.1.3680043.19021 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[24/87] 1.2.826.0.1.3680043.19333 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[25/87] 1.2.826.0.1.3680043.19388 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[26/87] 1.2.826.0.1.3680043.20120 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[27/87] 1.2.826.0.1.3680043.20647 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[28/87] 1.2.826.0.1.3680043.20928 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[29/87] 1.2.826.0.1.3680043.21321 (5 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[30/87] 1.2.826.0.1.3680043.21651 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[31/87] 1.2.826.0.1.3680043.2243 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[32/87] 1.2.826.0.1.3680043.23904 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[33/87] 1.2.826.0.1.3680043.24140 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[34/87] 1.2.826.0.1.3680043.24606 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[35/87] 1.2.826.0.1.3680043.24617 (6 s): gt +0/+0, pred -1/-1, pred_no255 -1/-1, gt_plus255 +0/+0
+[36/87] 1.2.826.0.1.3680043.24891 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[37/87] 1.2.826.0.1.3680043.25704 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[38/87] 1.2.826.0.1.3680043.25833 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[39/87] 1.2.826.0.1.3680043.26068 (7 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[40/87] 1.2.826.0.1.3680043.26110 (8 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[41/87] 1.2.826.0.1.3680043.26442 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[42/87] 1.2.826.0.1.3680043.26492 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[43/87] 1.2.826.0.1.3680043.26498 (9 s): gt +0/+0, pred +2/+2, pred_no255 +0/+0, gt_plus255 +1/+0
+[44/87] 1.2.826.0.1.3680043.26740 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[45/87] 1.2.826.0.1.3680043.26898 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[46/87] 1.2.826.0.1.3680043.26979 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[47/87] 1.2.826.0.1.3680043.26990 (4 s): gt +0/+0, pred -1/-1, pred_no255 -1/-1, gt_plus255 +0/+0
+[48/87] 1.2.826.0.1.3680043.27016 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[49/87] 1.2.826.0.1.3680043.27292 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[50/87] 1.2.826.0.1.3680043.27752 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[51/87] 1.2.826.0.1.3680043.28025 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[52/87] 1.2.826.0.1.3680043.28327 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[53/87] 1.2.826.0.1.3680043.28665 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[54/87] 1.2.826.0.1.3680043.29425 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[55/87] 1.2.826.0.1.3680043.30067 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[56/87] 1.2.826.0.1.3680043.30487 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[57/87] 1.2.826.0.1.3680043.30524 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[58/87] 1.2.826.0.1.3680043.30565 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[59/87] 1.2.826.0.1.3680043.30640 (4 s): gt +0/+0, pred +1/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[60/87] 1.2.826.0.1.3680043.31077 (7 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[61/87] 1.2.826.0.1.3680043.3168 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[62/87] 1.2.826.0.1.3680043.32071 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[63/87] 1.2.826.0.1.3680043.32280 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[64/87] 1.2.826.0.1.3680043.32370 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[65/87] 1.2.826.0.1.3680043.32434 (8 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[66/87] 1.2.826.0.1.3680043.32436 (4 s): gt +0/+0, pred +0/-1, pred_no255 +0/+0, gt_plus255 -1/-1
+[67/87] 1.2.826.0.1.3680043.32590 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[68/87] 1.2.826.0.1.3680043.32658 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[69/87] 1.2.826.0.1.3680043.3376 (9 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[70/87] 1.2.826.0.1.3680043.3882 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[71/87] 1.2.826.0.1.3680043.3992 (3 s): gt +0/+0, pred -1/-1, pred_no255 +0/+0, gt_plus255 -1/-1
+[72/87] 1.2.826.0.1.3680043.4202 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[73/87] 1.2.826.0.1.3680043.4769 (6 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[74/87] 1.2.826.0.1.3680043.5002 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[75/87] 1.2.826.0.1.3680043.5671 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[76/87] 1.2.826.0.1.3680043.5782 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[77/87] 1.2.826.0.1.3680043.5783 (4 s): gt +0/+0, pred -1/-1, pred_no255 -1/-1, gt_plus255 +0/-1
+[78/87] 1.2.826.0.1.3680043.6078 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[79/87] 1.2.826.0.1.3680043.6125 (2 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[80/87] 1.2.826.0.1.3680043.6376 (5 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[81/87] 1.2.826.0.1.3680043.780 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[82/87] 1.2.826.0.1.3680043.8024 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[83/87] 1.2.826.0.1.3680043.8330 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[84/87] 1.2.826.0.1.3680043.8574 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[85/87] 1.2.826.0.1.3680043.8744 (3 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[86/87] 1.2.826.0.1.3680043.8884 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+[87/87] 1.2.826.0.1.3680043.9926 (4 s): gt +0/+0, pred +0/+0, pred_no255 +0/+0, gt_plus255 +0/+0
+Uninstalled 1 package in 0.76ms
+Installed 1 package in 3ms
+sub-verse612 saved
+sub-verse559 saved
+sub-verse406_split-verse214 saved
+sub-verse601 saved
+sub-verse023 saved
+ALL2 DONE

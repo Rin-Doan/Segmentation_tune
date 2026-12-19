@@ -1,0 +1,20 @@
+parameters 6.96 M (shape encoder 3.72 M), 100 epochs x 250 iterations x ~48 vertebrae
+epoch 1/100  loss 1.4657 (crf 0.173)  train acc 0.757  102 s
+epoch 2/100  loss 0.5239 (crf 0.090)  train acc 0.951  100 s
+epoch 3/100  loss 0.3916 (crf 0.090)  train acc 0.962  100 s
+epoch 4/100  loss 0.2964 (crf 0.077)  train acc 0.967  102 s
+epoch 5/100  loss 0.2281 (crf 0.065)  train acc 0.976  | val: vertebrae 0.991, scans 0.968, sub-columns 0.973, transitional 0.958  * new best (val_score 0.9820)  109 s
+epoch 6/100  loss 0.1919 (crf 0.066)  train acc 0.981  113 s
+epoch 7/100  loss 0.1685 (crf 0.057)  train acc 0.979  110 s
+epoch 8/100  loss 0.1403 (crf 0.050)  train acc 0.982  112 s
+epoch 9/100  loss 0.1100 (crf 0.038)  train acc 0.988  110 s
+epoch 10/100  loss 0.1024 (crf 0.037)  train acc 0.987  | val: vertebrae 0.992, scans 0.984, sub-columns 0.964, transitional 0.964  110 s
+epoch 11/100  loss 0.0987 (crf 0.035)  train acc 0.987  110 s
+epoch 12/100  loss 0.0815 (crf 0.030)  train acc 0.990  112 s
+epoch 13/100  loss 0.1064 (crf 0.046)  train acc 0.984  114 s
+epoch 14/100  loss 0.0759 (crf 0.031)  train acc 0.990  111 s
+epoch 15/100  loss 0.0861 (crf 0.037)  train acc 0.988  | val: vertebrae 1.000, scans 1.000, sub-columns 0.974, transitional 1.000  * new best (val_score 0.9871)  105 s
+epoch 16/100  loss 0.0712 (crf 0.029)  train acc 0.991  104 s
+epoch 17/100  loss 0.0778 (crf 0.036)  train acc 0.990  104 s
+epoch 18/100  loss 0.0896 (crf 0.042)  train acc 0.988  104 s
+epoch 19/100  loss 0.0607 (crf 0.028)  train acc 0.992  104 s

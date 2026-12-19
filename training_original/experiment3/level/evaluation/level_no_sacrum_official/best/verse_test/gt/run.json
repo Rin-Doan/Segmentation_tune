@@ -1,0 +1,10 @@
+{
+ "run": "level_no_sacrum_official",
+ "checkpoint": "best",
+ "epoch": 15,
+ "decoder": "skip only at a gap (SKIP_GAP 1.3)",
+ "checkpoint_path": "/home/rindoan/Documents/PhD/Data/segmentation/training_original/experiment3/level/level_no_sacrum_official/checkpoint_best.pth",
+ "scans": 113,
+ "seconds": 149,
+ "not_cached": []
+}

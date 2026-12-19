@@ -1,0 +1,166 @@
+trainable parameters 31.2 M (whole nnU-Net, from scratch, binary input), 100 epochs x 250 iterations, 4 windows each, top cut in 50%, size loss weight 1.0
+epoch 1/100  loss 1.3029 (ce 0.3567 dice 0.9896 size 0.0206, 14% of ratio terms outside, 2.5 pairs per window)  train Dice 0.009  326 s
+epoch 2/100  loss 0.9588 (ce 0.0582 dice 0.9526 size 0.0060, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.012  310 s
+epoch 3/100  loss 0.8624 (ce 0.0484 dice 0.9331 size 0.0038, 5% of ratio terms outside, 2.4 pairs per window)  train Dice 0.025  310 s
+epoch 4/100  loss 0.8098 (ce 0.0471 dice 0.9325 size 0.0091, 9% of ratio terms outside, 2.5 pairs per window)  train Dice 0.017  310 s
+epoch 5/100  loss 0.7782 (ce 0.0455 dice 0.9266 size 0.0034, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.029  310 s
+epoch 6/100  loss 0.7573 (ce 0.0454 dice 0.9260 size 0.0076, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.032  310 s
+epoch 7/100  loss 0.7356 (ce 0.0448 dice 0.9192 size 0.0031, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.034  310 s
+epoch 8/100  loss 0.7081 (ce 0.0459 dice 0.8876 size 0.0020, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.079  310 s
+epoch 9/100  loss 0.6950 (ce 0.0444 dice 0.8673 size 0.0017, 4% of ratio terms outside, 2.4 pairs per window)  train Dice 0.108  310 s
+epoch 10/100  loss 0.6711 (ce 0.0436 dice 0.8486 size 0.0028, 5% of ratio terms outside, 2.7 pairs per window)  train Dice 0.175  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.1777 nnunet_raw 0.2907  cut: zero_shot 0.9296 nnunet 0.2789 nnunet_raw 0.3076  310 s
+epoch 11/100  loss 0.6617 (ce 0.0414 dice 0.8289 size 0.0096, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.213  310 s
+epoch 12/100  loss 0.6807 (ce 0.0409 dice 0.8389 size 0.0082, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.173  311 s
+epoch 13/100  loss 0.6520 (ce 0.0390 dice 0.8123 size 0.0074, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.234  309 s
+epoch 14/100  loss 0.6473 (ce 0.0401 dice 0.7909 size 0.0134, 11% of ratio terms outside, 2.5 pairs per window)  train Dice 0.252  309 s
+epoch 15/100  loss 0.6327 (ce 0.0395 dice 0.7725 size 0.0151, 11% of ratio terms outside, 2.5 pairs per window)  train Dice 0.275  309 s
+epoch 16/100  loss 0.6260 (ce 0.0398 dice 0.7666 size 0.0141, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.271  309 s
+epoch 17/100  loss 0.6321 (ce 0.0390 dice 0.7557 size 0.0158, 11% of ratio terms outside, 2.5 pairs per window)  train Dice 0.328  309 s
+epoch 18/100  loss 0.5952 (ce 0.0365 dice 0.7215 size 0.0130, 10% of ratio terms outside, 2.6 pairs per window)  train Dice 0.395  309 s
+epoch 19/100  loss 0.5739 (ce 0.0359 dice 0.6799 size 0.0200, 15% of ratio terms outside, 2.5 pairs per window)  train Dice 0.439  309 s
+epoch 20/100  loss 0.5770 (ce 0.0372 dice 0.6481 size 0.0290, 19% of ratio terms outside, 2.5 pairs per window)  train Dice 0.476  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.3829 nnunet_raw 0.5933  cut: zero_shot 0.9296 nnunet 0.4910 nnunet_raw 0.5032  309 s
+epoch 21/100  loss 0.5509 (ce 0.0377 dice 0.5945 size 0.0314, 17% of ratio terms outside, 2.4 pairs per window)  train Dice 0.518  309 s
+epoch 22/100  loss 0.5428 (ce 0.0428 dice 0.5106 size 0.0448, 23% of ratio terms outside, 2.4 pairs per window)  train Dice 0.559  309 s
+epoch 23/100  loss 0.5094 (ce 0.0494 dice 0.4503 size 0.0442, 21% of ratio terms outside, 2.5 pairs per window)  train Dice 0.591  309 s
+epoch 24/100  loss 0.5282 (ce 0.0522 dice 0.4623 size 0.0484, 24% of ratio terms outside, 2.4 pairs per window)  train Dice 0.574  310 s
+epoch 25/100  loss 0.4784 (ce 0.0526 dice 0.4138 size 0.0372, 18% of ratio terms outside, 2.6 pairs per window)  train Dice 0.619  309 s
+epoch 26/100  loss 0.4613 (ce 0.0491 dice 0.3918 size 0.0347, 16% of ratio terms outside, 2.5 pairs per window)  train Dice 0.629  309 s
+epoch 27/100  loss 0.4358 (ce 0.0441 dice 0.3675 size 0.0364, 18% of ratio terms outside, 2.4 pairs per window)  train Dice 0.652  309 s
+epoch 28/100  loss 0.5097 (ce 0.0471 dice 0.4245 size 0.0582, 20% of ratio terms outside, 2.5 pairs per window)  train Dice 0.603  309 s
+epoch 29/100  loss 0.4606 (ce 0.0471 dice 0.3944 size 0.0308, 18% of ratio terms outside, 2.3 pairs per window)  train Dice 0.621  309 s
+epoch 30/100  loss 0.4133 (ce 0.0427 dice 0.3540 size 0.0243, 14% of ratio terms outside, 2.5 pairs per window)  train Dice 0.661  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.8837 nnunet_raw 0.8837  cut: zero_shot 0.9296 nnunet 0.5857 nnunet_raw 0.5858  309 s
+epoch 31/100  loss 0.3899 (ce 0.0394 dice 0.3267 size 0.0312, 16% of ratio terms outside, 2.5 pairs per window)  train Dice 0.686  309 s
+epoch 32/100  loss 0.4373 (ce 0.0415 dice 0.3652 size 0.0416, 20% of ratio terms outside, 2.4 pairs per window)  train Dice 0.650  309 s
+epoch 33/100  loss 0.4954 (ce 0.0479 dice 0.4087 size 0.0462, 17% of ratio terms outside, 2.5 pairs per window)  train Dice 0.608  309 s
+epoch 34/100  loss 0.4220 (ce 0.0465 dice 0.3508 size 0.0336, 16% of ratio terms outside, 2.5 pairs per window)  train Dice 0.661  309 s
+epoch 35/100  loss 0.3978 (ce 0.0426 dice 0.3387 size 0.0241, 11% of ratio terms outside, 2.6 pairs per window)  train Dice 0.675  311 s
+epoch 36/100  loss 0.4121 (ce 0.0417 dice 0.3429 size 0.0334, 17% of ratio terms outside, 2.5 pairs per window)  train Dice 0.668  309 s
+epoch 37/100  loss 0.3823 (ce 0.0381 dice 0.3330 size 0.0187, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.682  309 s
+epoch 38/100  loss 0.3912 (ce 0.0376 dice 0.3310 size 0.0296, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.682  309 s
+epoch 39/100  loss 0.3736 (ce 0.0364 dice 0.3206 size 0.0219, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.692  309 s
+epoch 40/100  loss 0.3576 (ce 0.0376 dice 0.3106 size 0.0142, 9% of ratio terms outside, 2.6 pairs per window)  train Dice 0.701  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9034 nnunet_raw 0.9036  cut: zero_shot 0.9296 nnunet 0.7050 nnunet_raw 0.7048  309 s
+epoch 41/100  loss 0.3769 (ce 0.0372 dice 0.3210 size 0.0220, 13% of ratio terms outside, 2.6 pairs per window)  train Dice 0.691  309 s
+epoch 42/100  loss 0.3841 (ce 0.0396 dice 0.3240 size 0.0247, 14% of ratio terms outside, 2.7 pairs per window)  train Dice 0.687  309 s
+epoch 43/100  loss 0.3436 (ce 0.0347 dice 0.2961 size 0.0160, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.718  310 s
+epoch 44/100  loss 0.3826 (ce 0.0365 dice 0.3214 size 0.0284, 13% of ratio terms outside, 2.5 pairs per window)  train Dice 0.691  310 s
+epoch 45/100  loss 0.3434 (ce 0.0324 dice 0.2925 size 0.0219, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.722  310 s
+epoch 46/100  loss 0.3519 (ce 0.0374 dice 0.2987 size 0.0188, 11% of ratio terms outside, 2.6 pairs per window)  train Dice 0.713  310 s
+epoch 47/100  loss 0.3664 (ce 0.0355 dice 0.3076 size 0.0287, 14% of ratio terms outside, 2.5 pairs per window)  train Dice 0.708  311 s
+epoch 48/100  loss 0.3381 (ce 0.0369 dice 0.2941 size 0.0106, 8% of ratio terms outside, 2.6 pairs per window)  train Dice 0.717  310 s
+epoch 49/100  loss 0.3298 (ce 0.0347 dice 0.2815 size 0.0171, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.730  310 s
+epoch 50/100  loss 0.3430 (ce 0.0353 dice 0.2992 size 0.0114, 7% of ratio terms outside, 2.6 pairs per window)  train Dice 0.713  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9203 nnunet_raw 0.9204  cut: zero_shot 0.9296 nnunet 0.6796 nnunet_raw 0.6850  310 s
+epoch 51/100  loss 0.3526 (ce 0.0363 dice 0.3036 size 0.0150, 7% of ratio terms outside, 2.5 pairs per window)  train Dice 0.707  310 s
+epoch 52/100  loss 0.3747 (ce 0.0399 dice 0.3260 size 0.0155, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.687  310 s
+epoch 53/100  loss 0.3575 (ce 0.0364 dice 0.3102 size 0.0131, 7% of ratio terms outside, 2.6 pairs per window)  train Dice 0.703  310 s
+epoch 54/100  loss 0.3304 (ce 0.0318 dice 0.2836 size 0.0164, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.728  310 s
+epoch 55/100  loss 0.3708 (ce 0.0347 dice 0.3142 size 0.0254, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.699  310 s
+epoch 56/100  loss 0.3447 (ce 0.0331 dice 0.2987 size 0.0162, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.713  310 s
+epoch 57/100  loss 0.3324 (ce 0.0330 dice 0.2841 size 0.0187, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.726  310 s
+epoch 58/100  loss 0.3338 (ce 0.0338 dice 0.2865 size 0.0161, 8% of ratio terms outside, 2.4 pairs per window)  train Dice 0.722  311 s
+epoch 59/100  loss 0.3487 (ce 0.0340 dice 0.2978 size 0.0182, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.712  309 s
+epoch 60/100  loss 0.3394 (ce 0.0326 dice 0.2920 size 0.0178, 9% of ratio terms outside, 2.4 pairs per window)  train Dice 0.720  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9064 nnunet_raw 0.9065  cut: zero_shot 0.9296 nnunet 0.7430 nnunet_raw 0.7639  309 s
+epoch 61/100  loss 0.3028 (ce 0.0307 dice 0.2653 size 0.0083, 6% of ratio terms outside, 2.5 pairs per window)  train Dice 0.746  309 s
+epoch 62/100  loss 0.3135 (ce 0.0297 dice 0.2729 size 0.0133, 8% of ratio terms outside, 2.3 pairs per window)  train Dice 0.737  309 s
+epoch 63/100  loss 0.3362 (ce 0.0318 dice 0.2863 size 0.0193, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.725  309 s
+epoch 64/100  loss 0.3601 (ce 0.0318 dice 0.3028 size 0.0282, 13% of ratio terms outside, 2.5 pairs per window)  train Dice 0.711  309 s
+epoch 65/100  loss 0.3524 (ce 0.0335 dice 0.3089 size 0.0129, 8% of ratio terms outside, 2.6 pairs per window)  train Dice 0.706  309 s
+epoch 66/100  loss 0.3324 (ce 0.0305 dice 0.2824 size 0.0209, 9% of ratio terms outside, 2.4 pairs per window)  train Dice 0.729  309 s
+epoch 67/100  loss 0.3520 (ce 0.0325 dice 0.3034 size 0.0195, 9% of ratio terms outside, 2.5 pairs per window)  train Dice 0.709  309 s
+epoch 68/100  loss 0.3184 (ce 0.0313 dice 0.2787 size 0.0108, 6% of ratio terms outside, 2.5 pairs per window)  train Dice 0.733  309 s
+epoch 69/100  loss 0.3191 (ce 0.0308 dice 0.2804 size 0.0094, 6% of ratio terms outside, 2.6 pairs per window)  train Dice 0.732  309 s
+epoch 70/100  loss 0.2896 (ce 0.0293 dice 0.2536 size 0.0077, 5% of ratio terms outside, 2.4 pairs per window)  train Dice 0.756  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9258 nnunet_raw 0.9258  cut: zero_shot 0.9296 nnunet 0.6711 nnunet_raw 0.7090  310 s
+epoch 71/100  loss 0.2789 (ce 0.0275 dice 0.2453 size 0.0062, 4% of ratio terms outside, 2.6 pairs per window)  train Dice 0.763  309 s
+epoch 72/100  loss 0.2900 (ce 0.0269 dice 0.2525 size 0.0125, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.756  309 s
+epoch 73/100  loss 0.3056 (ce 0.0276 dice 0.2712 size 0.0085, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.742  309 s
+epoch 74/100  loss 0.3026 (ce 0.0291 dice 0.2645 size 0.0115, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.745  309 s
+epoch 75/100  loss 0.2994 (ce 0.0279 dice 0.2676 size 0.0055, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.743  309 s
+epoch 76/100  loss 0.2958 (ce 0.0284 dice 0.2618 size 0.0073, 5% of ratio terms outside, 2.6 pairs per window)  train Dice 0.747  309 s
+epoch 77/100  loss 0.2790 (ce 0.0270 dice 0.2470 size 0.0058, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.762  309 s
+epoch 78/100  loss 0.2888 (ce 0.0277 dice 0.2537 size 0.0080, 4% of ratio terms outside, 2.6 pairs per window)  train Dice 0.755  309 s
+epoch 79/100  loss 0.2685 (ce 0.0261 dice 0.2394 size 0.0049, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.770  309 s
+epoch 80/100  loss 0.2817 (ce 0.0284 dice 0.2482 size 0.0068, 4% of ratio terms outside, 2.7 pairs per window)  train Dice 0.760  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9287 nnunet_raw 0.9287  cut: zero_shot 0.9296 nnunet 0.7608 nnunet_raw 0.7607  309 s
+epoch 81/100  loss 0.2931 (ce 0.0267 dice 0.2567 size 0.0117, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.755  310 s
+epoch 82/100  loss 0.2913 (ce 0.0273 dice 0.2574 size 0.0090, 6% of ratio terms outside, 2.4 pairs per window)  train Dice 0.752  310 s
+epoch 83/100  loss 0.2859 (ce 0.0262 dice 0.2489 size 0.0101, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.761  309 s
+epoch 84/100  loss 0.2931 (ce 0.0263 dice 0.2587 size 0.0093, 6% of ratio terms outside, 2.4 pairs per window)  train Dice 0.751  309 s
+epoch 85/100  loss 0.3141 (ce 0.0297 dice 0.2748 size 0.0121, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.735  309 s
+epoch 86/100  loss 0.2870 (ce 0.0280 dice 0.2565 size 0.0053, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.753  309 s
+epoch 87/100  loss 0.2899 (ce 0.0262 dice 0.2556 size 0.0092, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.755  309 s
+epoch 88/100  loss 0.2793 (ce 0.0266 dice 0.2497 size 0.0058, 4% of ratio terms outside, 2.4 pairs per window)  train Dice 0.760  310 s
+epoch 89/100  loss 0.2986 (ce 0.0271 dice 0.2627 size 0.0105, 5% of ratio terms outside, 2.4 pairs per window)  train Dice 0.747  310 s
+epoch 90/100  loss 0.2764 (ce 0.0254 dice 0.2491 size 0.0032, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.761  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9293 nnunet_raw 0.9294  cut: zero_shot 0.9296 nnunet 0.8267 nnunet_raw 0.8266  310 s
+epoch 91/100  loss 0.2789 (ce 0.0264 dice 0.2494 size 0.0049, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.760  310 s
+epoch 92/100  loss 0.2861 (ce 0.0263 dice 0.2561 size 0.0060, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.754  310 s
+epoch 93/100  loss 0.2599 (ce 0.0240 dice 0.2314 size 0.0055, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.778  311 s
+epoch 94/100  loss 0.2644 (ce 0.0247 dice 0.2351 size 0.0070, 3% of ratio terms outside, 2.4 pairs per window)  train Dice 0.774  310 s
+epoch 95/100  loss 0.2803 (ce 0.0259 dice 0.2496 size 0.0061, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.761  310 s
+epoch 96/100  loss 0.2727 (ce 0.0252 dice 0.2466 size 0.0028, 2% of ratio terms outside, 2.6 pairs per window)  train Dice 0.763  310 s
+epoch 97/100  loss 0.2582 (ce 0.0243 dice 0.2305 size 0.0048, 4% of ratio terms outside, 2.6 pairs per window)  train Dice 0.779  310 s
+epoch 98/100  loss 0.2688 (ce 0.0255 dice 0.2403 size 0.0042, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.768  310 s
+epoch 99/100  loss 0.2515 (ce 0.0225 dice 0.2265 size 0.0038, 2% of ratio terms outside, 2.5 pairs per window)  train Dice 0.782  310 s
+epoch 100/100  loss 0.2847 (ce 0.0268 dice 0.2537 size 0.0057, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.755  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9306 nnunet_raw 0.9306  cut: zero_shot 0.9296 nnunet 0.7778 nnunet_raw 0.7777  310 s
+evaluating on 18 val studies (0.7 mm), full scans + cuts 1..7
+  [1/18] 1.2.826.0.1.3680043.10633  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.924/0 cut 0.929  nnunet 0.915/2 cut 0.816  nnunet_raw 0.915/2 cut 0.816  (7 s)
+  [2/18] 1.2.826.0.1.3680043.12281  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.661  nnunet 0.931/0 cut 0.813  nnunet_raw 0.931/0 cut 0.814  (5 s)
+  [3/18] 1.2.826.0.1.3680043.15206  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.915/2 cut 0.910  nnunet 0.910/4 cut 0.851  nnunet_raw 0.910/4 cut 0.851  (8 s)
+  [4/18] 1.2.826.0.1.3680043.1573  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.931  nnunet 0.929/0 cut 0.881  nnunet_raw 0.929/0 cut 0.881  (10 s)
+  [5/18] 1.2.826.0.1.3680043.1868  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.920/1 cut 0.915  nnunet 0.913/3 cut 0.744  nnunet_raw 0.913/3 cut 0.744  (4 s)
+  [6/18] 1.2.826.0.1.3680043.19021  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.935/0 cut 0.938  nnunet 0.933/0 cut 0.796  nnunet_raw 0.933/0 cut 0.796  (20 s)
+  [7/18] 1.2.826.0.1.3680043.20647  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.911/2 cut 0.902  nnunet 0.897/4 cut 0.837  nnunet_raw 0.897/4 cut 0.713  (4 s)
+  [8/18] 1.2.826.0.1.3680043.24606  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.923/1 cut 0.930  nnunet 0.921/1 cut 0.885  nnunet_raw 0.921/1 cut 0.885  (28 s)
+  [9/18] 1.2.826.0.1.3680043.29425  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.921/0 cut 0.917  nnunet 0.922/0 cut 0.857  nnunet_raw 0.922/0 cut 0.857  (18 s)
+  [10/18] 1.2.826.0.1.3680043.32434  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.934/0 cut 0.939  nnunet 0.929/0 cut 0.802  nnunet_raw 0.929/0 cut 0.728  (31 s)
+  [11/18] 1.2.826.0.1.3680043.32436  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.902/4 cut 0.765  nnunet 0.881/6 cut 0.785  nnunet_raw 0.881/6 cut 0.785  (7 s)
+  [12/18] 1.2.826.0.1.3680043.32658  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.770  nnunet 0.928/0 cut 0.885  nnunet_raw 0.928/0 cut 0.884  (6 s)
+  [13/18] 1.2.826.0.1.3680043.3376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.804  nnunet 0.926/0 cut 0.808  nnunet_raw 0.926/0 cut 0.689  (24 s)
+  [14/18] 1.2.826.0.1.3680043.5783  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.909/4 cut 0.913  nnunet 0.912/4 cut 0.686  nnunet_raw 0.912/4 cut 0.689  (16 s)
+  [15/18] 1.2.826.0.1.3680043.6376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.925/0 cut 0.922  nnunet 0.920/0 cut 0.748  nnunet_raw 0.920/0 cut 0.571  (6 s)
+  [16/18] 1.2.826.0.1.3680043.780  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.780  nnunet 0.923/0 cut 0.894  nnunet_raw 0.923/0 cut 0.775  (6 s)
+  [17/18] 1.2.826.0.1.3680043.8574  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.929  nnunet 0.921/0 cut 0.921  nnunet_raw 0.921/0 cut 0.920  (12 s)
+  [18/18] 1.2.826.0.1.3680043.8744  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.917/1 cut 0.777  nnunet 0.903/4 cut 0.658  nnunet_raw 0.903/4 cut 0.658  (4 s)
+# Experiment 1: nnU-Net on the binary TotalSegmentator mask (shape only), class-agnostic labels
+
+18 val studies at 0.7 mm. Input of nnunet / nnunet_raw = zero-shot TotalSegmentator vertebra mask, binarised (no CT); zero_shot = TotalSegmentator on the CT (reference). Size loss: weight 1.0, band (0.75, 1.25), per-pair. Class-agnostic labels (1 = top vertebra). full = whole scans; cut = the same scans ending halfway between vertebra j and j+1 (j = 1..7, C1/C2 .. C7/T1), 126 scans. nnunet = renumbered by centroid from the top, nnunet_raw = the network's own numbering. Failing vertebra = Dice < 0.9; ordered = vertebra k vs vertebra k; matched = best one-to-one match (shape only); shifted = found but numbered wrongly; sliver_dropped = scans scored without a top vertebra that is < 25% visible; size_out = complete neighbour pairs (C3 and lower) whose ordered volumes break the band (size_out_gt: the ground truth itself), of size_pairs.
+
+## full scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped  size_pairs  size_out  size_out_gt
+output
+zero_shot      18        0.9228        0.9228   0.9172     1.0       15             15        0            8               0          97         0            0
+nnunet         18        0.9175        0.9175   0.9173     1.0       28             28        0            9               0          97         0            0
+nnunet_raw     18        0.9175        0.9175   0.9173     1.0       28             28        0           11               0          97         0            0
+```
+
+- nnunet vs zero_shot (full): ordered Dice -0.0053, better in 3, worse in 15 of 18 scans
+- nnunet_raw vs zero_shot (full): ordered Dice -0.0053, better in 3, worse in 15 of 18 scans
+- nnunet vs nnunet_raw (full): ordered Dice -0.0000, better in 0, worse in 0 of 18 scans
+
+## cut scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped  size_pairs  size_out  size_out_gt
+output
+zero_shot     126        0.8683        0.9042   0.8932  0.9524      122            110       26           60              47         314         1            0
+nnunet        126        0.8148        0.8489   0.9070  0.9127      375            372       47           61              40         314        24            0
+nnunet_raw    126        0.7809        0.8490   0.9067  0.8651      389            372       75           85              40         314        25            0
+```
+
+- nnunet vs zero_shot (cut): ordered Dice -0.0535, better in 26, worse in 100 of 126 scans
+- nnunet_raw vs zero_shot (cut): ordered Dice -0.0874, better in 25, worse in 101 of 126 scans
+- nnunet vs nnunet_raw (cut): ordered Dice +0.0339, better in 11, worse in 14 of 126 scans
+
+## Ordered Dice per cut (0 = full scan)
+
+```
+output  zero_shot  nnunet  nnunet_raw
+cut
+0          0.9228  0.9175      0.9175
+1          0.9224  0.8292      0.8292
+2          0.9182  0.7734      0.7274
+3          0.9208  0.8137      0.7919
+4          0.8172  0.7535      0.7060
+5          0.8688  0.7616      0.6854
+6          0.8641  0.8881      0.8421
+7          0.7666  0.8844      0.8843
+```

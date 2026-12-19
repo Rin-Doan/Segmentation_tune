@@ -1,0 +1,53 @@
+parameters 6.96 M (shape encoder 3.72 M), 100 epochs x 250 iterations x ~48 vertebrae
+epoch 1/100  loss 1.3422 (crf 0.151)  train acc 0.780  100 s
+epoch 2/100  loss 0.4147 (crf 0.064)  train acc 0.967  99 s
+epoch 3/100  loss 0.2762 (crf 0.051)  train acc 0.978  100 s
+epoch 4/100  loss 0.2218 (crf 0.053)  train acc 0.981  101 s
+epoch 5/100  loss 0.1642 (crf 0.043)  train acc 0.983  | val: vertebrae 1.000, scans 1.000, sub-columns 0.989, transitional 1.000  * new best (val_score 0.9947)  102 s
+epoch 6/100  loss 0.1257 (crf 0.039)  train acc 0.987  104 s
+epoch 7/100  loss 0.1079 (crf 0.035)  train acc 0.989  103 s
+epoch 8/100  loss 0.1088 (crf 0.039)  train acc 0.988  103 s
+epoch 9/100  loss 0.0898 (crf 0.035)  train acc 0.990  103 s
+epoch 10/100  loss 0.0880 (crf 0.034)  train acc 0.989  | val: vertebrae 1.000, scans 1.000, sub-columns 0.992, transitional 1.000  * new best (val_score 0.9960)  103 s
+epoch 11/100  loss 0.0791 (crf 0.033)  train acc 0.988  103 s
+epoch 12/100  loss 0.0695 (crf 0.031)  train acc 0.989  103 s
+epoch 13/100  loss 0.0916 (crf 0.041)  train acc 0.990  102 s
+epoch 14/100  loss 0.0762 (crf 0.035)  train acc 0.990  103 s
+epoch 15/100  loss 0.0643 (crf 0.029)  train acc 0.993  | val: vertebrae 1.000, scans 1.000, sub-columns 0.988, transitional 1.000  103 s
+epoch 16/100  loss 0.0563 (crf 0.027)  train acc 0.992  103 s
+epoch 17/100  loss 0.0611 (crf 0.027)  train acc 0.992  104 s
+epoch 18/100  loss 0.0575 (crf 0.027)  train acc 0.993  102 s
+epoch 19/100  loss 0.0538 (crf 0.026)  train acc 0.992  103 s
+epoch 20/100  loss 0.0567 (crf 0.025)  train acc 0.993  | val: vertebrae 1.000, scans 1.000, sub-columns 0.998, transitional 1.000  * new best (val_score 0.9991)  102 s
+epoch 21/100  loss 0.0432 (crf 0.019)  train acc 0.994  102 s
+epoch 22/100  loss 0.0418 (crf 0.020)  train acc 0.994  103 s
+epoch 23/100  loss 0.0445 (crf 0.022)  train acc 0.994  104 s
+epoch 24/100  loss 0.0492 (crf 0.024)  train acc 0.992  103 s
+epoch 25/100  loss 0.0444 (crf 0.021)  train acc 0.993  | val: vertebrae 1.000, scans 1.000, sub-columns 0.989, transitional 1.000  102 s
+epoch 26/100  loss 0.0493 (crf 0.023)  train acc 0.994  102 s
+epoch 27/100  loss 0.0400 (crf 0.020)  train acc 0.994  103 s
+epoch 28/100  loss 0.0349 (crf 0.018)  train acc 0.995  103 s
+epoch 29/100  loss 0.0391 (crf 0.018)  train acc 0.995  103 s
+epoch 30/100  loss 0.0265 (crf 0.013)  train acc 0.995  | val: vertebrae 1.000, scans 1.000, sub-columns 0.993, transitional 1.000  102 s
+epoch 31/100  loss 0.0377 (crf 0.020)  train acc 0.995  103 s
+epoch 32/100  loss 0.0363 (crf 0.020)  train acc 0.995  103 s
+epoch 33/100  loss 0.0387 (crf 0.020)  train acc 0.995  103 s
+epoch 34/100  loss 0.0278 (crf 0.014)  train acc 0.996  102 s
+epoch 35/100  loss 0.0342 (crf 0.018)  train acc 0.997  | val: vertebrae 1.000, scans 1.000, sub-columns 0.992, transitional 1.000  102 s
+epoch 36/100  loss 0.0294 (crf 0.015)  train acc 0.995  102 s
+epoch 37/100  loss 0.0289 (crf 0.015)  train acc 0.996  103 s
+epoch 38/100  loss 0.0380 (crf 0.021)  train acc 0.994  103 s
+epoch 39/100  loss 0.0251 (crf 0.013)  train acc 0.996  102 s
+epoch 40/100  loss 0.0217 (crf 0.011)  train acc 0.997  | val: vertebrae 1.000, scans 1.000, sub-columns 0.998, transitional 1.000  103 s
+epoch 41/100  loss 0.0276 (crf 0.017)  train acc 0.995  102 s
+epoch 42/100  loss 0.0283 (crf 0.015)  train acc 0.996  103 s
+epoch 43/100  loss 0.0213 (crf 0.012)  train acc 0.997  103 s
+epoch 44/100  loss 0.0281 (crf 0.015)  train acc 0.996  102 s
+epoch 45/100  loss 0.0344 (crf 0.020)  train acc 0.995  | val: vertebrae 1.000, scans 1.000, sub-columns 0.999, transitional 1.000  * new best (val_score 0.9996)  103 s
+epoch 46/100  loss 0.0230 (crf 0.012)  train acc 0.996  103 s
+epoch 47/100  loss 0.0194 (crf 0.012)  train acc 0.996  102 s
+epoch 48/100  loss 0.0157 (crf 0.009)  train acc 0.998  102 s
+epoch 49/100  loss 0.0182 (crf 0.009)  train acc 0.998  102 s
+epoch 50/100  loss 0.0186 (crf 0.010)  train acc 0.998  | val: vertebrae 1.000, scans 1.000, sub-columns 0.993, transitional 1.000  103 s
+stopped after epoch 50 of 100 (--stop-epoch); checkpoint_latest = epoch 50
+best model: epoch 45 (('val_score', 'val_scan_acc') (0.9995586937334511, 1.0)) -> /home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level_exp2_split/checkpoint_best.pth

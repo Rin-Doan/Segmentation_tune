@@ -1,0 +1,10 @@
+{
+ "run": "level_exp2_split",
+ "checkpoint": "best",
+ "epoch": 45,
+ "decoder": "skip only at a gap (SKIP_GAP 1.3)",
+ "checkpoint_path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level_exp2_split/checkpoint_best.pth",
+ "scans": 67,
+ "seconds": 108,
+ "not_cached": []
+}

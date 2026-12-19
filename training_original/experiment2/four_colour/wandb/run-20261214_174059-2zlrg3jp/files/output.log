@@ -1,0 +1,101 @@
+parameters 16.6 M, 100 epochs x 250 iterations x 4 windows (128, 112, 96) at 1.5 mm
+epoch 1/100  loss 0.9403  train colour Dice 0.211  193 s
+epoch 2/100  loss 0.7742  train colour Dice 0.296  183 s
+epoch 3/100  loss 0.6154  train colour Dice 0.446  182 s
+epoch 4/100  loss 0.4256  train colour Dice 0.654  182 s
+epoch 5/100  loss 0.2987  train colour Dice 0.773  182 s
+epoch 6/100  loss 0.2603  train colour Dice 0.800  183 s
+epoch 7/100  loss 0.2295  train colour Dice 0.824  184 s
+epoch 8/100  loss 0.1977  train colour Dice 0.851  184 s
+epoch 9/100  loss 0.1758  train colour Dice 0.866  184 s
+epoch 10/100  loss 0.1714  train colour Dice 0.870  | verse: clean vertebrae 0.938, clean scans 0.696, count ok 0.304, matched Dice 0.958  | rsna: clean vertebrae 0.852, clean scans 0.563, count ok 0.632, matched Dice 0.919  184 s
+epoch 11/100  loss 0.1564  train colour Dice 0.882  183 s
+epoch 12/100  loss 0.1290  train colour Dice 0.905  183 s
+epoch 13/100  loss 0.1388  train colour Dice 0.897  183 s
+epoch 14/100  loss 0.1246  train colour Dice 0.908  183 s
+epoch 15/100  loss 0.1630  train colour Dice 0.878  183 s
+epoch 16/100  loss 0.1368  train colour Dice 0.899  183 s
+epoch 17/100  loss 0.1157  train colour Dice 0.916  183 s
+epoch 18/100  loss 0.2542  train colour Dice 0.807  183 s
+epoch 19/100  loss 0.2029  train colour Dice 0.845  183 s
+epoch 20/100  loss 0.1474  train colour Dice 0.889  | verse: clean vertebrae 0.914, clean scans 0.643, count ok 0.393, matched Dice 0.956  | rsna: clean vertebrae 0.855, clean scans 0.678, count ok 0.828, matched Dice 0.930  183 s
+epoch 21/100  loss 0.1507  train colour Dice 0.886  184 s
+epoch 22/100  loss 0.1414  train colour Dice 0.892  183 s
+epoch 23/100  loss 0.1271  train colour Dice 0.905  183 s
+epoch 24/100  loss 0.1263  train colour Dice 0.905  183 s
+epoch 25/100  loss 0.1056  train colour Dice 0.922  183 s
+epoch 26/100  loss 0.1277  train colour Dice 0.904  183 s
+epoch 27/100  loss 0.1133  train colour Dice 0.915  183 s
+epoch 28/100  loss 0.1232  train colour Dice 0.908  183 s
+epoch 29/100  loss 0.1125  train colour Dice 0.916  183 s
+epoch 30/100  loss 0.1137  train colour Dice 0.915  | verse: clean vertebrae 0.883, clean scans 0.500, count ok 0.268, matched Dice 0.953  | rsna: clean vertebrae 0.639, clean scans 0.161, count ok 0.069, matched Dice 0.879  183 s
+epoch 31/100  loss 0.1200  train colour Dice 0.910  183 s
+epoch 32/100  loss 0.1275  train colour Dice 0.904  183 s
+epoch 33/100  loss 0.1133  train colour Dice 0.917  183 s
+epoch 34/100  loss 0.0943  train colour Dice 0.930  183 s
+epoch 35/100  loss 0.1004  train colour Dice 0.925  183 s
+epoch 36/100  loss 0.0976  train colour Dice 0.927  183 s
+epoch 37/100  loss 0.1149  train colour Dice 0.917  183 s
+epoch 38/100  loss 0.1264  train colour Dice 0.906  183 s
+epoch 39/100  loss 0.1026  train colour Dice 0.922  183 s
+epoch 40/100  loss 0.0981  train colour Dice 0.927  | verse: clean vertebrae 0.971, clean scans 0.857, count ok 0.768, matched Dice 0.982  | rsna: clean vertebrae 0.955, clean scans 0.862, count ok 0.920, matched Dice 0.972  185 s
+epoch 41/100  loss 0.0965  train colour Dice 0.928  183 s
+epoch 42/100  loss 0.1010  train colour Dice 0.925  183 s
+epoch 43/100  loss 0.1034  train colour Dice 0.924  183 s
+epoch 44/100  loss 0.1019  train colour Dice 0.926  183 s
+epoch 45/100  loss 0.0917  train colour Dice 0.932  183 s
+epoch 46/100  loss 0.0909  train colour Dice 0.933  184 s
+epoch 47/100  loss 0.0913  train colour Dice 0.932  184 s
+epoch 48/100  loss 0.0869  train colour Dice 0.936  184 s
+epoch 49/100  loss 0.0847  train colour Dice 0.937  184 s
+epoch 50/100  loss 0.0775  train colour Dice 0.942  | verse: clean vertebrae 0.986, clean scans 0.946, count ok 0.821, matched Dice 0.987  | rsna: clean vertebrae 0.957, clean scans 0.874, count ok 0.908, matched Dice 0.978  184 s
+epoch 51/100  loss 0.0963  train colour Dice 0.929  184 s
+epoch 52/100  loss 0.0973  train colour Dice 0.929  184 s
+epoch 53/100  loss 0.0908  train colour Dice 0.935  184 s
+epoch 54/100  loss 0.0800  train colour Dice 0.940  184 s
+epoch 55/100  loss 0.0808  train colour Dice 0.940  184 s
+epoch 56/100  loss 0.0798  train colour Dice 0.942  184 s
+epoch 57/100  loss 0.0824  train colour Dice 0.938  184 s
+epoch 58/100  loss 0.0730  train colour Dice 0.946  184 s
+epoch 59/100  loss 0.0864  train colour Dice 0.937  185 s
+epoch 60/100  loss 0.0889  train colour Dice 0.934  | verse: clean vertebrae 0.941, clean scans 0.696, count ok 0.661, matched Dice 0.969  | rsna: clean vertebrae 0.964, clean scans 0.897, count ok 0.885, matched Dice 0.976  184 s
+epoch 61/100  loss 0.0797  train colour Dice 0.942  183 s
+epoch 62/100  loss 0.0788  train colour Dice 0.942  183 s
+epoch 63/100  loss 0.0891  train colour Dice 0.933  183 s
+epoch 64/100  loss 0.0773  train colour Dice 0.944  183 s
+epoch 65/100  loss 0.0840  train colour Dice 0.937  183 s
+epoch 66/100  loss 0.0745  train colour Dice 0.945  183 s
+epoch 67/100  loss 0.0723  train colour Dice 0.947  183 s
+epoch 68/100  loss 0.0759  train colour Dice 0.944  183 s
+epoch 69/100  loss 0.0738  train colour Dice 0.946  183 s
+epoch 70/100  loss 0.0756  train colour Dice 0.945  | verse: clean vertebrae 0.984, clean scans 0.893, count ok 0.857, matched Dice 0.990  | rsna: clean vertebrae 0.977, clean scans 0.943, count ok 0.885, matched Dice 0.982  183 s
+epoch 71/100  loss 0.0730  train colour Dice 0.947  183 s
+epoch 72/100  loss 0.0715  train colour Dice 0.947  183 s
+epoch 73/100  loss 0.0760  train colour Dice 0.944  183 s
+epoch 74/100  loss 0.0685  train colour Dice 0.951  183 s
+epoch 75/100  loss 0.0713  train colour Dice 0.948  183 s
+epoch 76/100  loss 0.0743  train colour Dice 0.945  183 s
+epoch 77/100  loss 0.0687  train colour Dice 0.950  183 s
+epoch 78/100  loss 0.0716  train colour Dice 0.948  183 s
+epoch 79/100  loss 0.0670  train colour Dice 0.950  184 s
+epoch 80/100  loss 0.0671  train colour Dice 0.950  | verse: clean vertebrae 0.982, clean scans 0.911, count ok 0.857, matched Dice 0.989  | rsna: clean vertebrae 0.945, clean scans 0.851, count ok 0.931, matched Dice 0.975  184 s
+epoch 81/100  loss 0.0722  train colour Dice 0.946  184 s
+epoch 82/100  loss 0.0683  train colour Dice 0.949  184 s
+epoch 83/100  loss 0.0690  train colour Dice 0.949  184 s
+epoch 84/100  loss 0.0693  train colour Dice 0.949  184 s
+epoch 85/100  loss 0.0681  train colour Dice 0.949  184 s
+epoch 86/100  loss 0.0680  train colour Dice 0.951  183 s
+epoch 87/100  loss 0.0661  train colour Dice 0.952  183 s
+epoch 88/100  loss 0.0666  train colour Dice 0.951  183 s
+epoch 89/100  loss 0.0691  train colour Dice 0.949  183 s
+epoch 90/100  loss 0.0733  train colour Dice 0.946  | verse: clean vertebrae 0.990, clean scans 0.946, count ok 0.839, matched Dice 0.992  | rsna: clean vertebrae 0.982, clean scans 0.954, count ok 0.966, matched Dice 0.985  183 s
+epoch 91/100  loss 0.0707  train colour Dice 0.948  183 s
+epoch 92/100  loss 0.0742  train colour Dice 0.946  183 s
+epoch 93/100  loss 0.0643  train colour Dice 0.953  183 s
+epoch 94/100  loss 0.0675  train colour Dice 0.950  183 s
+epoch 95/100  loss 0.0653  train colour Dice 0.951  183 s
+epoch 96/100  loss 0.0596  train colour Dice 0.956  183 s
+epoch 97/100  loss 0.0624  train colour Dice 0.954  183 s
+epoch 98/100  loss 0.0666  train colour Dice 0.951  184 s
+epoch 99/100  loss 0.0650  train colour Dice 0.952  183 s
+epoch 100/100  loss 0.0639  train colour Dice 0.953  | verse: clean vertebrae 0.990, clean scans 0.964, count ok 0.929, matched Dice 0.995  | rsna: clean vertebrae 0.991, clean scans 0.977, count ok 0.966, matched Dice 0.988  183 s

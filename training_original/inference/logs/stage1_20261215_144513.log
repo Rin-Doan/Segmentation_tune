@@ -1,0 +1,217 @@
+stage1.py -s (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== stage1.py -s: attempt 1/3 Tue Dec 15 02:45:13 PM AEDT 2026
+Uninstalled 1 package in 0.56ms
+Installed 1 package in 2ms
+components run components checkpoint best (epoch 80) -> four_colour run four_colour checkpoint best (epoch 100), mirror tta True, GPU NVIDIA GB10. Input = the CT only.
+=== VerSe test: 96 of 96 studies to run -> /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/inference/evaluation/stage1/verse_test
+/home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/inference/stage1.py:261: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+  ct = np.array(img.dataobj, dtype=np.float32)        # a copy: an uncompressed .nii is read here, not mapped
+[1/96] sub-gl144: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.942 | whole 11 vertebrae, Dice 0.743, 0 extra | parts Dice 0.894 | inference 1.3 s (components 0.9, 4-colour 0.3) | ~3 min left
+/home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/inference/stage1.py:261: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+  ct = np.array(img.dataobj, dtype=np.float32)        # a copy: an uncompressed .nii is read here, not mapped
+[2/96] sub-gl279_dir-ax: kept 15 vertebrae, 16 predicted, clean 1.00, matched Dice 0.947 | whole 17 vertebrae, Dice 0.801, 0 extra | parts Dice 0.900 | inference 6.3 s (components 4.4, 4-colour 1.4) | ~8 min left
+[3/96] sub-verse023: kept 7 vertebrae, 8 predicted, clean 1.00, matched Dice 0.956 | whole 8 vertebrae, Dice 0.937, 0 extra | parts Dice 0.903 | inference 2.7 s (components 1.6, 4-colour 0.6) | ~7 min left
+[4/96] sub-verse024: kept 9 vertebrae, 10 predicted, clean 1.00, matched Dice 0.965 | whole 10 vertebrae, Dice 0.935, 0 extra | parts Dice 0.895 | inference 4.5 s (components 3.0, 4-colour 0.9) | ~7 min left
+[5/96] sub-verse067: kept 10 vertebrae, 10 predicted, clean 1.00, matched Dice 0.958 | whole 10 vertebrae, Dice 0.927, 1 extra | parts Dice 0.894 | inference 3.1 s (components 1.9, 4-colour 0.8) | ~7 min left
+[6/96] sub-verse070: kept 9 vertebrae, 10 predicted, clean 1.00, matched Dice 0.950 | whole 9 vertebrae, Dice 0.932, 1 extra | parts Dice 0.897 | inference 2.3 s (components 1.2, 4-colour 0.7) | ~7 min left
+[7/96] sub-verse083: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.953 | whole 6 vertebrae, Dice 0.937, 0 extra | parts Dice 0.910 | inference 1.9 s (components 1.1, 4-colour 0.5) | ~6 min left
+[8/96] sub-verse085: kept 5 vertebrae, 6 predicted, clean 1.00, matched Dice 0.963 | whole 5 vertebrae, Dice 0.948, 0 extra | parts Dice 0.923 | inference 2.0 s (components 1.1, 4-colour 0.6) | ~6 min left
+[9/96] sub-verse088: kept 9 vertebrae, 10 predicted, clean 1.00, matched Dice 0.967 | whole 9 vertebrae, Dice 0.946, 2 extra | parts Dice 0.904 | inference 5.6 s (components 3.9, 4-colour 0.8) | ~6 min left
+[10/96] sub-verse108: kept 22 vertebrae, 22 predicted, clean 1.00, matched Dice 0.941 | whole 24 vertebrae, Dice 0.849, 0 extra | parts Dice 0.900 | inference 45.4 s (components 34.7, 4-colour 7.8) | ~14 min left
+[11/96] sub-verse113: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.972 | whole 5 vertebrae, Dice 0.951, 0 extra | parts Dice 0.921 | inference 1.7 s (components 1.0, 4-colour 0.4) | ~13 min left
+[12/96] sub-verse252: kept 17 vertebrae, 17 predicted, clean 1.00, matched Dice 0.955 | whole 17 vertebrae, Dice 0.936, 0 extra | parts Dice 0.902 | inference 5.2 s (components 3.4, 4-colour 1.2) | ~13 min left
+[13/96] sub-verse260: kept 16 vertebrae, 17 predicted, clean 1.00, matched Dice 0.946 | whole 16 vertebrae, Dice 0.930, 0 extra | parts Dice 0.896 | inference 4.7 s (components 2.7, 4-colour 1.5) | ~12 min left
+[14/96] sub-verse403_split-verse208: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.931 | whole 9 vertebrae, Dice 0.706, 1 extra | parts Dice 0.869 | inference 1.7 s (components 1.1, 4-colour 0.3) | ~12 min left
+[15/96] sub-verse403_split-verse255: kept 19 vertebrae, 20 predicted, clean 1.00, matched Dice 0.943 | whole 19 vertebrae, Dice 0.930, 1 extra | parts Dice 0.903 | inference 20.7 s (components 16.5, 4-colour 1.6) | ~13 min left
+[16/96] sub-verse406_split-verse214: kept 7 vertebrae, 8 predicted, clean 1.00, matched Dice 0.935 | whole 9 vertebrae, Dice 0.701, 1 extra | parts Dice 0.880 | inference 2.2 s (components 1.6, 4-colour 0.3) | ~12 min left
+[17/96] sub-verse406_split-verse261: kept 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.946 | whole 19 vertebrae, Dice 0.873, 0 extra | parts Dice 0.905 | inference 5.4 s (components 3.0, 4-colour 1.7) | ~12 min left
+[18/96] sub-verse410_split-verse227: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.931 | whole 8 vertebrae, Dice 0.669, 0 extra | parts Dice 0.882 | inference 3.0 s (components 2.5, 4-colour 0.2) | ~11 min left
+[19/96] sub-verse410_split-verse267: kept 17 vertebrae, 17 predicted, clean 1.00, matched Dice 0.963 | whole 17 vertebrae, Dice 0.932, 0 extra | parts Dice 0.903 | inference 7.0 s (components 5.0, 4-colour 1.1) | ~11 min left
+[20/96] sub-verse417_split-verse277: kept 16 vertebrae, 16 predicted, clean 1.00, matched Dice 0.945 | whole 16 vertebrae, Dice 0.923, 0 extra | parts Dice 0.881 | inference 2.5 s (components 1.3, 4-colour 0.9) | ~11 min left
+[21/96] sub-verse417_split-verse278: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.958 | whole 7 vertebrae, Dice 0.940, 0 extra | parts Dice 0.899 | inference 2.0 s (components 1.1, 4-colour 0.6) | ~10 min left
+[22/96] sub-verse503_dir-ax: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.969 | whole 6 vertebrae, Dice 0.951, 0 extra | parts Dice 0.915 | inference 4.3 s (components 3.1, 4-colour 0.6) | ~10 min left
+[23/96] sub-verse505: kept 10 vertebrae, 13 predicted, clean 1.00, matched Dice 0.950 | whole 10 vertebrae, Dice 0.932, 4 extra | parts Dice 0.916 | inference 34.1 s (components 29.6, 4-colour 1.2) | ~12 min left
+[24/96] sub-verse507_dir-ax: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.964 | whole 9 vertebrae, Dice 0.938, 1 extra | parts Dice 0.898 | inference 4.5 s (components 3.2, 4-colour 0.7) | ~11 min left
+[25/96] sub-verse509_dir-iso: kept 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.965 | whole 19 vertebrae, Dice 0.939, 0 extra | parts Dice 0.918 | inference 19.6 s (components 16.2, 4-colour 1.5) | ~12 min left
+[26/96] sub-verse517_dir-iso: kept 17 vertebrae, 17 predicted, clean 1.00, matched Dice 0.968 | whole 17 vertebrae, Dice 0.944, 0 extra | parts Dice 0.912 | inference 18.3 s (components 14.9, 4-colour 1.6) | ~12 min left
+[27/96] sub-verse519_dir-iso: kept 17 vertebrae, 18 predicted, clean 1.00, matched Dice 0.938 | whole 17 vertebrae, Dice 0.922, 0 extra | parts Dice 0.905 | inference 31.9 s (components 25.2, 4-colour 3.6) | ~13 min left
+[28/96] sub-verse522: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.958 | whole 10 vertebrae, Dice 0.938, 2 extra | parts Dice 0.905 | inference 13.1 s (components 10.8, 4-colour 0.8) | ~13 min left
+[29/96] sub-verse524_dir-iso: kept 18 vertebrae, 19 predicted, clean 1.00, matched Dice 0.972 | whole 18 vertebrae, Dice 0.949, 0 extra | parts Dice 0.927 | inference 40.5 s (components 35.1, 4-colour 2.0) | ~14 min left
+[30/96] sub-verse525_dir-sag: kept 6 vertebrae, 7 predicted, clean 1.00, matched Dice 0.961 | whole 6 vertebrae, Dice 0.939, 0 extra | parts Dice 0.897 | inference 8.6 s (components 6.4, 4-colour 1.0) | ~14 min left
+[31/96] sub-verse529: kept 13 vertebrae, 13 predicted, clean 1.00, matched Dice 0.950 | whole 13 vertebrae, Dice 0.931, 1 extra | parts Dice 0.899 | inference 14.8 s (components 12.3, 4-colour 1.0) | ~14 min left
+[32/96] sub-verse530: kept 8 vertebrae, 12 predicted, clean 1.00, matched Dice 0.951 | whole 8 vertebrae, Dice 0.929, 4 extra | parts Dice 0.907 | inference 21.4 s (components 18.6, 4-colour 0.8) | ~14 min left
+[33/96] sub-verse531: kept 21 vertebrae, 22 predicted, clean 0.90, matched Dice 0.942 | whole 21 vertebrae, Dice 0.914, 1 extra | parts Dice 0.908 | inference 21.0 s (components 16.6, 4-colour 1.8) | ~14 min left
+[34/96] sub-verse532_dir-ax: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.970 | whole 9 vertebrae, Dice 0.954, 2 extra | parts Dice 0.915 | inference 29.1 s (components 25.5, 4-colour 0.9) | ~15 min left
+[35/96] sub-verse544_dir-ax: kept 12 vertebrae, 12 predicted, clean 1.00, matched Dice 0.948 | whole 12 vertebrae, Dice 0.917, 0 extra | parts Dice 0.885 | inference 9.2 s (components 7.5, 4-colour 0.7) | ~15 min left
+[36/96] sub-verse547: kept 22 vertebrae, 23 predicted, clean 1.00, matched Dice 0.958 | whole 25 vertebrae, Dice 0.845, 0 extra | parts Dice 0.884 | inference 39.5 s (components 34.2, 4-colour 1.8) | ~15 min left
+[37/96] sub-verse549: kept 21 vertebrae, 21 predicted, clean 1.00, matched Dice 0.966 | whole 23 vertebrae, Dice 0.856, 0 extra | parts Dice 0.899 | inference 58.6 s (components 52.0, 4-colour 1.9) | ~16 min left
+[38/96] sub-verse551_dir-iso: kept 15 vertebrae, 16 predicted, clean 1.00, matched Dice 0.962 | whole 17 vertebrae, Dice 0.941, 0 extra | parts Dice 0.923 | inference 31.7 s (components 26.5, 4-colour 2.3) | ~17 min left
+[39/96] sub-verse552_dir-ax: kept 16 vertebrae, 17 predicted, clean 1.00, matched Dice 0.958 | whole 16 vertebrae, Dice 0.936, 1 extra | parts Dice 0.911 | inference 26.5 s (components 22.5, 4-colour 1.7) | ~17 min left
+[40/96] sub-verse559: kept 21 vertebrae, 21 predicted, clean 0.95, matched Dice 0.947 | whole 21 vertebrae, Dice 0.917, 1 extra | parts Dice 0.903 | inference 14.7 s (components 11.2, 4-colour 1.4) | ~16 min left
+[41/96] sub-verse560_dir-iso: kept 18 vertebrae, 19 predicted, clean 1.00, matched Dice 0.957 | whole 18 vertebrae, Dice 0.942, 1 extra | parts Dice 0.913 | inference 18.4 s (components 14.9, 4-colour 1.5) | ~16 min left
+[42/96] sub-verse564_dir-iso: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.966 | whole 9 vertebrae, Dice 0.942, 0 extra | parts Dice 0.911 | inference 19.3 s (components 16.5, 4-colour 0.8) | ~16 min left
+[43/96] sub-verse565_dir-ax: kept 10 vertebrae, 10 predicted, clean 1.00, matched Dice 0.964 | whole 10 vertebrae, Dice 0.949, 2 extra | parts Dice 0.907 | inference 23.4 s (components 20.1, 4-colour 1.0) | ~16 min left
+[44/96] sub-verse569: kept 19 vertebrae, 19 predicted, clean 1.00, matched Dice 0.963 | whole 19 vertebrae, Dice 0.935, 0 extra | parts Dice 0.908 | inference 19.1 s (components 15.6, 4-colour 1.3) | ~16 min left
+[45/96] sub-verse571: kept 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.959 | whole 18 vertebrae, Dice 0.935, 0 extra | parts Dice 0.907 | inference 17.7 s (components 14.7, 4-colour 1.3) | ~16 min left
+[46/96] sub-verse573: kept 21 vertebrae, 21 predicted, clean 1.00, matched Dice 0.964 | whole 23 vertebrae, Dice 0.846, 0 extra | parts Dice 0.908 | inference 113.6 s (components 106.2, 4-colour 1.7) | ~17 min left
+[47/96] sub-verse576: kept 18 vertebrae, 19 predicted, clean 1.00, matched Dice 0.961 | whole 18 vertebrae, Dice 0.937, 0 extra | parts Dice 0.907 | inference 26.9 s (components 22.8, 4-colour 1.7) | ~17 min left
+[48/96] sub-verse577_dir-ax: kept 19 vertebrae, 19 predicted, clean 1.00, matched Dice 0.946 | whole 19 vertebrae, Dice 0.919, 1 extra | parts Dice 0.889 | inference 36.1 s (components 31.2, 4-colour 1.5) | ~17 min left
+[49/96] sub-verse580: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.966 | whole 9 vertebrae, Dice 0.949, 1 extra | parts Dice 0.912 | inference 21.3 s (components 18.2, 4-colour 1.1) | ~17 min left
+[50/96] sub-verse581_dir-ax: kept 21 vertebrae, 21 predicted, clean 1.00, matched Dice 0.956 | whole 23 vertebrae, Dice 0.853, 0 extra | parts Dice 0.909 | inference 25.2 s (components 21.2, 4-colour 1.6) | ~17 min left
+[51/96] sub-verse582_dir-iso: kept 21 vertebrae, 22 predicted, clean 1.00, matched Dice 0.968 | whole 21 vertebrae, Dice 0.938, 0 extra | parts Dice 0.912 | inference 51.9 s (components 45.7, 4-colour 2.7) | ~17 min left
+[52/96] sub-verse584_dir-ax: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.956 | whole 8 vertebrae, Dice 0.937, 1 extra | parts Dice 0.891 | inference 31.7 s (components 28.7, 4-colour 0.9) | ~17 min left
+[53/96] sub-verse585: kept 23 vertebrae, 23 predicted, clean 1.00, matched Dice 0.962 | whole 25 vertebrae, Dice 0.861, 0 extra | parts Dice 0.902 | inference 23.5 s (components 19.0, 4-colour 2.3) | ~16 min left
+[54/96] sub-verse586_dir-iso: kept 17 vertebrae, 21 predicted, clean 0.82, matched Dice 0.881 | whole 18 vertebrae, Dice 0.869, 5 extra | parts Dice 0.917 | inference 34.6 s (components 29.9, 4-colour 1.6) | ~16 min left
+[55/96] sub-verse588: kept 22 vertebrae, 22 predicted, clean 0.91, matched Dice 0.910 | whole 23 vertebrae, Dice 0.888, 0 extra | parts Dice 0.904 | inference 21.8 s (components 17.2, 4-colour 2.3) | ~16 min left
+[56/96] sub-verse590_dir-iso: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.973 | whole 8 vertebrae, Dice 0.952, 1 extra | parts Dice 0.915 | inference 21.5 s (components 18.4, 4-colour 1.1) | ~16 min left
+[57/96] sub-verse591_dir-iso: kept 7 vertebrae, 8 predicted, clean 1.00, matched Dice 0.972 | whole 7 vertebrae, Dice 0.953, 1 extra | parts Dice 0.911 | inference 18.6 s (components 16.3, 4-colour 0.8) | ~15 min left
+[58/96] sub-verse593_dir-sag: kept 21 vertebrae, 25 predicted, clean 0.90, matched Dice 0.930 | whole 21 vertebrae, Dice 0.907, 4 extra | parts Dice 0.896 | inference 35.6 s (components 27.8, 4-colour 4.7) | ~15 min left
+[59/96] sub-verse594_dir-ax: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.968 | whole 9 vertebrae, Dice 0.948, 0 extra | parts Dice 0.915 | inference 15.5 s (components 12.7, 4-colour 0.9) | ~15 min left
+[60/96] sub-verse596_dir-ax: kept 10 vertebrae, 10 predicted, clean 1.00, matched Dice 0.961 | whole 10 vertebrae, Dice 0.941, 0 extra | parts Dice 0.904 | inference 10.1 s (components 8.1, 4-colour 0.8) | ~14 min left
+[61/96] sub-verse597_dir-iso: kept 8 vertebrae, 14 predicted, clean 0.75, matched Dice 0.861 | whole 8 vertebrae, Dice 0.844, 7 extra | parts Dice 0.911 | inference 18.8 s (components 16.4, 4-colour 0.8) | ~14 min left
+[62/96] sub-verse598: kept 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.958 | whole 18 vertebrae, Dice 0.923, 0 extra | parts Dice 0.889 | inference 40.5 s (components 36.0, 4-colour 1.4) | ~14 min left
+[63/96] sub-verse601: kept 17 vertebrae, 17 predicted, clean 1.00, matched Dice 0.971 | whole 17 vertebrae, Dice 0.943, 0 extra | parts Dice 0.917 | inference 33.3 s (components 28.8, 4-colour 1.9) | ~13 min left
+[64/96] sub-verse602_dir-iso: kept 23 vertebrae, 24 predicted, clean 1.00, matched Dice 0.952 | whole 25 vertebrae, Dice 0.858, 1 extra | parts Dice 0.911 | inference 127.2 s (components 109.3, 4-colour 11.3) | ~14 min left
+[65/96] sub-verse604_dir-iso: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.974 | whole 9 vertebrae, Dice 0.952, 1 extra | parts Dice 0.901 | inference 15.2 s (components 12.6, 4-colour 0.9) | ~14 min left
+[66/96] sub-verse606: kept 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.976 | whole 18 vertebrae, Dice 0.937, 1 extra | parts Dice 0.907 | inference 17.3 s (components 14.4, 4-colour 1.3) | ~13 min left
+[67/96] sub-verse607_dir-sag: kept 23 vertebrae, 23 predicted, clean 1.00, matched Dice 0.962 | whole 23 vertebrae, Dice 0.934, 0 extra | parts Dice 0.903 | inference 22.8 s (components 18.7, 4-colour 1.9) | ~13 min left
+[68/96] sub-verse609: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.968 | whole 6 vertebrae, Dice 0.952, 1 extra | parts Dice 0.906 | inference 12.7 s (components 10.3, 4-colour 0.9) | ~12 min left
+[69/96] sub-verse612: kept 6 vertebrae, 7 predicted, clean 1.00, matched Dice 0.971 | whole 7 vertebrae, Dice 0.954, 0 extra | parts Dice 0.916 | inference 12.3 s (components 10.3, 4-colour 0.7) | ~12 min left
+[70/96] sub-verse613_dir-iso: kept 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.964 | whole 18 vertebrae, Dice 0.939, 1 extra | parts Dice 0.921 | inference 9.0 s (components 6.4, 4-colour 1.4) | ~11 min left
+[71/96] sub-verse614: kept 9 vertebrae, 10 predicted, clean 1.00, matched Dice 0.968 | whole 10 vertebrae, Dice 0.942, 1 extra | parts Dice 0.905 | inference 21.7 s (components 18.9, 4-colour 0.9) | ~11 min left
+[72/96] sub-verse615: kept 17 vertebrae, 18 predicted, clean 1.00, matched Dice 0.955 | whole 17 vertebrae, Dice 0.936, 0 extra | parts Dice 0.904 | inference 27.1 s (components 22.9, 4-colour 1.6) | ~10 min left
+[73/96] sub-verse616_dir-iso: kept 9 vertebrae, 10 predicted, clean 1.00, matched Dice 0.975 | whole 9 vertebrae, Dice 0.943, 1 extra | parts Dice 0.903 | inference 12.7 s (components 10.5, 4-colour 0.8) | ~10 min left
+[74/96] sub-verse620_dir-iso: kept 19 vertebrae, 19 predicted, clean 1.00, matched Dice 0.963 | whole 19 vertebrae, Dice 0.938, 0 extra | parts Dice 0.901 | inference 4.4 s (components 2.3, 4-colour 1.5) | ~9 min left
+[75/96] sub-verse623: kept 21 vertebrae, 22 predicted, clean 1.00, matched Dice 0.968 | whole 21 vertebrae, Dice 0.931, 2 extra | parts Dice 0.880 | inference 26.5 s (components 20.1, 4-colour 4.0) | ~9 min left
+[76/96] sub-verse626_dir-iso: kept 17 vertebrae, 18 predicted, clean 1.00, matched Dice 0.965 | whole 17 vertebrae, Dice 0.941, 0 extra | parts Dice 0.911 | inference 25.9 s (components 22.1, 4-colour 1.4) | ~9 min left
+[77/96] sub-verse627: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.962 | whole 8 vertebrae, Dice 0.946, 1 extra | parts Dice 0.909 | inference 21.8 s (components 18.5, 4-colour 1.4) | ~8 min left
+[78/96] sub-verse631: kept 23 vertebrae, 25 predicted, clean 0.91, matched Dice 0.931 | whole 25 vertebrae, Dice 0.835, 2 extra | parts Dice 0.903 | inference 23.0 s (components 18.3, 4-colour 2.2) | ~8 min left
+[79/96] sub-verse635: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.971 | whole 8 vertebrae, Dice 0.950, 1 extra | parts Dice 0.894 | inference 20.6 s (components 17.6, 4-colour 0.7) | ~7 min left
+[80/96] sub-verse636: kept 17 vertebrae, 18 predicted, clean 1.00, matched Dice 0.956 | whole 17 vertebrae, Dice 0.925, 0 extra | parts Dice 0.902 | inference 25.5 s (components 22.1, 4-colour 1.3) | ~7 min left
+[81/96] sub-verse642_dir-sag: kept 20 vertebrae, 20 predicted, clean 1.00, matched Dice 0.948 | whole 20 vertebrae, Dice 0.925, 0 extra | parts Dice 0.897 | inference 10.9 s (components 7.6, 4-colour 1.6) | ~6 min left
+[82/96] sub-verse643: kept 10 vertebrae, 10 predicted, clean 1.00, matched Dice 0.948 | whole 10 vertebrae, Dice 0.919, 0 extra | parts Dice 0.893 | inference 10.7 s (components 9.2, 4-colour 0.5) | ~6 min left
+[83/96] sub-verse644: kept 22 vertebrae, 22 predicted, clean 1.00, matched Dice 0.953 | whole 24 vertebrae, Dice 0.844, 1 extra | parts Dice 0.883 | inference 10.8 s (components 8.1, 4-colour 1.3) | ~5 min left
+[84/96] sub-verse646_dir-iso: kept 18 vertebrae, 18 predicted, clean 1.00, matched Dice 0.945 | whole 18 vertebrae, Dice 0.909, 0 extra | parts Dice 0.879 | inference 32.3 s (components 28.0, 4-colour 1.7) | ~5 min left
+[85/96] sub-verse647_dir-sag: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.940 | whole 9 vertebrae, Dice 0.706, 0 extra | parts Dice 0.877 | inference 0.9 s (components 0.6, 4-colour 0.2) | ~5 min left
+[86/96] sub-verse649_dir-sag: kept 22 vertebrae, 22 predicted, clean 1.00, matched Dice 0.967 | whole 24 vertebrae, Dice 0.863, 1 extra | parts Dice 0.913 | inference 16.3 s (components 12.2, 4-colour 1.9) | ~4 min left
+[87/96] sub-verse650_dir-iso: kept 7 vertebrae, 7 predicted, clean 0.71, matched Dice 0.887 | whole 10 vertebrae, Dice 0.693, 1 extra | parts Dice 0.871 | inference 7.9 s (components 6.9, 4-colour 0.3) | ~4 min left
+[88/96] sub-verse707: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.967 | whole 7 vertebrae, Dice 0.943, 0 extra | parts Dice 0.906 | inference 19.8 s (components 16.9, 4-colour 0.8) | ~3 min left
+[89/96] sub-verse751_dir-sag: kept 11 vertebrae, 12 predicted, clean 1.00, matched Dice 0.967 | whole 12 vertebrae, Dice 0.941, 0 extra | parts Dice 0.912 | inference 21.3 s (components 18.7, 4-colour 0.9) | ~3 min left
+[90/96] sub-verse766_dir-ax: kept 22 vertebrae, 23 predicted, clean 0.73, matched Dice 0.870 | whole 24 vertebrae, Dice 0.776, 4 extra | parts Dice 0.911 | inference 23.4 s (components 19.2, 4-colour 2.0) | ~2 min left
+[91/96] sub-verse768_dir-ax: kept 11 vertebrae, 11 predicted, clean 1.00, matched Dice 0.970 | whole 11 vertebrae, Dice 0.949, 0 extra | parts Dice 0.921 | inference 25.2 s (components 21.5, 4-colour 1.0) | ~2 min left
+[92/96] sub-verse803_dir-iso: kept 15 vertebrae, 16 predicted, clean 1.00, matched Dice 0.963 | whole 16 vertebrae, Dice 0.946, 0 extra | parts Dice 0.917 | inference 12.7 s (components 10.5, 4-colour 1.1) | ~2 min left
+[93/96] sub-verse810_dir-iso: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.975 | whole 9 vertebrae, Dice 0.955, 0 extra | parts Dice 0.919 | inference 21.4 s (components 18.6, 4-colour 1.0) | ~1 min left
+[94/96] sub-verse814: kept 17 vertebrae, 18 predicted, clean 1.00, matched Dice 0.968 | whole 17 vertebrae, Dice 0.940, 1 extra | parts Dice 0.915 | inference 20.1 s (components 16.5, 4-colour 1.5) | ~1 min left
+[95/96] sub-verse816: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.970 | whole 9 vertebrae, Dice 0.951, 1 extra | parts Dice 0.920 | inference 13.2 s (components 10.7, 4-colour 0.8) | ~0 min left
+[96/96] sub-verse821: kept 16 vertebrae, 17 predicted, clean 1.00, matched Dice 0.956 | whole 16 vertebrae, Dice 0.936, 0 extra | parts Dice 0.907 | inference 17.4 s (components 14.2, 4-colour 1.5) | ~0 min left
+=== RSNA2022 (external test set): 87 of 87 studies to run -> /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/inference/evaluation/stage1/rsna
+[1/87] 1.2.826.0.1.3680043.10633: kept 7 vertebrae, 7 predicted, clean 0.57, matched Dice 0.876 | whole 10 vertebrae, Dice 0.681, 0 extra | parts Dice 0.899 | inference 1.0 s (components 0.8, 4-colour 0.2) | ~2 min left
+[2/87] 1.2.826.0.1.3680043.10921: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.946 | whole 10 vertebrae, Dice 0.732, 0 extra | parts Dice 0.898 | inference 1.1 s (components 0.9, 4-colour 0.2) | ~2 min left
+[3/87] 1.2.826.0.1.3680043.11827: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.955 | whole 11 vertebrae, Dice 0.734, 0 extra | parts Dice 0.889 | inference 2.8 s (components 2.5, 4-colour 0.3) | ~3 min left
+[4/87] 1.2.826.0.1.3680043.11988: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.961 | whole 9 vertebrae, Dice 0.628, 3 extra | parts Dice 0.915 | inference 1.1 s (components 0.8, 4-colour 0.3) | ~3 min left
+[5/87] 1.2.826.0.1.3680043.12281: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.950 | whole 9 vertebrae, Dice 0.717, 0 extra | parts Dice 0.889 | inference 0.9 s (components 0.6, 4-colour 0.2) | ~2 min left
+[6/87] 1.2.826.0.1.3680043.12292: kept 4 vertebrae, 4 predicted, clean 1.00, matched Dice 0.917 | whole 8 vertebrae, Dice 0.668, 1 extra | parts Dice 0.873 | inference 1.5 s (components 1.2, 4-colour 0.2) | ~2 min left
+[7/87] 1.2.826.0.1.3680043.12833: kept 9 vertebrae, 9 predicted, clean 1.00, matched Dice 0.955 | whole 11 vertebrae, Dice 0.748, 0 extra | parts Dice 0.891 | inference 1.4 s (components 1.1, 4-colour 0.3) | ~2 min left
+[8/87] 1.2.826.0.1.3680043.1363: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.959 | whole 10 vertebrae, Dice 0.669, 3 extra | parts Dice 0.892 | inference 4.6 s (components 4.2, 4-colour 0.3) | ~3 min left
+[9/87] 1.2.826.0.1.3680043.14267: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.938 | whole 10 vertebrae, Dice 0.729, 2 extra | parts Dice 0.909 | inference 1.0 s (components 0.8, 4-colour 0.2) | ~3 min left
+[10/87] 1.2.826.0.1.3680043.1480: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.941 | whole 9 vertebrae, Dice 0.604, 1 extra | parts Dice 0.878 | inference 1.6 s (components 1.3, 4-colour 0.2) | ~3 min left
+[11/87] 1.2.826.0.1.3680043.15206: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.938 | whole 10 vertebrae, Dice 0.650, 5 extra | parts Dice 0.867 | inference 1.1 s (components 0.9, 4-colour 0.3) | ~3 min left
+[12/87] 1.2.826.0.1.3680043.1542: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.958 | whole 9 vertebrae, Dice 0.599, 0 extra | parts Dice 0.902 | inference 0.8 s (components 0.6, 4-colour 0.2) | ~2 min left
+[13/87] 1.2.826.0.1.3680043.1573: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.953 | whole 10 vertebrae, Dice 0.633, 0 extra | parts Dice 0.888 | inference 1.2 s (components 0.9, 4-colour 0.3) | ~2 min left
+[14/87] 1.2.826.0.1.3680043.16092: kept 6 vertebrae, 8 predicted, clean 0.33, matched Dice 0.825 | whole 10 vertebrae, Dice 0.640, 1 extra | parts Dice 0.886 | inference 1.3 s (components 1.0, 4-colour 0.3) | ~2 min left
+[15/87] 1.2.826.0.1.3680043.16919: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.939 | whole 10 vertebrae, Dice 0.718, 1 extra | parts Dice 0.877 | inference 1.0 s (components 0.8, 4-colour 0.2) | ~2 min left
+[16/87] 1.2.826.0.1.3680043.17481: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.947 | whole 9 vertebrae, Dice 0.715, 0 extra | parts Dice 0.894 | inference 0.9 s (components 0.7, 4-colour 0.2) | ~2 min left
+[17/87] 1.2.826.0.1.3680043.17960: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.953 | whole 10 vertebrae, Dice 0.747, 1 extra | parts Dice 0.887 | inference 1.0 s (components 0.7, 4-colour 0.3) | ~2 min left
+[18/87] 1.2.826.0.1.3680043.18480: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.952 | whole 9 vertebrae, Dice 0.707, 0 extra | parts Dice 0.889 | inference 0.9 s (components 0.7, 4-colour 0.2) | ~2 min left
+[19/87] 1.2.826.0.1.3680043.1868: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.936 | whole 10 vertebrae, Dice 0.727, 0 extra | parts Dice 0.893 | inference 0.8 s (components 0.6, 4-colour 0.2) | ~2 min left
+[20/87] 1.2.826.0.1.3680043.18906: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.951 | whole 8 vertebrae, Dice 0.682, 0 extra | parts Dice 0.880 | inference 1.0 s (components 0.8, 4-colour 0.2) | ~2 min left
+[21/87] 1.2.826.0.1.3680043.18935: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.951 | whole 9 vertebrae, Dice 0.717, 0 extra | parts Dice 0.892 | inference 1.0 s (components 0.7, 4-colour 0.3) | ~2 min left
+[22/87] 1.2.826.0.1.3680043.18968: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.945 | whole 9 vertebrae, Dice 0.716, 1 extra | parts Dice 0.895 | inference 1.4 s (components 0.9, 4-colour 0.5) | ~2 min left
+[23/87] 1.2.826.0.1.3680043.19021: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.963 | whole 10 vertebrae, Dice 0.711, 0 extra | parts Dice 0.910 | inference 2.5 s (components 2.2, 4-colour 0.2) | ~2 min left
+[24/87] 1.2.826.0.1.3680043.19333: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.953 | whole 9 vertebrae, Dice 0.607, 2 extra | parts Dice 0.895 | inference 2.4 s (components 2.1, 4-colour 0.2) | ~2 min left
+[25/87] 1.2.826.0.1.3680043.19388: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.941 | whole 9 vertebrae, Dice 0.709, 1 extra | parts Dice 0.883 | inference 2.1 s (components 1.9, 4-colour 0.2) | ~2 min left
+[26/87] 1.2.826.0.1.3680043.20120: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.961 | whole 10 vertebrae, Dice 0.650, 1 extra | parts Dice 0.899 | inference 1.6 s (components 1.3, 4-colour 0.3) | ~2 min left
+[27/87] 1.2.826.0.1.3680043.20647: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.921 | whole 9 vertebrae, Dice 0.596, 2 extra | parts Dice 0.892 | inference 0.7 s (components 0.5, 4-colour 0.2) | ~2 min left
+[28/87] 1.2.826.0.1.3680043.20928: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.950 | whole 9 vertebrae, Dice 0.639, 2 extra | parts Dice 0.907 | inference 1.1 s (components 0.8, 4-colour 0.2) | ~2 min left
+[29/87] 1.2.826.0.1.3680043.21321: kept 7 vertebrae, 10 predicted, clean 0.29, matched Dice 0.705 | whole 10 vertebrae, Dice 0.570, 4 extra | parts Dice 0.893 | inference 1.1 s (components 0.8, 4-colour 0.3) | ~2 min left
+[30/87] 1.2.826.0.1.3680043.21651: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.959 | whole 10 vertebrae, Dice 0.753, 1 extra | parts Dice 0.896 | inference 2.7 s (components 2.4, 4-colour 0.3) | ~2 min left
+[31/87] 1.2.826.0.1.3680043.2243: kept 7 vertebrae, 8 predicted, clean 0.57, matched Dice 0.749 | whole 10 vertebrae, Dice 0.600, 3 extra | parts Dice 0.920 | inference 2.3 s (components 2.0, 4-colour 0.3) | ~2 min left
+[32/87] 1.2.826.0.1.3680043.23904: kept 8 vertebrae, 9 predicted, clean 0.88, matched Dice 0.917 | whole 10 vertebrae, Dice 0.709, 3 extra | parts Dice 0.866 | inference 5.1 s (components 4.7, 4-colour 0.3) | ~2 min left
+[33/87] 1.2.826.0.1.3680043.24140: kept 7 vertebrae, 8 predicted, clean 0.43, matched Dice 0.739 | whole 10 vertebrae, Dice 0.592, 3 extra | parts Dice 0.884 | inference 0.8 s (components 0.6, 4-colour 0.2) | ~2 min left
+[34/87] 1.2.826.0.1.3680043.24606: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.953 | whole 10 vertebrae, Dice 0.736, 0 extra | parts Dice 0.893 | inference 3.0 s (components 2.7, 4-colour 0.3) | ~2 min left
+[35/87] 1.2.826.0.1.3680043.24617: kept 9 vertebrae, 9 predicted, clean 0.78, matched Dice 0.862 | whole 11 vertebrae, Dice 0.680, 4 extra | parts Dice 0.900 | inference 1.2 s (components 0.9, 4-colour 0.3) | ~2 min left
+[36/87] 1.2.826.0.1.3680043.24891: kept 7 vertebrae, 9 predicted, clean 1.00, matched Dice 0.936 | whole 10 vertebrae, Dice 0.611, 2 extra | parts Dice 0.885 | inference 1.0 s (components 0.7, 4-colour 0.2) | ~2 min left
+[37/87] 1.2.826.0.1.3680043.25704: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.937 | whole 9 vertebrae, Dice 0.578, 0 extra | parts Dice 0.858 | inference 3.1 s (components 2.8, 4-colour 0.2) | ~2 min left
+[38/87] 1.2.826.0.1.3680043.25833: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.955 | whole 10 vertebrae, Dice 0.724, 0 extra | parts Dice 0.895 | inference 2.5 s (components 2.2, 4-colour 0.3) | ~2 min left
+[39/87] 1.2.826.0.1.3680043.26068: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.965 | whole 10 vertebrae, Dice 0.749, 0 extra | parts Dice 0.908 | inference 1.4 s (components 1.0, 4-colour 0.4) | ~2 min left
+[40/87] 1.2.826.0.1.3680043.26110: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.950 | whole 10 vertebrae, Dice 0.736, 0 extra | parts Dice 0.905 | inference 7.2 s (components 6.7, 4-colour 0.5) | ~2 min left
+[41/87] 1.2.826.0.1.3680043.26442: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.958 | whole 9 vertebrae, Dice 0.715, 0 extra | parts Dice 0.893 | inference 1.2 s (components 1.0, 4-colour 0.2) | ~2 min left
+[42/87] 1.2.826.0.1.3680043.26492: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.946 | whole 9 vertebrae, Dice 0.700, 0 extra | parts Dice 0.882 | inference 0.9 s (components 0.7, 4-colour 0.2) | ~2 min left
+[43/87] 1.2.826.0.1.3680043.26498: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.908 | whole 10 vertebrae, Dice 0.696, 0 extra | parts Dice 0.880 | inference 2.7 s (components 2.2, 4-colour 0.5) | ~2 min left
+[44/87] 1.2.826.0.1.3680043.26740: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.949 | whole 9 vertebrae, Dice 0.714, 0 extra | parts Dice 0.908 | inference 0.7 s (components 0.5, 4-colour 0.2) | ~2 min left
+[45/87] 1.2.826.0.1.3680043.26898: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.947 | whole 9 vertebrae, Dice 0.712, 1 extra | parts Dice 0.906 | inference 2.6 s (components 2.3, 4-colour 0.3) | ~1 min left
+[46/87] 1.2.826.0.1.3680043.26979: kept 6 vertebrae, 5 predicted, clean 0.67, matched Dice 0.732 | whole 10 vertebrae, Dice 0.518, 2 extra | parts Dice 0.861 | inference 0.8 s (components 0.6, 4-colour 0.2) | ~1 min left
+[47/87] 1.2.826.0.1.3680043.26990: kept 7 vertebrae, 8 predicted, clean 0.71, matched Dice 0.829 | whole 10 vertebrae, Dice 0.548, 3 extra | parts Dice 0.871 | inference 0.8 s (components 0.6, 4-colour 0.2) | ~1 min left
+[48/87] 1.2.826.0.1.3680043.27016: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.952 | whole 9 vertebrae, Dice 0.599, 1 extra | parts Dice 0.911 | inference 0.9 s (components 0.6, 4-colour 0.2) | ~1 min left
+[49/87] 1.2.826.0.1.3680043.27292: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.955 | whole 10 vertebrae, Dice 0.654, 0 extra | parts Dice 0.899 | inference 0.7 s (components 0.5, 4-colour 0.2) | ~1 min left
+[50/87] 1.2.826.0.1.3680043.27752: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.952 | whole 10 vertebrae, Dice 0.738, 0 extra | parts Dice 0.898 | inference 1.0 s (components 0.7, 4-colour 0.2) | ~1 min left
+[51/87] 1.2.826.0.1.3680043.28025: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.926 | whole 10 vertebrae, Dice 0.714, 0 extra | parts Dice 0.899 | inference 1.0 s (components 0.8, 4-colour 0.2) | ~1 min left
+[52/87] 1.2.826.0.1.3680043.28327: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.918 | whole 10 vertebrae, Dice 0.597, 0 extra | parts Dice 0.872 | inference 0.8 s (components 0.5, 4-colour 0.3) | ~1 min left
+[53/87] 1.2.826.0.1.3680043.28665: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.956 | whole 9 vertebrae, Dice 0.718, 0 extra | parts Dice 0.893 | inference 1.2 s (components 1.0, 4-colour 0.2) | ~1 min left
+[54/87] 1.2.826.0.1.3680043.29425: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.943 | whole 8 vertebrae, Dice 0.685, 0 extra | parts Dice 0.892 | inference 1.7 s (components 1.5, 4-colour 0.2) | ~1 min left
+[55/87] 1.2.826.0.1.3680043.30067: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.940 | whole 10 vertebrae, Dice 0.678, 0 extra | parts Dice 0.873 | inference 1.2 s (components 1.0, 4-colour 0.2) | ~1 min left
+[56/87] 1.2.826.0.1.3680043.30487: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.937 | whole 10 vertebrae, Dice 0.724, 0 extra | parts Dice 0.884 | inference 1.1 s (components 0.9, 4-colour 0.2) | ~1 min left
+[57/87] 1.2.826.0.1.3680043.30524: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.949 | whole 10 vertebrae, Dice 0.731, 0 extra | parts Dice 0.888 | inference 1.3 s (components 1.0, 4-colour 0.3) | ~1 min left
+[58/87] 1.2.826.0.1.3680043.30565: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.960 | whole 10 vertebrae, Dice 0.743, 0 extra | parts Dice 0.903 | inference 1.0 s (components 0.7, 4-colour 0.3) | ~1 min left
+[59/87] 1.2.826.0.1.3680043.30640: kept 5 vertebrae, 6 predicted, clean 1.00, matched Dice 0.910 | whole 9 vertebrae, Dice 0.584, 3 extra | parts Dice 0.880 | inference 0.8 s (components 0.5, 4-colour 0.2) | ~1 min left
+[60/87] 1.2.826.0.1.3680043.31077: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.964 | whole 10 vertebrae, Dice 0.744, 0 extra | parts Dice 0.893 | inference 2.6 s (components 2.2, 4-colour 0.4) | ~1 min left
+[61/87] 1.2.826.0.1.3680043.3168: kept 4 vertebrae, 4 predicted, clean 1.00, matched Dice 0.934 | whole 8 vertebrae, Dice 0.567, 3 extra | parts Dice 0.872 | inference 0.9 s (components 0.6, 4-colour 0.2) | ~1 min left
+[62/87] 1.2.826.0.1.3680043.32071: kept 6 vertebrae, 6 predicted, clean 0.83, matched Dice 0.902 | whole 10 vertebrae, Dice 0.615, 0 extra | parts Dice 0.891 | inference 0.7 s (components 0.5, 4-colour 0.2) | ~1 min left
+[63/87] 1.2.826.0.1.3680043.32280: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.952 | whole 8 vertebrae, Dice 0.690, 0 extra | parts Dice 0.895 | inference 0.7 s (components 0.5, 4-colour 0.2) | ~1 min left
+[64/87] 1.2.826.0.1.3680043.32370: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.941 | whole 10 vertebrae, Dice 0.628, 3 extra | parts Dice 0.898 | inference 1.2 s (components 0.9, 4-colour 0.3) | ~1 min left
+[65/87] 1.2.826.0.1.3680043.32434: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.955 | whole 10 vertebrae, Dice 0.743, 1 extra | parts Dice 0.900 | inference 3.1 s (components 2.8, 4-colour 0.4) | ~1 min left
+[66/87] 1.2.826.0.1.3680043.32436: kept 7 vertebrae, 6 predicted, clean 0.43, matched Dice 0.727 | whole 11 vertebrae, Dice 0.619, 3 extra | parts Dice 0.893 | inference 0.9 s (components 0.7, 4-colour 0.3) | ~1 min left
+[67/87] 1.2.826.0.1.3680043.32590: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.922 | whole 9 vertebrae, Dice 0.722, 3 extra | parts Dice 0.872 | inference 0.9 s (components 0.6, 4-colour 0.3) | ~1 min left
+[68/87] 1.2.826.0.1.3680043.32658: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.951 | whole 10 vertebrae, Dice 0.650, 2 extra | parts Dice 0.912 | inference 0.8 s (components 0.5, 4-colour 0.3) | ~1 min left
+[69/87] 1.2.826.0.1.3680043.3376: kept 8 vertebrae, 8 predicted, clean 1.00, matched Dice 0.949 | whole 10 vertebrae, Dice 0.735, 0 extra | parts Dice 0.897 | inference 2.8 s (components 2.2, 4-colour 0.5) | ~1 min left
+[70/87] 1.2.826.0.1.3680043.3882: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.956 | whole 10 vertebrae, Dice 0.668, 2 extra | parts Dice 0.894 | inference 2.7 s (components 2.5, 4-colour 0.3) | ~1 min left
+[71/87] 1.2.826.0.1.3680043.3992: kept 6 vertebrae, 6 predicted, clean 0.33, matched Dice 0.657 | whole 8 vertebrae, Dice 0.474, 1 extra | parts Dice 0.891 | inference 0.8 s (components 0.6, 4-colour 0.2) | ~1 min left
+[72/87] 1.2.826.0.1.3680043.4202: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.950 | whole 10 vertebrae, Dice 0.742, 2 extra | parts Dice 0.890 | inference 1.1 s (components 0.8, 4-colour 0.3) | ~0 min left
+[73/87] 1.2.826.0.1.3680043.4769: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.928 | whole 9 vertebrae, Dice 0.717, 1 extra | parts Dice 0.902 | inference 1.3 s (components 0.9, 4-colour 0.3) | ~0 min left
+[74/87] 1.2.826.0.1.3680043.5002: kept 6 vertebrae, 7 predicted, clean 1.00, matched Dice 0.949 | whole 9 vertebrae, Dice 0.589, 1 extra | parts Dice 0.901 | inference 2.2 s (components 1.9, 4-colour 0.2) | ~0 min left
+[75/87] 1.2.826.0.1.3680043.5671: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.958 | whole 10 vertebrae, Dice 0.739, 0 extra | parts Dice 0.897 | inference 1.1 s (components 0.8, 4-colour 0.3) | ~0 min left
+[76/87] 1.2.826.0.1.3680043.5782: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.967 | whole 9 vertebrae, Dice 0.725, 2 extra | parts Dice 0.901 | inference 1.2 s (components 1.0, 4-colour 0.3) | ~0 min left
+[77/87] 1.2.826.0.1.3680043.5783: kept 5 vertebrae, 4 predicted, clean 0.40, matched Dice 0.692 | whole 10 vertebrae, Dice 0.540, 4 extra | parts Dice 0.876 | inference 1.6 s (components 1.4, 4-colour 0.3) | ~0 min left
+[78/87] 1.2.826.0.1.3680043.6078: kept 6 vertebrae, 6 predicted, clean 0.83, matched Dice 0.902 | whole 10 vertebrae, Dice 0.611, 1 extra | parts Dice 0.877 | inference 0.7 s (components 0.4, 4-colour 0.2) | ~0 min left
+[79/87] 1.2.826.0.1.3680043.6125: kept 5 vertebrae, 5 predicted, clean 0.40, matched Dice 0.816 | whole 8 vertebrae, Dice 0.490, 5 extra | parts Dice 0.857 | inference 0.9 s (components 0.7, 4-colour 0.2) | ~0 min left
+[80/87] 1.2.826.0.1.3680043.6376: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.953 | whole 10 vertebrae, Dice 0.645, 1 extra | parts Dice 0.892 | inference 0.9 s (components 0.6, 4-colour 0.2) | ~0 min left
+[81/87] 1.2.826.0.1.3680043.780: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.958 | whole 8 vertebrae, Dice 0.682, 0 extra | parts Dice 0.881 | inference 1.0 s (components 0.8, 4-colour 0.2) | ~0 min left
+[82/87] 1.2.826.0.1.3680043.8024: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.948 | whole 9 vertebrae, Dice 0.594, 2 extra | parts Dice 0.887 | inference 1.9 s (components 1.7, 4-colour 0.2) | ~0 min left
+[83/87] 1.2.826.0.1.3680043.8330: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.950 | whole 9 vertebrae, Dice 0.718, 0 extra | parts Dice 0.897 | inference 1.0 s (components 0.7, 4-colour 0.3) | ~0 min left
+[84/87] 1.2.826.0.1.3680043.8574: kept 7 vertebrae, 7 predicted, clean 1.00, matched Dice 0.955 | whole 10 vertebrae, Dice 0.735, 0 extra | parts Dice 0.896 | inference 1.4 s (components 1.1, 4-colour 0.3) | ~0 min left
+[85/87] 1.2.826.0.1.3680043.8744: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.918 | whole 9 vertebrae, Dice 0.604, 4 extra | parts Dice 0.897 | inference 0.7 s (components 0.5, 4-colour 0.2) | ~0 min left
+[86/87] 1.2.826.0.1.3680043.8884: kept 6 vertebrae, 6 predicted, clean 1.00, matched Dice 0.959 | whole 9 vertebrae, Dice 0.727, 3 extra | parts Dice 0.872 | inference 1.1 s (components 0.8, 4-colour 0.2) | ~0 min left
+[87/87] 1.2.826.0.1.3680043.9926: kept 5 vertebrae, 5 predicted, clean 1.00, matched Dice 0.939 | whole 9 vertebrae, Dice 0.592, 0 extra | parts Dice 0.888 | inference 0.9 s (components 0.7, 4-colour 0.2) | ~0 min left
+# Stage 1, CT -> components -> 4-colour vertebrae: test sets
+
+VerSe test: components run components checkpoint best (epoch 80) -> four_colour run four_colour checkpoint best (epoch 100), mirror tta True, GPU NVIDIA GB10. Input = the CT only.
+RSNA2022 (external test set): components run components checkpoint best (epoch 80) -> four_colour run four_colour checkpoint best (epoch 100), mirror tta True, GPU NVIDIA GB10. Input = the CT only.
+
+## Inference time per study (seconds, CT file to vertebra mask in memory)
+
+| test set | studies | mean | sd | median | p90 | max |
+|---|---|---|---|---|---|---|
+| VerSe test | 96 | 20.2 | 18.9 | 18.7 | 35.1 | 127.2 |
+| RSNA2022 (external test set) | 87 | 1.5 | 1.0 | 1.1 | 2.7 | 7.2 |
+| both | 183 | 11.3 | 16.6 | 2.8 | 27.0 | 127.2 |
+
+## Scores
+
+| test set | studies | clean kept vertebrae | all-clean scans | count ok | matched Dice | whole Dice | whole detected | extra per scan | parts mean Dice | bone Dice |
+|---|---|---|---|---|---|---|---|---|---|---|
+| VerSe test | 96 | 0.983 | 0.906 | 0.594 | 0.954 | 0.908 | 0.972 | 0.73 | 0.904 | 0.942 |
+| RSNA2022 (external test set) | 87 | 0.925 | 0.828 | 0.862 | 0.920 | 0.669 | 0.739 | 1.16 | 0.891 | 0.922 |
+
+Details, the steps of the time and the reference rows: <test set>/summary.md.
+
+=== finished Tue Dec 15 03:27:30 PM AEDT 2026: exit 0

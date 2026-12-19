@@ -1,0 +1,689 @@
+training.py -s, then evaluation.py (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== training.py -s: attempt 1/3 Sun Dec 13 12:43:03 AM AEDT 2026
+Uninstalled 1 package in 1ms
+Installed 1 package in 3ms
+69 train / 18 val studies, out /home/rindoan/Documents/PhD/Data/segmentation/experiment1/binary
+size loss: weight 1.0, band (0.75, 1.25) (per-pair); typical V(lower) / V(upper) used: C3->C4 0.99, C4->C5 1.06, C5->C6 1.10, C6->C7 1.26, C7->T1 1.30, T1->T2 1.02, T2->T3 0.97, T3->T4 1.00
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/rindoan/.netrc.
+wandb: Currently logged in as: rindoan (rindoan-deakin-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 8cqgp35z
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /home/rindoan/Documents/PhD/Code/segmentation/training/experiment1/binary/wandb/run-20261213_004308-8cqgp35z
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run binary
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/8cqgp35z
+trainable parameters 31.2 M (whole nnU-Net, from scratch, binary input), 100 epochs x 250 iterations, 4 windows each, top cut in 50%, size loss weight 1.0
+epoch 1/100  loss 1.3029 (ce 0.3567 dice 0.9896 size 0.0206, 14% of ratio terms outside, 2.5 pairs per window)  train Dice 0.009  326 s
+epoch 2/100  loss 0.9588 (ce 0.0582 dice 0.9526 size 0.0060, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.012  310 s
+epoch 3/100  loss 0.8624 (ce 0.0484 dice 0.9331 size 0.0038, 5% of ratio terms outside, 2.4 pairs per window)  train Dice 0.025  310 s
+epoch 4/100  loss 0.8098 (ce 0.0471 dice 0.9325 size 0.0091, 9% of ratio terms outside, 2.5 pairs per window)  train Dice 0.017  310 s
+epoch 5/100  loss 0.7782 (ce 0.0455 dice 0.9266 size 0.0034, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.029  310 s
+epoch 6/100  loss 0.7573 (ce 0.0454 dice 0.9260 size 0.0076, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.032  310 s
+epoch 7/100  loss 0.7356 (ce 0.0448 dice 0.9192 size 0.0031, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.034  310 s
+epoch 8/100  loss 0.7081 (ce 0.0459 dice 0.8876 size 0.0020, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.079  310 s
+epoch 9/100  loss 0.6950 (ce 0.0444 dice 0.8673 size 0.0017, 4% of ratio terms outside, 2.4 pairs per window)  train Dice 0.108  310 s
+epoch 10/100  loss 0.6711 (ce 0.0436 dice 0.8486 size 0.0028, 5% of ratio terms outside, 2.7 pairs per window)  train Dice 0.175  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.1777 nnunet_raw 0.2907  cut: zero_shot 0.9296 nnunet 0.2789 nnunet_raw 0.3076  310 s
+epoch 11/100  loss 0.6617 (ce 0.0414 dice 0.8289 size 0.0096, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.213  310 s
+epoch 12/100  loss 0.6807 (ce 0.0409 dice 0.8389 size 0.0082, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.173  311 s
+epoch 13/100  loss 0.6520 (ce 0.0390 dice 0.8123 size 0.0074, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.234  309 s
+epoch 14/100  loss 0.6473 (ce 0.0401 dice 0.7909 size 0.0134, 11% of ratio terms outside, 2.5 pairs per window)  train Dice 0.252  309 s
+epoch 15/100  loss 0.6327 (ce 0.0395 dice 0.7725 size 0.0151, 11% of ratio terms outside, 2.5 pairs per window)  train Dice 0.275  309 s
+epoch 16/100  loss 0.6260 (ce 0.0398 dice 0.7666 size 0.0141, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.271  309 s
+epoch 17/100  loss 0.6321 (ce 0.0390 dice 0.7557 size 0.0158, 11% of ratio terms outside, 2.5 pairs per window)  train Dice 0.328  309 s
+epoch 18/100  loss 0.5952 (ce 0.0365 dice 0.7215 size 0.0130, 10% of ratio terms outside, 2.6 pairs per window)  train Dice 0.395  309 s
+epoch 19/100  loss 0.5739 (ce 0.0359 dice 0.6799 size 0.0200, 15% of ratio terms outside, 2.5 pairs per window)  train Dice 0.439  309 s
+epoch 20/100  loss 0.5770 (ce 0.0372 dice 0.6481 size 0.0290, 19% of ratio terms outside, 2.5 pairs per window)  train Dice 0.476  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.3829 nnunet_raw 0.5933  cut: zero_shot 0.9296 nnunet 0.4910 nnunet_raw 0.5032  309 s
+epoch 21/100  loss 0.5509 (ce 0.0377 dice 0.5945 size 0.0314, 17% of ratio terms outside, 2.4 pairs per window)  train Dice 0.518  309 s
+epoch 22/100  loss 0.5428 (ce 0.0428 dice 0.5106 size 0.0448, 23% of ratio terms outside, 2.4 pairs per window)  train Dice 0.559  309 s
+epoch 23/100  loss 0.5094 (ce 0.0494 dice 0.4503 size 0.0442, 21% of ratio terms outside, 2.5 pairs per window)  train Dice 0.591  309 s
+epoch 24/100  loss 0.5282 (ce 0.0522 dice 0.4623 size 0.0484, 24% of ratio terms outside, 2.4 pairs per window)  train Dice 0.574  310 s
+epoch 25/100  loss 0.4784 (ce 0.0526 dice 0.4138 size 0.0372, 18% of ratio terms outside, 2.6 pairs per window)  train Dice 0.619  309 s
+epoch 26/100  loss 0.4613 (ce 0.0491 dice 0.3918 size 0.0347, 16% of ratio terms outside, 2.5 pairs per window)  train Dice 0.629  309 s
+epoch 27/100  loss 0.4358 (ce 0.0441 dice 0.3675 size 0.0364, 18% of ratio terms outside, 2.4 pairs per window)  train Dice 0.652  309 s
+epoch 28/100  loss 0.5097 (ce 0.0471 dice 0.4245 size 0.0582, 20% of ratio terms outside, 2.5 pairs per window)  train Dice 0.603  309 s
+epoch 29/100  loss 0.4606 (ce 0.0471 dice 0.3944 size 0.0308, 18% of ratio terms outside, 2.3 pairs per window)  train Dice 0.621  309 s
+epoch 30/100  loss 0.4133 (ce 0.0427 dice 0.3540 size 0.0243, 14% of ratio terms outside, 2.5 pairs per window)  train Dice 0.661  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.8837 nnunet_raw 0.8837  cut: zero_shot 0.9296 nnunet 0.5857 nnunet_raw 0.5858  309 s
+epoch 31/100  loss 0.3899 (ce 0.0394 dice 0.3267 size 0.0312, 16% of ratio terms outside, 2.5 pairs per window)  train Dice 0.686  309 s
+epoch 32/100  loss 0.4373 (ce 0.0415 dice 0.3652 size 0.0416, 20% of ratio terms outside, 2.4 pairs per window)  train Dice 0.650  309 s
+epoch 33/100  loss 0.4954 (ce 0.0479 dice 0.4087 size 0.0462, 17% of ratio terms outside, 2.5 pairs per window)  train Dice 0.608  309 s
+epoch 34/100  loss 0.4220 (ce 0.0465 dice 0.3508 size 0.0336, 16% of ratio terms outside, 2.5 pairs per window)  train Dice 0.661  309 s
+epoch 35/100  loss 0.3978 (ce 0.0426 dice 0.3387 size 0.0241, 11% of ratio terms outside, 2.6 pairs per window)  train Dice 0.675  311 s
+epoch 36/100  loss 0.4121 (ce 0.0417 dice 0.3429 size 0.0334, 17% of ratio terms outside, 2.5 pairs per window)  train Dice 0.668  309 s
+epoch 37/100  loss 0.3823 (ce 0.0381 dice 0.3330 size 0.0187, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.682  309 s
+epoch 38/100  loss 0.3912 (ce 0.0376 dice 0.3310 size 0.0296, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.682  309 s
+epoch 39/100  loss 0.3736 (ce 0.0364 dice 0.3206 size 0.0219, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.692  309 s
+epoch 40/100  loss 0.3576 (ce 0.0376 dice 0.3106 size 0.0142, 9% of ratio terms outside, 2.6 pairs per window)  train Dice 0.701  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9034 nnunet_raw 0.9036  cut: zero_shot 0.9296 nnunet 0.7050 nnunet_raw 0.7048  309 s
+epoch 41/100  loss 0.3769 (ce 0.0372 dice 0.3210 size 0.0220, 13% of ratio terms outside, 2.6 pairs per window)  train Dice 0.691  309 s
+epoch 42/100  loss 0.3841 (ce 0.0396 dice 0.3240 size 0.0247, 14% of ratio terms outside, 2.7 pairs per window)  train Dice 0.687  309 s
+epoch 43/100  loss 0.3436 (ce 0.0347 dice 0.2961 size 0.0160, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.718  310 s
+epoch 44/100  loss 0.3826 (ce 0.0365 dice 0.3214 size 0.0284, 13% of ratio terms outside, 2.5 pairs per window)  train Dice 0.691  310 s
+epoch 45/100  loss 0.3434 (ce 0.0324 dice 0.2925 size 0.0219, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.722  310 s
+epoch 46/100  loss 0.3519 (ce 0.0374 dice 0.2987 size 0.0188, 11% of ratio terms outside, 2.6 pairs per window)  train Dice 0.713  310 s
+epoch 47/100  loss 0.3664 (ce 0.0355 dice 0.3076 size 0.0287, 14% of ratio terms outside, 2.5 pairs per window)  train Dice 0.708  311 s
+epoch 48/100  loss 0.3381 (ce 0.0369 dice 0.2941 size 0.0106, 8% of ratio terms outside, 2.6 pairs per window)  train Dice 0.717  310 s
+epoch 49/100  loss 0.3298 (ce 0.0347 dice 0.2815 size 0.0171, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.730  310 s
+epoch 50/100  loss 0.3430 (ce 0.0353 dice 0.2992 size 0.0114, 7% of ratio terms outside, 2.6 pairs per window)  train Dice 0.713  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9203 nnunet_raw 0.9204  cut: zero_shot 0.9296 nnunet 0.6796 nnunet_raw 0.6850  310 s
+epoch 51/100  loss 0.3526 (ce 0.0363 dice 0.3036 size 0.0150, 7% of ratio terms outside, 2.5 pairs per window)  train Dice 0.707  310 s
+epoch 52/100  loss 0.3747 (ce 0.0399 dice 0.3260 size 0.0155, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.687  310 s
+epoch 53/100  loss 0.3575 (ce 0.0364 dice 0.3102 size 0.0131, 7% of ratio terms outside, 2.6 pairs per window)  train Dice 0.703  310 s
+epoch 54/100  loss 0.3304 (ce 0.0318 dice 0.2836 size 0.0164, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.728  310 s
+epoch 55/100  loss 0.3708 (ce 0.0347 dice 0.3142 size 0.0254, 12% of ratio terms outside, 2.5 pairs per window)  train Dice 0.699  310 s
+epoch 56/100  loss 0.3447 (ce 0.0331 dice 0.2987 size 0.0162, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.713  310 s
+epoch 57/100  loss 0.3324 (ce 0.0330 dice 0.2841 size 0.0187, 10% of ratio terms outside, 2.4 pairs per window)  train Dice 0.726  310 s
+epoch 58/100  loss 0.3338 (ce 0.0338 dice 0.2865 size 0.0161, 8% of ratio terms outside, 2.4 pairs per window)  train Dice 0.722  311 s
+epoch 59/100  loss 0.3487 (ce 0.0340 dice 0.2978 size 0.0182, 10% of ratio terms outside, 2.5 pairs per window)  train Dice 0.712  309 s
+epoch 60/100  loss 0.3394 (ce 0.0326 dice 0.2920 size 0.0178, 9% of ratio terms outside, 2.4 pairs per window)  train Dice 0.720  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9064 nnunet_raw 0.9065  cut: zero_shot 0.9296 nnunet 0.7430 nnunet_raw 0.7639  309 s
+epoch 61/100  loss 0.3028 (ce 0.0307 dice 0.2653 size 0.0083, 6% of ratio terms outside, 2.5 pairs per window)  train Dice 0.746  309 s
+epoch 62/100  loss 0.3135 (ce 0.0297 dice 0.2729 size 0.0133, 8% of ratio terms outside, 2.3 pairs per window)  train Dice 0.737  309 s
+epoch 63/100  loss 0.3362 (ce 0.0318 dice 0.2863 size 0.0193, 8% of ratio terms outside, 2.5 pairs per window)  train Dice 0.725  309 s
+epoch 64/100  loss 0.3601 (ce 0.0318 dice 0.3028 size 0.0282, 13% of ratio terms outside, 2.5 pairs per window)  train Dice 0.711  309 s
+epoch 65/100  loss 0.3524 (ce 0.0335 dice 0.3089 size 0.0129, 8% of ratio terms outside, 2.6 pairs per window)  train Dice 0.706  309 s
+epoch 66/100  loss 0.3324 (ce 0.0305 dice 0.2824 size 0.0209, 9% of ratio terms outside, 2.4 pairs per window)  train Dice 0.729  309 s
+epoch 67/100  loss 0.3520 (ce 0.0325 dice 0.3034 size 0.0195, 9% of ratio terms outside, 2.5 pairs per window)  train Dice 0.709  309 s
+epoch 68/100  loss 0.3184 (ce 0.0313 dice 0.2787 size 0.0108, 6% of ratio terms outside, 2.5 pairs per window)  train Dice 0.733  309 s
+epoch 69/100  loss 0.3191 (ce 0.0308 dice 0.2804 size 0.0094, 6% of ratio terms outside, 2.6 pairs per window)  train Dice 0.732  309 s
+epoch 70/100  loss 0.2896 (ce 0.0293 dice 0.2536 size 0.0077, 5% of ratio terms outside, 2.4 pairs per window)  train Dice 0.756  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9258 nnunet_raw 0.9258  cut: zero_shot 0.9296 nnunet 0.6711 nnunet_raw 0.7090  310 s
+epoch 71/100  loss 0.2789 (ce 0.0275 dice 0.2453 size 0.0062, 4% of ratio terms outside, 2.6 pairs per window)  train Dice 0.763  309 s
+epoch 72/100  loss 0.2900 (ce 0.0269 dice 0.2525 size 0.0125, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.756  309 s
+epoch 73/100  loss 0.3056 (ce 0.0276 dice 0.2712 size 0.0085, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.742  309 s
+epoch 74/100  loss 0.3026 (ce 0.0291 dice 0.2645 size 0.0115, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.745  309 s
+epoch 75/100  loss 0.2994 (ce 0.0279 dice 0.2676 size 0.0055, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.743  309 s
+epoch 76/100  loss 0.2958 (ce 0.0284 dice 0.2618 size 0.0073, 5% of ratio terms outside, 2.6 pairs per window)  train Dice 0.747  309 s
+epoch 77/100  loss 0.2790 (ce 0.0270 dice 0.2470 size 0.0058, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.762  309 s
+epoch 78/100  loss 0.2888 (ce 0.0277 dice 0.2537 size 0.0080, 4% of ratio terms outside, 2.6 pairs per window)  train Dice 0.755  309 s
+epoch 79/100  loss 0.2685 (ce 0.0261 dice 0.2394 size 0.0049, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.770  309 s
+epoch 80/100  loss 0.2817 (ce 0.0284 dice 0.2482 size 0.0068, 4% of ratio terms outside, 2.7 pairs per window)  train Dice 0.760  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9287 nnunet_raw 0.9287  cut: zero_shot 0.9296 nnunet 0.7608 nnunet_raw 0.7607  309 s
+epoch 81/100  loss 0.2931 (ce 0.0267 dice 0.2567 size 0.0117, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.755  310 s
+epoch 82/100  loss 0.2913 (ce 0.0273 dice 0.2574 size 0.0090, 6% of ratio terms outside, 2.4 pairs per window)  train Dice 0.752  310 s
+epoch 83/100  loss 0.2859 (ce 0.0262 dice 0.2489 size 0.0101, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.761  309 s
+epoch 84/100  loss 0.2931 (ce 0.0263 dice 0.2587 size 0.0093, 6% of ratio terms outside, 2.4 pairs per window)  train Dice 0.751  309 s
+epoch 85/100  loss 0.3141 (ce 0.0297 dice 0.2748 size 0.0121, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.735  309 s
+epoch 86/100  loss 0.2870 (ce 0.0280 dice 0.2565 size 0.0053, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.753  309 s
+epoch 87/100  loss 0.2899 (ce 0.0262 dice 0.2556 size 0.0092, 5% of ratio terms outside, 2.5 pairs per window)  train Dice 0.755  309 s
+epoch 88/100  loss 0.2793 (ce 0.0266 dice 0.2497 size 0.0058, 4% of ratio terms outside, 2.4 pairs per window)  train Dice 0.760  310 s
+epoch 89/100  loss 0.2986 (ce 0.0271 dice 0.2627 size 0.0105, 5% of ratio terms outside, 2.4 pairs per window)  train Dice 0.747  310 s
+epoch 90/100  loss 0.2764 (ce 0.0254 dice 0.2491 size 0.0032, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.761  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9293 nnunet_raw 0.9294  cut: zero_shot 0.9296 nnunet 0.8267 nnunet_raw 0.8266  310 s
+epoch 91/100  loss 0.2789 (ce 0.0264 dice 0.2494 size 0.0049, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.760  310 s
+epoch 92/100  loss 0.2861 (ce 0.0263 dice 0.2561 size 0.0060, 4% of ratio terms outside, 2.5 pairs per window)  train Dice 0.754  310 s
+epoch 93/100  loss 0.2599 (ce 0.0240 dice 0.2314 size 0.0055, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.778  311 s
+epoch 94/100  loss 0.2644 (ce 0.0247 dice 0.2351 size 0.0070, 3% of ratio terms outside, 2.4 pairs per window)  train Dice 0.774  310 s
+epoch 95/100  loss 0.2803 (ce 0.0259 dice 0.2496 size 0.0061, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.761  310 s
+epoch 96/100  loss 0.2727 (ce 0.0252 dice 0.2466 size 0.0028, 2% of ratio terms outside, 2.6 pairs per window)  train Dice 0.763  310 s
+epoch 97/100  loss 0.2582 (ce 0.0243 dice 0.2305 size 0.0048, 4% of ratio terms outside, 2.6 pairs per window)  train Dice 0.779  310 s
+epoch 98/100  loss 0.2688 (ce 0.0255 dice 0.2403 size 0.0042, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.768  310 s
+epoch 99/100  loss 0.2515 (ce 0.0225 dice 0.2265 size 0.0038, 2% of ratio terms outside, 2.5 pairs per window)  train Dice 0.782  310 s
+epoch 100/100  loss 0.2847 (ce 0.0268 dice 0.2537 size 0.0057, 3% of ratio terms outside, 2.5 pairs per window)  train Dice 0.755  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 nnunet 0.9306 nnunet_raw 0.9306  cut: zero_shot 0.9296 nnunet 0.7778 nnunet_raw 0.7777  310 s
+evaluating on 18 val studies (0.7 mm), full scans + cuts 1..7
+  [1/18] 1.2.826.0.1.3680043.10633  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.924/0 cut 0.929  nnunet 0.915/2 cut 0.816  nnunet_raw 0.915/2 cut 0.816  (7 s)
+  [2/18] 1.2.826.0.1.3680043.12281  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.661  nnunet 0.931/0 cut 0.813  nnunet_raw 0.931/0 cut 0.814  (5 s)
+  [3/18] 1.2.826.0.1.3680043.15206  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.915/2 cut 0.910  nnunet 0.910/4 cut 0.851  nnunet_raw 0.910/4 cut 0.851  (8 s)
+  [4/18] 1.2.826.0.1.3680043.1573  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.931  nnunet 0.929/0 cut 0.881  nnunet_raw 0.929/0 cut 0.881  (10 s)
+  [5/18] 1.2.826.0.1.3680043.1868  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.920/1 cut 0.915  nnunet 0.913/3 cut 0.744  nnunet_raw 0.913/3 cut 0.744  (4 s)
+  [6/18] 1.2.826.0.1.3680043.19021  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.935/0 cut 0.938  nnunet 0.933/0 cut 0.796  nnunet_raw 0.933/0 cut 0.796  (20 s)
+  [7/18] 1.2.826.0.1.3680043.20647  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.911/2 cut 0.902  nnunet 0.897/4 cut 0.837  nnunet_raw 0.897/4 cut 0.713  (4 s)
+  [8/18] 1.2.826.0.1.3680043.24606  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.923/1 cut 0.930  nnunet 0.921/1 cut 0.885  nnunet_raw 0.921/1 cut 0.885  (28 s)
+  [9/18] 1.2.826.0.1.3680043.29425  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.921/0 cut 0.917  nnunet 0.922/0 cut 0.857  nnunet_raw 0.922/0 cut 0.857  (18 s)
+  [10/18] 1.2.826.0.1.3680043.32434  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.934/0 cut 0.939  nnunet 0.929/0 cut 0.802  nnunet_raw 0.929/0 cut 0.728  (31 s)
+  [11/18] 1.2.826.0.1.3680043.32436  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.902/4 cut 0.765  nnunet 0.881/6 cut 0.785  nnunet_raw 0.881/6 cut 0.785  (7 s)
+  [12/18] 1.2.826.0.1.3680043.32658  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.770  nnunet 0.928/0 cut 0.885  nnunet_raw 0.928/0 cut 0.884  (6 s)
+  [13/18] 1.2.826.0.1.3680043.3376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.804  nnunet 0.926/0 cut 0.808  nnunet_raw 0.926/0 cut 0.689  (24 s)
+  [14/18] 1.2.826.0.1.3680043.5783  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.909/4 cut 0.913  nnunet 0.912/4 cut 0.686  nnunet_raw 0.912/4 cut 0.689  (16 s)
+  [15/18] 1.2.826.0.1.3680043.6376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.925/0 cut 0.922  nnunet 0.920/0 cut 0.748  nnunet_raw 0.920/0 cut 0.571  (6 s)
+  [16/18] 1.2.826.0.1.3680043.780  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.780  nnunet 0.923/0 cut 0.894  nnunet_raw 0.923/0 cut 0.775  (6 s)
+  [17/18] 1.2.826.0.1.3680043.8574  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.929  nnunet 0.921/0 cut 0.921  nnunet_raw 0.921/0 cut 0.920  (12 s)
+  [18/18] 1.2.826.0.1.3680043.8744  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.917/1 cut 0.777  nnunet 0.903/4 cut 0.658  nnunet_raw 0.903/4 cut 0.658  (4 s)
+# Experiment 1: nnU-Net on the binary TotalSegmentator mask (shape only), class-agnostic labels
+
+18 val studies at 0.7 mm. Input of nnunet / nnunet_raw = zero-shot TotalSegmentator vertebra mask, binarised (no CT); zero_shot = TotalSegmentator on the CT (reference). Size loss: weight 1.0, band (0.75, 1.25), per-pair. Class-agnostic labels (1 = top vertebra). full = whole scans; cut = the same scans ending halfway between vertebra j and j+1 (j = 1..7, C1/C2 .. C7/T1), 126 scans. nnunet = renumbered by centroid from the top, nnunet_raw = the network's own numbering. Failing vertebra = Dice < 0.9; ordered = vertebra k vs vertebra k; matched = best one-to-one match (shape only); shifted = found but numbered wrongly; sliver_dropped = scans scored without a top vertebra that is < 25% visible; size_out = complete neighbour pairs (C3 and lower) whose ordered volumes break the band (size_out_gt: the ground truth itself), of size_pairs.
+
+## full scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped  size_pairs  size_out  size_out_gt
+output                                                                                                                                                         
+zero_shot      18        0.9228        0.9228   0.9172     1.0       15             15        0            8               0          97         0            0
+nnunet         18        0.9175        0.9175   0.9173     1.0       28             28        0            9               0          97         0            0
+nnunet_raw     18        0.9175        0.9175   0.9173     1.0       28             28        0           11               0          97         0            0
+```
+
+- nnunet vs zero_shot (full): ordered Dice -0.0053, better in 3, worse in 15 of 18 scans
+- nnunet_raw vs zero_shot (full): ordered Dice -0.0053, better in 3, worse in 15 of 18 scans
+- nnunet vs nnunet_raw (full): ordered Dice -0.0000, better in 0, worse in 0 of 18 scans
+
+## cut scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped  size_pairs  size_out  size_out_gt
+output                                                                                                                                                         
+zero_shot     126        0.8683        0.9042   0.8932  0.9524      122            110       26           60              47         314         1            0
+nnunet        126        0.8148        0.8489   0.9070  0.9127      375            372       47           61              40         314        24            0
+nnunet_raw    126        0.7809        0.8490   0.9067  0.8651      389            372       75           85              40         314        25            0
+```
+
+- nnunet vs zero_shot (cut): ordered Dice -0.0535, better in 26, worse in 100 of 126 scans
+- nnunet_raw vs zero_shot (cut): ordered Dice -0.0874, better in 25, worse in 101 of 126 scans
+- nnunet vs nnunet_raw (cut): ordered Dice +0.0339, better in 11, worse in 14 of 126 scans
+
+## Ordered Dice per cut (0 = full scan)
+
+```
+output  zero_shot  nnunet  nnunet_raw
+cut                                  
+0          0.9228  0.9175      0.9175
+1          0.9224  0.8292      0.8292
+2          0.9182  0.7734      0.7274
+3          0.9208  0.8137      0.7919
+4          0.8172  0.7535      0.7060
+5          0.8688  0.7616      0.6854
+6          0.8641  0.8881      0.8421
+7          0.7666  0.8844      0.8843
+```
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:           epoch ▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇████
+wandb:              lr ████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▅▅▅▄▄▄▄▃▃▃▃▃▃▂▂▂▁▁▁▁
+wandb:         seconds ▄▃▄▅▄▂▂▂▂▂▅▁▁▂▂▂▁▂▁▄█▃▃▃▄▄▂▁▂▁▁▁▁▅▂▄█▄▄▄
+wandb:        train_ce █▆▅▆▅▄▅▆▆▆▄▅▆▅▅▄▃▄▄▄▃▃▂▃▃▃▂▂▂▂▂▂▂▂▂▁▂▂▁▁
+wandb:      train_dice ▁▁▁▁▁▃▂▄▄▅▆▇▇▆▇▇▇▇▇▇█▇██████████████████
+wandb: train_dice_loss ██▇▇▆▆▅▅▄▄▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      train_loss █▇▇▆▆▆▅▅▅▅▄▄▃▃▃▂▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁
+wandb: train_mask_loss █▅▄▄▄▄▄▃▃▂▂▂▂▂▂▂▁▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      train_size ▂▂▂▁▁▂▂▃▃▂▅▅█▅▆▃▃▄▃▃▄▃▃▃▃▂▂▃▂▂▂▂▂▂▁▁▂▁▁▁
+wandb:  train_size_out ▅▃▁▂▄▄▄▄▅▇█▆▆▄▆▄▄▃▅▅▄▄▃▂▄▃▃▃▃▂▁▁▁▂▁▁▂▁▁▁
+wandb:             +13 ...
+wandb: 
+wandb: Run summary:
+wandb:                            epoch 100
+wandb:     eval_cut_nnunet_dice_matched 0.84886
+wandb:     eval_cut_nnunet_dice_ordered 0.81484
+wandb:          eval_cut_nnunet_failing 375
+wandb: eval_cut_nnunet_raw_dice_matched 0.84895
+wandb: eval_cut_nnunet_raw_dice_ordered 0.78089
+wandb:      eval_cut_nnunet_raw_failing 389
+wandb:      eval_cut_nnunet_raw_shifted 75
+wandb:     eval_cut_nnunet_raw_size_out 25
+wandb:       eval_cut_nnunet_raw_top_ok 0.86508
+wandb:                              +49 ...
+wandb: 
+wandb: 🚀 View run binary at: https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/8cqgp35z
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261213_004308-8cqgp35z/logs
+=== evaluation.py -s: attempt 1/3 Sun Dec 13 09:27:08 AM AEDT 2026
+Uninstalled 1 package in 1ms
+Installed 1 package in 3ms
+VerSe /home/rindoan/Documents/PhD/Data/Verse: 374 scans, 0 already scored, 374 to do
+checkpoint /home/rindoan/Documents/PhD/Data/segmentation/experiment1/binary/checkpoint_final.pth
+results /home/rindoan/Documents/PhD/Code/segmentation/training/experiment1/binary/verse
+building the 1.5 mm VerSe CT / label cache for 374 scans -> /home/rindoan/Documents/PhD/Data/segmentation/experiment1/binary/verse_cache_1.5mm
+  [25/374] sub-gl380
+  [50/374] sub-verse029
+  [75/374] sub-verse064
+  [100/374] sub-verse097
+  [125/374] sub-verse141
+  [150/374] sub-verse264
+  [175/374] sub-verse410_split-verse227
+  [200/374] sub-verse510_dir-ax
+  [225/374] sub-verse541_dir-ax
+  [250/374] sub-verse572_dir-sag
+  [275/374] sub-verse603
+  [300/374] sub-verse642_dir-sag
+  [325/374] sub-verse715
+  [350/374] sub-verse801_dir-iso
+  [374/374] sub-verse835_dir-iso
+building the 1.5 mm VerSe binary mask cache for 374 scans -> /home/rindoan/Documents/PhD/Data/segmentation/experiment1/binary/verse_binary_cache_1.5mm
+  [25/374] sub-gl380
+  [50/374] sub-verse029
+  [75/374] sub-verse064
+  [100/374] sub-verse097
+  [125/374] sub-verse141
+  [150/374] sub-verse264
+  [175/374] sub-verse410_split-verse227
+  [200/374] sub-verse510_dir-ax
+  [225/374] sub-verse541_dir-ax
+  [250/374] sub-verse572_dir-sag
+  [275/374] sub-verse603
+  [300/374] sub-verse642_dir-sag
+  [325/374] sub-verse715
+  [350/374] sub-verse801_dir-iso
+  [374/374] sub-verse835_dir-iso
+  [1/374] sub-gl003_dir-ax  nnunet ordered / matched Dice full 0.796 / 0.798 (zero_shot 0.914 / 0.914), cut 0.681  (9 s)
+  [2/374] sub-gl016_dir-ax  nnunet ordered / matched Dice full 0.901 / 0.901 (zero_shot 0.917 / 0.917), cut 0.850  (9 s)
+  [3/374] sub-gl017  nnunet ordered / matched Dice full 0.896 / 0.896 (zero_shot 0.927 / 0.927), cut 0.831  (11 s)
+  [4/374] sub-gl045  nnunet ordered / matched Dice full 0.877 / 0.877 (zero_shot 0.908 / 0.908), cut 0.708  (9 s)
+  [5/374] sub-gl047_dir-ax  nnunet ordered / matched Dice full 0.854 / 0.854 (zero_shot 0.897 / 0.897), cut 0.743  (7 s)
+  [6/374] sub-gl059  nnunet ordered / matched Dice full 0.887 / 0.887 (zero_shot 0.887 / 0.887), cut 0.823  (6 s)
+  [7/374] sub-gl068  nnunet ordered / matched Dice full 0.799 / 0.801 (zero_shot 0.912 / 0.912), cut 0.682  (14 s)
+  [8/374] sub-gl090_dir-ax  nnunet ordered / matched Dice full 0.902 / 0.902 (zero_shot 0.906 / 0.906), cut 0.862  (6 s)
+  [9/374] sub-gl099  nnunet ordered / matched Dice full 0.645 / 0.652 (zero_shot 0.905 / 0.905), cut 0.347  (10 s)
+  [10/374] sub-gl108_dir-ax  nnunet ordered / matched Dice full 0.913 / 0.913 (zero_shot 0.918 / 0.918), cut 0.713  (9 s)
+  [11/374] sub-gl124_dir-ax  nnunet ordered / matched Dice full 0.898 / 0.898 (zero_shot 0.908 / 0.908), cut 0.845  (9 s)
+  [12/374] sub-gl144  nnunet ordered / matched Dice full 0.884 / 0.884 (zero_shot 0.738 / 0.892), cut 0.857  (7 s)
+  [13/374] sub-gl146_dir-ax  nnunet ordered / matched Dice full 0.776 / 0.777 (zero_shot 0.883 / 0.883), cut 0.749  (13 s)
+  [14/374] sub-gl153  nnunet ordered / matched Dice full 0.892 / 0.892 (zero_shot 0.898 / 0.898), cut 0.750  (10 s)
+  [15/374] sub-gl195_dir-ax  nnunet ordered / matched Dice full 0.885 / 0.885 (zero_shot 0.916 / 0.916), cut 0.797  (8 s)
+  [16/374] sub-gl216_dir-ax  nnunet ordered / matched Dice full 0.890 / 0.890 (zero_shot 0.895 / 0.895), cut 0.718  (8 s)
+  [17/374] sub-gl217_dir-ax  nnunet ordered / matched Dice full 0.909 / 0.909 (zero_shot 0.908 / 0.908), cut 0.878  (7 s)
+  [18/374] sub-gl240_dir-ax  nnunet ordered / matched Dice full 0.898 / 0.898 (zero_shot 0.906 / 0.906), cut 0.809  (6 s)
+  [19/374] sub-gl247_dir-ax  nnunet ordered / matched Dice full 0.711 / 0.717 (zero_shot 0.901 / 0.901), cut 0.484  (10 s)
+  [20/374] sub-gl279_dir-ax  nnunet ordered / matched Dice full 0.022 / 0.286 (zero_shot 0.000 / 0.799), cut 0.134  (47 s)
+  [21/374] sub-gl295_dir-ax  nnunet ordered / matched Dice full 0.789 / 0.790 (zero_shot 0.907 / 0.907), cut 0.815  (7 s)
+  [22/374] sub-gl348_dir-ax  nnunet ordered / matched Dice full 0.909 / 0.909 (zero_shot 0.913 / 0.913), cut 0.757  (5 s)
+  [23/374] sub-gl352  nnunet ordered / matched Dice full 0.773 / 0.780 (zero_shot 0.903 / 0.903), cut 0.741  (12 s)
+  [24/374] sub-gl364_dir-ax  nnunet ordered / matched Dice full 0.904 / 0.904 (zero_shot 0.907 / 0.907), cut 0.730  (5 s)
+  [25/374] sub-gl380  nnunet ordered / matched Dice full 0.903 / 0.903 (zero_shot 0.909 / 0.909), cut 0.852  (16 s)
+  [26/374] sub-gl419_dir-ax  nnunet ordered / matched Dice full 0.849 / 0.849 (zero_shot 0.872 / 0.872), cut 0.623  (7 s)
+  [27/374] sub-gl428_dir-ax  nnunet ordered / matched Dice full 0.687 / 0.696 (zero_shot 0.872 / 0.872), cut 0.691  (10 s)
+  [28/374] sub-gl453_dir-ax  nnunet ordered / matched Dice full 0.902 / 0.902 (zero_shot 0.907 / 0.907), cut 0.723  (6 s)
+  [29/374] sub-gl479  nnunet ordered / matched Dice full 0.883 / 0.883 (zero_shot 0.916 / 0.916), cut 0.756  (11 s)
+  [30/374] sub-gl492_dir-ax  nnunet ordered / matched Dice full 0.834 / 0.834 (zero_shot 0.867 / 0.867), cut 0.764  (6 s)
+  [31/374] sub-verse004  nnunet ordered / matched Dice full 0.140 / 0.499 (zero_shot 0.001 / 0.936), cut 0.364  (10 s)
+  [32/374] sub-verse005  nnunet ordered / matched Dice full 0.001 / 0.555 (zero_shot 0.000 / 0.949), cut 0.443  (7 s)
+  [33/374] sub-verse006  nnunet ordered / matched Dice full 0.000 / 0.716 (zero_shot 0.000 / 0.934), cut 0.904  (280 s)
+  [34/374] sub-verse007  nnunet ordered / matched Dice full 0.356 / 0.494 (zero_shot 0.001 / 0.924), cut 0.502  (15 s)
+  [35/374] sub-verse008  nnunet ordered / matched Dice full 0.036 / 0.452 (zero_shot 0.000 / 0.947), cut 0.540  (13 s)
+  [36/374] sub-verse009  nnunet ordered / matched Dice full 0.006 / 0.252 (zero_shot 0.000 / 0.915), cut 0.219  (57 s)
+  [37/374] sub-verse010  nnunet ordered / matched Dice full 0.000 / 0.724 (zero_shot 0.000 / 0.939), cut 0.596  (7 s)
+  [38/374] sub-verse011  nnunet ordered / matched Dice full 0.013 / 0.319 (zero_shot 0.000 / 0.918), cut 0.479  (15 s)
+  [39/374] sub-verse012  nnunet ordered / matched Dice full 0.197 / 0.564 (zero_shot 0.000 / 0.932), cut 0.543  (7 s)
+  [40/374] sub-verse013  nnunet ordered / matched Dice full 0.019 / 0.265 (zero_shot 0.000 / 0.915), cut 0.231  (214 s)
+  [41/374] sub-verse014  nnunet ordered / matched Dice full 0.000 / 0.575 (zero_shot 0.000 / 0.926), cut 0.637  (3 s)
+  [42/374] sub-verse015  nnunet ordered / matched Dice full 0.158 / 0.367 (zero_shot 0.001 / 0.912), cut 0.423  (13 s)
+  [43/374] sub-verse016  nnunet ordered / matched Dice full 0.006 / 0.281 (zero_shot 0.001 / 0.922), cut 0.209  (96 s)
+  [44/374] sub-verse018  nnunet ordered / matched Dice full 0.004 / 0.201 (zero_shot 0.000 / 0.925), cut 0.210  (151 s)
+  [45/374] sub-verse020  nnunet ordered / matched Dice full 0.033 / 0.346 (zero_shot 0.004 / 0.921), cut 0.294  (53 s)
+  [46/374] sub-verse022  nnunet ordered / matched Dice full 0.048 / 0.394 (zero_shot 0.000 / 0.938), cut 0.566  (11 s)
+  [47/374] sub-verse023  nnunet ordered / matched Dice full 0.052 / 0.399 (zero_shot 0.322 / 0.776), cut 0.507  (18 s)
+  [48/374] sub-verse024  nnunet ordered / matched Dice full 0.122 / 0.500 (zero_shot 0.000 / 0.904), cut 0.410  (34 s)
+  [49/374] sub-verse026  nnunet ordered / matched Dice full 0.117 / 0.416 (zero_shot 0.002 / 0.937), cut 0.279  (17 s)
+  [50/374] sub-verse029  nnunet ordered / matched Dice full 0.013 / 0.291 (zero_shot 0.000 / 0.917), cut 0.204  (200 s)
+  [51/374] sub-verse030  nnunet ordered / matched Dice full 0.000 / 0.664 (zero_shot 0.000 / 0.940), cut 0.608  (6 s)
+  [52/374] sub-verse031  nnunet ordered / matched Dice full 0.000 / 0.514 (zero_shot 0.000 / 0.938), cut 0.642  (8 s)
+  [53/374] sub-verse032  nnunet ordered / matched Dice full 0.035 / 0.485 (zero_shot 0.009 / 0.925), cut 0.465  (8 s)
+  [54/374] sub-verse033  nnunet ordered / matched Dice full 0.006 / 0.159 (zero_shot 0.000 / 0.920), cut 0.186  (50 s)
+  [55/374] sub-verse034  nnunet ordered / matched Dice full 0.132 / 0.513 (zero_shot 0.000 / 0.943), cut 0.450  (67 s)
+  [56/374] sub-verse036  nnunet ordered / matched Dice full 0.000 / 0.469 (zero_shot 0.002 / 0.909), cut 0.513  (8 s)
+  [57/374] sub-verse038  nnunet ordered / matched Dice full 0.093 / 0.477 (zero_shot 0.000 / 0.942), cut 0.327  (144 s)
+  [58/374] sub-verse040  nnunet ordered / matched Dice full 0.084 / 0.613 (zero_shot 0.001 / 0.913), cut 0.309  (125 s)
+  [59/374] sub-verse041  nnunet ordered / matched Dice full 0.005 / 0.216 (zero_shot 0.000 / 0.920), cut 0.155  (231 s)
+  [60/374] sub-verse043  nnunet ordered / matched Dice full 0.005 / 0.291 (zero_shot 0.006 / 0.907), cut 0.229  (46 s)
+  [61/374] sub-verse046  nnunet ordered / matched Dice full 0.008 / 0.448 (zero_shot 0.000 / 0.943), cut 0.636  (5 s)
+  [62/374] sub-verse047  nnunet ordered / matched Dice full 0.008 / 0.197 (zero_shot 0.001 / 0.923), cut 0.255  (22 s)
+  [63/374] sub-verse048  nnunet ordered / matched Dice full 0.000 / 0.617 (zero_shot 0.001 / 0.936), cut 0.682  (2 s)
+  [64/374] sub-verse050  nnunet ordered / matched Dice full 0.001 / 0.235 (zero_shot 0.001 / 0.926), cut 0.174  (115 s)
+  [65/374] sub-verse051  nnunet ordered / matched Dice full 0.012 / 0.574 (zero_shot 0.001 / 0.952), cut 0.426  (159 s)
+  [66/374] sub-verse053  nnunet ordered / matched Dice full 0.187 / 0.347 (zero_shot 0.000 / 0.921), cut 0.483  (12 s)
+  [67/374] sub-verse054  nnunet ordered / matched Dice full 0.000 / 0.535 (zero_shot 0.000 / 0.940), cut 0.546  (5 s)
+  [68/374] sub-verse055  nnunet ordered / matched Dice full 0.085 / 0.302 (zero_shot 0.000 / 0.933), cut 0.216  (205 s)
+  [69/374] sub-verse056  nnunet ordered / matched Dice full 0.010 / 0.609 (zero_shot 0.000 / 0.898), cut 0.471  (21 s)
+  [70/374] sub-verse058  nnunet ordered / matched Dice full 0.046 / 0.623 (zero_shot 0.000 / 0.934), cut 0.406  (13 s)
+  [71/374] sub-verse059  nnunet ordered / matched Dice full 0.289 / 0.592 (zero_shot 0.000 / 0.939), cut 0.574  (6 s)
+  [72/374] sub-verse060  nnunet ordered / matched Dice full 0.000 / 0.676 (zero_shot 0.000 / 0.936), cut 0.417  (10 s)
+  [73/374] sub-verse061  nnunet ordered / matched Dice full 0.134 / 0.386 (zero_shot 0.002 / 0.930), cut 0.379  (237 s)
+  [74/374] sub-verse063  nnunet ordered / matched Dice full 0.061 / 0.431 (zero_shot 0.000 / 0.909), cut 0.378  (8 s)
+  [75/374] sub-verse064  nnunet ordered / matched Dice full 0.010 / 0.242 (zero_shot 0.000 / 0.923), cut 0.226  (49 s)
+  [76/374] sub-verse065  nnunet ordered / matched Dice full 0.000 / 0.317 (zero_shot 0.001 / 0.936), cut 0.740  (5 s)
+  [77/374] sub-verse066  nnunet ordered / matched Dice full 0.000 / 0.697 (zero_shot 0.000 / 0.920), cut 0.471  (18 s)
+  [78/374] sub-verse067  nnunet ordered / matched Dice full 0.120 / 0.434 (zero_shot 0.001 / 0.785), cut 0.354  (22 s)
+  [79/374] sub-verse068  nnunet ordered / matched Dice full 0.322 / 0.517 (zero_shot 0.002 / 0.923), cut 0.286  (229 s)
+  [80/374] sub-verse070  nnunet ordered / matched Dice full 0.010 / 0.457 (zero_shot 0.000 / 0.883), cut 0.454  (12 s)
+  [81/374] sub-verse071  nnunet ordered / matched Dice full 0.020 / 0.604 (zero_shot 0.000 / 0.952), cut 0.327  (47 s)
+  [82/374] sub-verse072  nnunet ordered / matched Dice full 0.001 / 0.721 (zero_shot 0.000 / 0.938), cut 0.456  (8 s)
+  [83/374] sub-verse073  nnunet ordered / matched Dice full 0.000 / 0.779 (zero_shot 0.000 / 0.947), cut 0.627  (15 s)
+  [84/374] sub-verse074  nnunet ordered / matched Dice full 0.058 / 0.244 (zero_shot 0.001 / 0.933), cut 0.187  (485 s)
+  [85/374] sub-verse075  nnunet ordered / matched Dice full 0.206 / 0.610 (zero_shot 0.000 / 0.949), cut 0.355  (47 s)
+  [86/374] sub-verse076  nnunet ordered / matched Dice full 0.017 / 0.685 (zero_shot 0.000 / 0.948), cut 0.573  (10 s)
+  [87/374] sub-verse078  nnunet ordered / matched Dice full 0.001 / 0.730 (zero_shot 0.002 / 0.947), cut 0.536  (6 s)
+  [88/374] sub-verse080  nnunet ordered / matched Dice full 0.083 / 0.265 (zero_shot 0.000 / 0.928), cut 0.297  (43 s)
+  [89/374] sub-verse081  nnunet ordered / matched Dice full 0.001 / 0.682 (zero_shot 0.000 / 0.950), cut 0.374  (3 s)
+  [90/374] sub-verse082  nnunet ordered / matched Dice full 0.017 / 0.189 (zero_shot 0.000 / 0.945), cut 0.137  (348 s)
+  [91/374] sub-verse083  nnunet ordered / matched Dice full 0.025 / 0.505 (zero_shot 0.507 / 0.718), cut 0.431  (7 s)
+  [92/374] sub-verse085  nnunet ordered / matched Dice full 0.062 / 0.513 (zero_shot 0.206 / 0.687), cut 0.387  (8 s)
+  [93/374] sub-verse088  nnunet ordered / matched Dice full 0.188 / 0.358 (zero_shot 0.000 / 0.933), cut 0.370  (43 s)
+  [94/374] sub-verse089  nnunet ordered / matched Dice full 0.030 / 0.602 (zero_shot 0.000 / 0.945), cut 0.408  (10 s)
+  [95/374] sub-verse091  nnunet ordered / matched Dice full 0.039 / 0.148 (zero_shot 0.000 / 0.940), cut 0.163  (167 s)
+  [96/374] sub-verse092  nnunet ordered / matched Dice full 0.042 / 0.248 (zero_shot 0.000 / 0.943), cut 0.200  (286 s)
+  [97/374] sub-verse093  nnunet ordered / matched Dice full 0.131 / 0.472 (zero_shot 0.000 / 0.903), cut 0.327  (34 s)
+  [98/374] sub-verse095  nnunet ordered / matched Dice full 0.061 / 0.320 (zero_shot 0.001 / 0.931), cut 0.190  (50 s)
+  [99/374] sub-verse096  nnunet ordered / matched Dice full 0.000 / 0.260 (zero_shot 0.002 / 0.938), cut 0.105  (194 s)
+  [100/374] sub-verse097  nnunet ordered / matched Dice full 0.030 / 0.159 (zero_shot 0.000 / 0.916), cut 0.123  (160 s)
+  [101/374] sub-verse100  nnunet ordered / matched Dice full 0.396 / 0.551 (zero_shot 0.000 / 0.951), cut 0.335  (164 s)
+  [102/374] sub-verse101  nnunet ordered / matched Dice full 0.056 / 0.272 (zero_shot 0.001 / 0.941), cut 0.180  (170 s)
+  [103/374] sub-verse102  nnunet ordered / matched Dice full 0.007 / 0.699 (zero_shot 0.000 / 0.950), cut 0.460  (16 s)
+  [104/374] sub-verse104  nnunet ordered / matched Dice full 0.015 / 0.303 (zero_shot 0.000 / 0.908), cut 0.241  (116 s)
+  [105/374] sub-verse105  nnunet ordered / matched Dice full 0.021 / 0.315 (zero_shot 0.001 / 0.934), cut 0.680  (11 s)
+  [106/374] sub-verse107  nnunet ordered / matched Dice full 0.236 / 0.571 (zero_shot 0.002 / 0.937), cut 0.325  (61 s)
+  [107/374] sub-verse108  nnunet ordered / matched Dice full 0.110 / 0.263 (zero_shot 0.841 / 0.863), cut 0.057  (398 s)
+  [108/374] sub-verse111  nnunet ordered / matched Dice full 0.010 / 0.767 (zero_shot 0.001 / 0.942), cut 0.494  (11 s)
+  [109/374] sub-verse112  nnunet ordered / matched Dice full 0.028 / 0.353 (zero_shot 0.001 / 0.941), cut 0.183  (120 s)
+  [110/374] sub-verse113  nnunet ordered / matched Dice full 0.002 / 0.587 (zero_shot 0.558 / 0.689), cut 0.586  (6 s)
+  [111/374] sub-verse116  nnunet ordered / matched Dice full 0.000 / 0.414 (zero_shot 0.000 / 0.953), cut nan  (14 s)
+  [112/374] sub-verse119  nnunet ordered / matched Dice full 0.088 / 0.268 (zero_shot 0.000 / 0.919), cut 0.397  (6 s)
+  [113/374] sub-verse122  nnunet ordered / matched Dice full 0.036 / 0.264 (zero_shot 0.003 / 0.925), cut 0.173  (25 s)
+  [114/374] sub-verse124  nnunet ordered / matched Dice full 0.006 / 0.477 (zero_shot 0.000 / 0.949), cut 0.446  (13 s)
+  [115/374] sub-verse125  nnunet ordered / matched Dice full 0.002 / 0.254 (zero_shot 0.000 / 0.935), cut 0.515  (71 s)
+  [116/374] sub-verse127  nnunet ordered / matched Dice full 0.020 / 0.212 (zero_shot 0.000 / 0.932), cut 0.166  (172 s)
+  [117/374] sub-verse130  nnunet ordered / matched Dice full 0.342 / 0.447 (zero_shot 0.000 / 0.945), cut 0.400  (13 s)
+  [118/374] sub-verse131  nnunet ordered / matched Dice full 0.134 / 0.525 (zero_shot 0.005 / 0.932), cut 0.412  (8 s)
+  [119/374] sub-verse133  nnunet ordered / matched Dice full 0.092 / 0.576 (zero_shot 0.000 / 0.951), cut 0.419  (201 s)
+  [120/374] sub-verse134  nnunet ordered / matched Dice full 0.432 / 0.587 (zero_shot 0.001 / 0.947), cut 0.606  (5 s)
+  [121/374] sub-verse135  nnunet ordered / matched Dice full 0.001 / 0.281 (zero_shot 0.001 / 0.934), cut 0.176  (205 s)
+  [122/374] sub-verse137  nnunet ordered / matched Dice full 0.012 / 0.551 (zero_shot 0.001 / 0.929), cut 0.503  (13 s)
+  [123/374] sub-verse138  nnunet ordered / matched Dice full 0.202 / 0.520 (zero_shot 0.000 / 0.948), cut 0.331  (95 s)
+  [124/374] sub-verse139  nnunet ordered / matched Dice full 0.087 / 0.501 (zero_shot 0.000 / 0.943), cut 0.452  (5 s)
+  [125/374] sub-verse141  nnunet ordered / matched Dice full 0.001 / 0.256 (zero_shot 0.002 / 0.921), cut 0.202  (22 s)
+  [126/374] sub-verse143  nnunet ordered / matched Dice full 0.016 / 0.646 (zero_shot 0.000 / 0.939), cut 0.532  (5 s)
+  [127/374] sub-verse144  nnunet ordered / matched Dice full 0.065 / 0.285 (zero_shot 0.001 / 0.877), cut 0.420  (25 s)
+  [128/374] sub-verse145  nnunet ordered / matched Dice full 0.001 / 0.190 (zero_shot 0.000 / 0.939), cut 0.196  (166 s)
+  [129/374] sub-verse146  nnunet ordered / matched Dice full 0.000 / 0.581 (zero_shot 0.000 / 0.899), cut 0.714  (2 s)
+  [130/374] sub-verse147  nnunet ordered / matched Dice full 0.035 / 0.484 (zero_shot 0.000 / 0.955), cut 0.513  (4 s)
+  [131/374] sub-verse149  nnunet ordered / matched Dice full 0.151 / 0.499 (zero_shot 0.000 / 0.902), cut 0.564  (11 s)
+  [132/374] sub-verse150  nnunet ordered / matched Dice full 0.135 / 0.683 (zero_shot 0.003 / 0.922), cut 0.391  (11 s)
+  [133/374] sub-verse151  nnunet ordered / matched Dice full 0.030 / 0.227 (zero_shot 0.000 / 0.944), cut 0.151  (278 s)
+  [134/374] sub-verse152  nnunet ordered / matched Dice full 0.000 / 0.450 (zero_shot 0.001 / 0.952), cut 0.551  (8 s)
+  [135/374] sub-verse153  nnunet ordered / matched Dice full 0.176 / 0.540 (zero_shot 0.000 / 0.944), cut 0.380  (19 s)
+  [136/374] sub-verse154  nnunet ordered / matched Dice full 0.257 / 0.394 (zero_shot 0.000 / 0.953), cut 0.336  (369 s)
+  [137/374] sub-verse205  nnunet ordered / matched Dice full 0.883 / 0.883 (zero_shot 0.890 / 0.890), cut 0.810  (2 s)
+  [138/374] sub-verse207  nnunet ordered / matched Dice full 0.858 / 0.858 (zero_shot 0.859 / 0.859), cut 0.731  (4 s)
+  [139/374] sub-verse217  nnunet ordered / matched Dice full 0.894 / 0.894 (zero_shot 0.906 / 0.906), cut 0.845  (16 s)
+  [140/374] sub-verse221  nnunet ordered / matched Dice full 0.903 / 0.903 (zero_shot 0.911 / 0.911), cut 0.827  (30 s)
+  [141/374] sub-verse225  nnunet ordered / matched Dice full 0.901 / 0.901 (zero_shot 0.910 / 0.910), cut 0.737  (7 s)
+  [142/374] sub-verse230  nnunet ordered / matched Dice full 0.893 / 0.893 (zero_shot 0.898 / 0.898), cut 0.764  (11 s)
+  [143/374] sub-verse236  nnunet ordered / matched Dice full 0.104 / 0.236 (zero_shot 0.923 / 0.923), cut 0.072  (227 s)
+  [144/374] sub-verse242  nnunet ordered / matched Dice full 0.873 / 0.873 (zero_shot 0.887 / 0.887), cut 0.744  (5 s)
+  [145/374] sub-verse250  nnunet ordered / matched Dice full 0.908 / 0.908 (zero_shot 0.917 / 0.917), cut 0.862  (5 s)
+  [146/374] sub-verse252  nnunet ordered / matched Dice full 0.013 / 0.247 (zero_shot 0.000 / 0.840), cut 0.138  (32 s)
+  [147/374] sub-verse254  nnunet ordered / matched Dice full 0.021 / 0.271 (zero_shot 0.000 / 0.940), cut 0.130  (33 s)
+  [148/374] sub-verse257  nnunet ordered / matched Dice full 0.061 / 0.446 (zero_shot 0.000 / 0.944), cut 0.313  (9 s)
+  [149/374] sub-verse260  nnunet ordered / matched Dice full 0.015 / 0.272 (zero_shot 0.000 / 0.839), cut 0.202  (26 s)
+  [150/374] sub-verse264  nnunet ordered / matched Dice full 0.092 / 0.248 (zero_shot 0.001 / 0.939), cut 0.205  (289 s)
+  [151/374] sub-verse269  nnunet ordered / matched Dice full 0.006 / 0.172 (zero_shot 0.000 / 0.948), cut 0.222  (27 s)
+  [152/374] sub-verse271  nnunet ordered / matched Dice full 0.025 / 0.266 (zero_shot 0.002 / 0.943), cut 0.136  (74 s)
+  [153/374] sub-verse276  nnunet ordered / matched Dice full 0.007 / 0.207 (zero_shot 0.000 / 0.922), cut 0.185  (34 s)
+  [154/374] sub-verse400_split-verse090  nnunet ordered / matched Dice full 0.903 / 0.903 (zero_shot 0.906 / 0.906), cut 0.814  (5 s)
+  [155/374] sub-verse400_split-verse155  nnunet ordered / matched Dice full 0.002 / 0.251 (zero_shot 0.000 / 0.948), cut 0.393  (23 s)
+  [156/374] sub-verse401_split-verse201  nnunet ordered / matched Dice full 0.856 / 0.856 (zero_shot 0.877 / 0.877), cut 0.681  (5 s)
+  [157/374] sub-verse401_split-verse253  nnunet ordered / matched Dice full 0.024 / 0.292 (zero_shot 0.000 / 0.944), cut 0.218  (164 s)
+  [158/374] sub-verse402_split-verse202  nnunet ordered / matched Dice full 0.910 / 0.910 (zero_shot 0.915 / 0.915), cut 0.880  (4 s)
+  [159/374] sub-verse402_split-verse251  nnunet ordered / matched Dice full 0.004 / 0.224 (zero_shot 0.001 / 0.943), cut 0.132  (101 s)
+  [160/374] sub-verse403_split-verse208  nnunet ordered / matched Dice full 0.884 / 0.884 (zero_shot 0.906 / 0.906), cut 0.756  (11 s)
+  [161/374] sub-verse403_split-verse255  nnunet ordered / matched Dice full 0.000 / 0.240 (zero_shot 0.000 / 0.867), cut 0.135  (189 s)
+  [162/374] sub-verse404_split-verse209  nnunet ordered / matched Dice full 0.904 / 0.904 (zero_shot 0.909 / 0.909), cut 0.879  (6 s)
+  [163/374] sub-verse404_split-verse256  nnunet ordered / matched Dice full 0.005 / 0.281 (zero_shot 0.001 / 0.940), cut 0.159  (48 s)
+  [164/374] sub-verse405_split-verse212  nnunet ordered / matched Dice full 0.916 / 0.916 (zero_shot 0.919 / 0.919), cut 0.819  (13 s)
+  [165/374] sub-verse405_split-verse258  nnunet ordered / matched Dice full 0.005 / 0.323 (zero_shot 0.000 / 0.934), cut 0.311  (11 s)
+  [166/374] sub-verse405_split-verse259  nnunet ordered / matched Dice full 0.027 / 0.702 (zero_shot 0.000 / 0.951), cut 0.456  (27 s)
+  [167/374] sub-verse406_split-verse214  nnunet ordered / matched Dice full 0.910 / 0.910 (zero_shot 0.915 / 0.915), cut 0.885  (14 s)
+  [168/374] sub-verse406_split-verse261  nnunet ordered / matched Dice full 0.014 / 0.191 (zero_shot 0.000 / 0.838), cut 0.154  (35 s)
+  [169/374] sub-verse407_split-verse215  nnunet ordered / matched Dice full 0.904 / 0.904 (zero_shot 0.908 / 0.908), cut 0.838  (3 s)
+  [170/374] sub-verse407_split-verse262  nnunet ordered / matched Dice full 0.000 / 0.220 (zero_shot 0.001 / 0.936), cut 0.092  (30 s)
+  [171/374] sub-verse408_split-verse223  nnunet ordered / matched Dice full 0.891 / 0.891 (zero_shot 0.898 / 0.898), cut 0.852  (15 s)
+  [172/374] sub-verse408_split-verse265  nnunet ordered / matched Dice full 0.003 / 0.323 (zero_shot 0.000 / 0.932), cut 0.123  (75 s)
+  [173/374] sub-verse409_split-verse226  nnunet ordered / matched Dice full 0.861 / 0.861 (zero_shot 0.845 / 0.845), cut 0.719  (37 s)
+  [174/374] sub-verse409_split-verse266  nnunet ordered / matched Dice full 0.001 / 0.178 (zero_shot 0.000 / 0.919), cut 0.227  (64 s)
+  [175/374] sub-verse410_split-verse227  nnunet ordered / matched Dice full 0.900 / 0.900 (zero_shot 0.901 / 0.901), cut 0.722  (22 s)
+  [176/374] sub-verse410_split-verse267  nnunet ordered / matched Dice full 0.016 / 0.317 (zero_shot 0.000 / 0.726), cut 0.234  (51 s)
+  [177/374] sub-verse411_split-verse232  nnunet ordered / matched Dice full 0.869 / 0.869 (zero_shot 0.880 / 0.880), cut 0.731  (8 s)
+  [178/374] sub-verse411_split-verse270  nnunet ordered / matched Dice full 0.000 / 0.219 (zero_shot 0.000 / 0.929), cut 0.148  (130 s)
+  [179/374] sub-verse412_split-verse235  nnunet ordered / matched Dice full 0.922 / 0.922 (zero_shot 0.928 / 0.928), cut 0.791  (18 s)
+  [180/374] sub-verse412_split-verse290  nnunet ordered / matched Dice full 0.003 / 0.213 (zero_shot 0.001 / 0.946), cut 0.168  (96 s)
+  [181/374] sub-verse413_split-verse239  nnunet ordered / matched Dice full 0.884 / 0.884 (zero_shot 0.918 / 0.918), cut 0.769  (12 s)
+  [182/374] sub-verse413_split-verse272  nnunet ordered / matched Dice full 0.099 / 0.276 (zero_shot 0.000 / 0.944), cut 0.189  (57 s)
+  [183/374] sub-verse414_split-verse241  nnunet ordered / matched Dice full 0.898 / 0.898 (zero_shot 0.902 / 0.902), cut 0.874  (6 s)
+  [184/374] sub-verse414_split-verse273  nnunet ordered / matched Dice full 0.004 / 0.252 (zero_shot 0.000 / 0.925), cut 0.183  (20 s)
+  [185/374] sub-verse415_split-verse243  nnunet ordered / matched Dice full 0.917 / 0.917 (zero_shot 0.920 / 0.920), cut 0.790  (5 s)
+  [186/374] sub-verse415_split-verse275  nnunet ordered / matched Dice full 0.001 / 0.200 (zero_shot 0.000 / 0.942), cut 0.072  (37 s)
+  [187/374] sub-verse416_split-verse247  nnunet ordered / matched Dice full 0.906 / 0.906 (zero_shot 0.913 / 0.913), cut 0.883  (4 s)
+  [188/374] sub-verse416_split-verse279  nnunet ordered / matched Dice full 0.021 / 0.201 (zero_shot 0.000 / 0.926), cut 0.161  (162 s)
+  [189/374] sub-verse417_split-verse277  nnunet ordered / matched Dice full 0.000 / 0.278 (zero_shot 0.000 / 0.926), cut 0.197  (13 s)
+  [190/374] sub-verse417_split-verse278  nnunet ordered / matched Dice full 0.077 / 0.396 (zero_shot 0.000 / 0.897), cut 0.407  (9 s)
+  [191/374] sub-verse500_dir-ax  nnunet ordered / matched Dice full 0.071 / 0.462 (zero_shot 0.000 / 0.952), cut 0.360  (124 s)
+  [192/374] sub-verse502_dir-iso  nnunet ordered / matched Dice full 0.035 / 0.267 (zero_shot 0.002 / 0.918), cut 0.120  (380 s)
+  [193/374] sub-verse503_dir-ax  nnunet ordered / matched Dice full 0.153 / 0.464 (zero_shot 0.000 / 0.922), cut 0.426  (20 s)
+  [194/374] sub-verse504_dir-iso  nnunet ordered / matched Dice full 0.083 / 0.312 (zero_shot 0.000 / 0.945), cut 0.405  (144 s)
+  [195/374] sub-verse505  nnunet ordered / matched Dice full 0.081 / 0.464 (zero_shot 0.271 / 0.820), cut 0.253  (316 s)
+  [196/374] sub-verse506_dir-iso  nnunet ordered / matched Dice full 0.012 / 0.229 (zero_shot 0.001 / 0.880), cut 0.128  (330 s)
+  [197/374] sub-verse507_dir-ax  nnunet ordered / matched Dice full 0.106 / 0.593 (zero_shot 0.334 / 0.790), cut 0.411  (28 s)
+  [198/374] sub-verse508_dir-ax  nnunet ordered / matched Dice full 0.007 / 0.206 (zero_shot 0.000 / 0.919), cut 0.113  (466 s)
+  [199/374] sub-verse509_dir-iso  nnunet ordered / matched Dice full 0.040 / 0.269 (zero_shot 0.211 / 0.866), cut 0.135  (199 s)
+  [200/374] sub-verse510_dir-ax  nnunet ordered / matched Dice full 0.046 / 0.302 (zero_shot 0.003 / 0.929), cut 0.175  (273 s)
+  [201/374] sub-verse511_dir-ax  nnunet ordered / matched Dice full 0.002 / 0.265 (zero_shot 0.000 / 0.946), cut 0.200  (266 s)
+  [202/374] sub-verse512_dir-iso  nnunet ordered / matched Dice full 0.047 / 0.217 (zero_shot 0.000 / 0.936), cut 0.170  (374 s)
+  [203/374] sub-verse513  nnunet ordered / matched Dice full 0.022 / 0.226 (zero_shot 0.000 / 0.928), cut 0.153  (354 s)
+  [204/374] sub-verse514_dir-ax  nnunet ordered / matched Dice full 0.018 / 0.230 (zero_shot 0.000 / 0.934), cut 0.142  (171 s)
+  [205/374] sub-verse517_dir-iso  nnunet ordered / matched Dice full 0.063 / 0.227 (zero_shot 0.000 / 0.869), cut 0.142  (177 s)
+  [206/374] sub-verse518_dir-ax  nnunet ordered / matched Dice full 0.007 / 0.281 (zero_shot 0.002 / 0.935), cut 0.163  (322 s)
+  [207/374] sub-verse519_dir-iso  nnunet ordered / matched Dice full 0.000 / 0.248 (zero_shot 0.000 / 0.859), cut 0.179  (311 s)
+  [208/374] sub-verse521_dir-ax  nnunet ordered / matched Dice full 0.037 / 0.235 (zero_shot 0.001 / 0.942), cut 0.169  (135 s)
+  [209/374] sub-verse522  nnunet ordered / matched Dice full 0.240 / 0.549 (zero_shot 0.254 / 0.814), cut 0.284  (132 s)
+  [210/374] sub-verse524_dir-iso  nnunet ordered / matched Dice full 0.015 / 0.291 (zero_shot 0.001 / 0.946), cut 0.113  (440 s)
+  [211/374] sub-verse525_dir-sag  nnunet ordered / matched Dice full 0.032 / 0.442 (zero_shot 0.000 / 0.587), cut 0.387  (53 s)
+  [212/374] sub-verse526_dir-iso  nnunet ordered / matched Dice full 0.002 / 0.266 (zero_shot 0.001 / 0.933), cut 0.165  (214 s)
+  [213/374] sub-verse527_dir-ax  nnunet ordered / matched Dice full 0.097 / 0.443 (zero_shot 0.012 / 0.896), cut 0.349  (204 s)
+  [214/374] sub-verse529  nnunet ordered / matched Dice full 0.052 / 0.330 (zero_shot 0.108 / 0.830), cut 0.174  (129 s)
+  [215/374] sub-verse530  nnunet ordered / matched Dice full 0.067 / 0.480 (zero_shot 0.000 / 0.769), cut 0.454  (227 s)
+  [216/374] sub-verse531  nnunet ordered / matched Dice full 0.040 / 0.251 (zero_shot 0.001 / 0.858), cut 0.146  (197 s)
+  [217/374] sub-verse532_dir-ax  nnunet ordered / matched Dice full 0.287 / 0.439 (zero_shot 0.000 / 0.812), cut 0.359  (288 s)
+  [218/374] sub-verse533_dir-ax  nnunet ordered / matched Dice full 0.043 / 0.241 (zero_shot 0.000 / 0.952), cut 0.177  (219 s)
+  [219/374] sub-verse534_dir-iso  nnunet ordered / matched Dice full 0.260 / 0.502 (zero_shot 0.001 / 0.945), cut 0.342  (200 s)
+  [220/374] sub-verse535_dir-iso  nnunet ordered / matched Dice full 0.069 / 0.360 (zero_shot 0.000 / 0.949), cut 0.316  (226 s)
+  [221/374] sub-verse536_dir-ax  nnunet ordered / matched Dice full 0.146 / 0.453 (zero_shot 0.000 / 0.950), cut 0.286  (207 s)
+  [222/374] sub-verse537_dir-iso  nnunet ordered / matched Dice full 0.058 / 0.429 (zero_shot 0.000 / 0.947), cut 0.343  (179 s)
+  [223/374] sub-verse539_dir-ax  nnunet ordered / matched Dice full 0.053 / 0.272 (zero_shot 0.000 / 0.930), cut 0.294  (378 s)
+  [224/374] sub-verse540_dir-iso  nnunet ordered / matched Dice full 0.025 / 0.242 (zero_shot 0.038 / 0.889), cut 0.161  (400 s)
+  [225/374] sub-verse541_dir-ax  nnunet ordered / matched Dice full 0.137 / 0.656 (zero_shot 0.000 / 0.947), cut 0.394  (131 s)
+  [226/374] sub-verse542_dir-iso  nnunet ordered / matched Dice full 0.032 / 0.221 (zero_shot 0.000 / 0.912), cut 0.174  (347 s)
+  [227/374] sub-verse544_dir-ax  nnunet ordered / matched Dice full 0.014 / 0.254 (zero_shot 0.000 / 0.861), cut 0.340  (72 s)
+  [228/374] sub-verse545_dir-ax  nnunet ordered / matched Dice full 0.089 / 0.268 (zero_shot 0.000 / 0.958), cut 0.375  (152 s)
+  [229/374] sub-verse546_dir-ax  nnunet ordered / matched Dice full 0.060 / 0.571 (zero_shot 0.000 / 0.938), cut 0.500  (86 s)
+  [230/374] sub-verse547  nnunet ordered / matched Dice full 0.073 / 0.235 (zero_shot 0.535 / 0.873), cut 0.063  (353 s)
+  [231/374] sub-verse549  nnunet ordered / matched Dice full 0.074 / 0.268 (zero_shot 0.817 / 0.935), cut 0.041  (526 s)
+  [232/374] sub-verse550_dir-iso  nnunet ordered / matched Dice full 0.079 / 0.577 (zero_shot 0.001 / 0.933), cut 0.352  (129 s)
+  [233/374] sub-verse551_dir-iso  nnunet ordered / matched Dice full 0.016 / 0.253 (zero_shot 0.170 / 0.868), cut 0.161  (305 s)
+  [234/374] sub-verse552_dir-ax  nnunet ordered / matched Dice full 0.068 / 0.255 (zero_shot 0.000 / 0.922), cut 0.170  (267 s)
+  [235/374] sub-verse553  nnunet ordered / matched Dice full 0.003 / 0.238 (zero_shot 0.000 / 0.934), cut 0.221  (184 s)
+  [236/374] sub-verse554  nnunet ordered / matched Dice full 0.004 / 0.202 (zero_shot 0.000 / 0.930), cut 0.189  (400 s)
+  [237/374] sub-verse555_dir-iso  nnunet ordered / matched Dice full 0.025 / 0.507 (zero_shot 0.009 / 0.941), cut 0.323  (253 s)
+  [238/374] sub-verse556_dir-ax  nnunet ordered / matched Dice full 0.011 / 0.336 (zero_shot 0.000 / 0.947), cut 0.310  (465 s)
+  [239/374] sub-verse557_dir-ax  nnunet ordered / matched Dice full 0.005 / 0.316 (zero_shot 0.002 / 0.935), cut 0.176  (234 s)
+  [240/374] sub-verse558_dir-sag  nnunet ordered / matched Dice full 0.004 / 0.199 (zero_shot 0.002 / 0.932), cut 0.065  (31 s)
+  [241/374] sub-verse559  nnunet ordered / matched Dice full 0.013 / 0.238 (zero_shot 0.001 / 0.914), cut 0.107  (134 s)
+  [242/374] sub-verse560_dir-iso  nnunet ordered / matched Dice full 0.001 / 0.224 (zero_shot 0.000 / 0.869), cut 0.200  (170 s)
+  [243/374] sub-verse561_dir-sag  nnunet ordered / matched Dice full 0.006 / 0.220 (zero_shot 0.000 / 0.926), cut 0.103  (96 s)
+  [244/374] sub-verse563_dir-iso  nnunet ordered / matched Dice full 0.096 / 0.251 (zero_shot 0.923 / 0.923), cut 0.053  (226 s)
+  [245/374] sub-verse564_dir-iso  nnunet ordered / matched Dice full 0.169 / 0.567 (zero_shot 0.001 / 0.883), cut 0.360  (180 s)
+  [246/374] sub-verse565_dir-ax  nnunet ordered / matched Dice full 0.076 / 0.355 (zero_shot 0.000 / 0.823), cut 0.333  (224 s)
+  [247/374] sub-verse569  nnunet ordered / matched Dice full 0.007 / 0.234 (zero_shot 0.113 / 0.868), cut 0.105  (174 s)
+  [248/374] sub-verse570_dir-iso  nnunet ordered / matched Dice full 0.019 / 0.219 (zero_shot 0.000 / 0.916), cut 0.153  (372 s)
+  [249/374] sub-verse571  nnunet ordered / matched Dice full 0.008 / 0.231 (zero_shot 0.173 / 0.861), cut 0.141  (165 s)
+  [250/374] sub-verse572_dir-sag  nnunet ordered / matched Dice full 0.004 / 0.725 (zero_shot 0.034 / 0.889), cut 0.500  (15 s)
+  [251/374] sub-verse573  nnunet ordered / matched Dice full 0.078 / 0.294 (zero_shot 0.881 / 0.898), cut 0.082  (1379 s)
+  [252/374] sub-verse576  nnunet ordered / matched Dice full 0.005 / 0.269 (zero_shot 0.186 / 0.865), cut 0.176  (271 s)
+  [253/374] sub-verse577_dir-ax  nnunet ordered / matched Dice full 0.027 / 0.173 (zero_shot 0.083 / 0.859), cut 0.150  (355 s)
+  [254/374] sub-verse578_dir-iso  nnunet ordered / matched Dice full 0.173 / 0.470 (zero_shot 0.030 / 0.893), cut 0.292  (88 s)
+  [255/374] sub-verse580  nnunet ordered / matched Dice full 0.063 / 0.413 (zero_shot 0.248 / 0.803), cut 0.322  (177 s)
+  [256/374] sub-verse581_dir-ax  nnunet ordered / matched Dice full 0.103 / 0.289 (zero_shot 0.532 / 0.935), cut 0.078  (198 s)
+  [257/374] sub-verse582_dir-iso  nnunet ordered / matched Dice full 0.021 / 0.147 (zero_shot 0.000 / 0.873), cut 0.140  (531 s)
+  [258/374] sub-verse584_dir-ax  nnunet ordered / matched Dice full 0.071 / 0.394 (zero_shot 0.000 / 0.920), cut 0.326  (275 s)
+  [259/374] sub-verse585  nnunet ordered / matched Dice full 0.073 / 0.232 (zero_shot 0.789 / 0.873), cut 0.043  (197 s)
+  [260/374] sub-verse586_dir-iso  nnunet ordered / matched Dice full 0.007 / 0.226 (zero_shot 0.001 / 0.870), cut 0.145  (372 s)
+  [261/374] sub-verse587_dir-iso  nnunet ordered / matched Dice full 0.003 / 0.224 (zero_shot 0.000 / 0.937), cut 0.160  (295 s)
+  [262/374] sub-verse588  nnunet ordered / matched Dice full 0.044 / 0.186 (zero_shot 0.423 / 0.859), cut 0.064  (198 s)
+  [263/374] sub-verse590_dir-iso  nnunet ordered / matched Dice full 0.156 / 0.352 (zero_shot 0.000 / 0.740), cut 0.343  (191 s)
+  [264/374] sub-verse591_dir-iso  nnunet ordered / matched Dice full 0.146 / 0.530 (zero_shot 0.000 / 0.937), cut 0.329  (164 s)
+  [265/374] sub-verse592_dir-ax  nnunet ordered / matched Dice full 0.150 / 0.500 (zero_shot 0.000 / 0.950), cut 0.332  (130 s)
+  [266/374] sub-verse593_dir-sag  nnunet ordered / matched Dice full 0.000 / 0.244 (zero_shot 0.000 / 0.863), cut 0.114  (330 s)
+  [267/374] sub-verse594_dir-ax  nnunet ordered / matched Dice full 0.170 / 0.411 (zero_shot 0.000 / 0.934), cut 0.328  (140 s)
+  [268/374] sub-verse596_dir-ax  nnunet ordered / matched Dice full 0.098 / 0.418 (zero_shot 0.000 / 0.917), cut 0.470  (81 s)
+  [269/374] sub-verse597_dir-iso  nnunet ordered / matched Dice full 0.057 / 0.455 (zero_shot 0.000 / 0.780), cut 0.400  (168 s)
+  [270/374] sub-verse598  nnunet ordered / matched Dice full 0.014 / 0.264 (zero_shot 0.000 / 0.848), cut 0.174  (398 s)
+  [271/374] sub-verse599_dir-iso  nnunet ordered / matched Dice full 0.032 / 0.223 (zero_shot 0.017 / 0.907), cut 0.108  (305 s)
+  [272/374] sub-verse600_dir-ax  nnunet ordered / matched Dice full 0.010 / 0.543 (zero_shot 0.000 / 0.950), cut 0.395  (183 s)
+  [273/374] sub-verse601  nnunet ordered / matched Dice full 0.000 / 0.275 (zero_shot 0.000 / 0.841), cut 0.246  (322 s)
+  [274/374] sub-verse602_dir-iso  nnunet ordered / matched Dice full 0.074 / 0.242 (zero_shot 0.643 / 0.881), cut 0.055  (1441 s)
+  [275/374] sub-verse603  nnunet ordered / matched Dice full 0.030 / 0.231 (zero_shot 0.000 / 0.942), cut 0.202  (261 s)
+  [276/374] sub-verse604_dir-iso  nnunet ordered / matched Dice full 0.003 / 0.526 (zero_shot 0.000 / 0.783), cut 0.405  (143 s)
+  [277/374] sub-verse605_dir-sag  nnunet ordered / matched Dice full 0.023 / 0.284 (zero_shot 0.058 / 0.854), cut 0.152  (129 s)
+  [278/374] sub-verse606  nnunet ordered / matched Dice full 0.020 / 0.268 (zero_shot 0.000 / 0.926), cut 0.204  (179 s)
+  [279/374] sub-verse607_dir-sag  nnunet ordered / matched Dice full 0.029 / 0.202 (zero_shot 0.000 / 0.878), cut 0.068  (174 s)
+  [280/374] sub-verse609  nnunet ordered / matched Dice full 0.125 / 0.411 (zero_shot 0.000 / 0.727), cut 0.420  (84 s)
+  [281/374] sub-verse612  nnunet ordered / matched Dice full 0.000 / 0.621 (zero_shot 0.537 / 0.698), cut 0.419  (88 s)
+  [282/374] sub-verse613_dir-iso  nnunet ordered / matched Dice full 0.005 / 0.242 (zero_shot 0.000 / 0.869), cut 0.167  (66 s)
+  [283/374] sub-verse614  nnunet ordered / matched Dice full 0.076 / 0.333 (zero_shot 0.268 / 0.818), cut 0.303  (200 s)
+  [284/374] sub-verse615  nnunet ordered / matched Dice full 0.008 / 0.231 (zero_shot 0.000 / 0.917), cut 0.173  (262 s)
+  [285/374] sub-verse616_dir-iso  nnunet ordered / matched Dice full 0.074 / 0.636 (zero_shot 0.000 / 0.897), cut 0.408  (117 s)
+  [286/374] sub-verse617_dir-iso  nnunet ordered / matched Dice full 0.051 / 0.378 (zero_shot 0.000 / 0.931), cut 0.356  (158 s)
+  [287/374] sub-verse618  nnunet ordered / matched Dice full 0.073 / 0.209 (zero_shot 0.001 / 0.919), cut 0.137  (492 s)
+  [288/374] sub-verse619_dir-ax  nnunet ordered / matched Dice full 0.063 / 0.251 (zero_shot 0.008 / 0.925), cut 0.140  (183 s)
+  [289/374] sub-verse620_dir-iso  nnunet ordered / matched Dice full 0.013 / 0.224 (zero_shot 0.000 / 0.874), cut 0.179  (26 s)
+  [290/374] sub-verse621  nnunet ordered / matched Dice full 0.128 / 0.409 (zero_shot 0.000 / 0.952), cut 0.406  (175 s)
+  [291/374] sub-verse623  nnunet ordered / matched Dice full 0.028 / 0.220 (zero_shot 0.452 / 0.864), cut 0.152  (239 s)
+  [292/374] sub-verse626_dir-iso  nnunet ordered / matched Dice full 0.001 / 0.205 (zero_shot 0.001 / 0.929), cut 0.211  (255 s)
+  [293/374] sub-verse627  nnunet ordered / matched Dice full 0.073 / 0.370 (zero_shot 0.000 / 0.932), cut 0.383  (191 s)
+  [294/374] sub-verse629_dir-ax  nnunet ordered / matched Dice full 0.048 / 0.426 (zero_shot 0.000 / 0.942), cut 0.383  (83 s)
+  [295/374] sub-verse631  nnunet ordered / matched Dice full 0.120 / 0.227 (zero_shot 0.475 / 0.862), cut 0.061  (214 s)
+  [296/374] sub-verse635  nnunet ordered / matched Dice full 0.001 / 0.587 (zero_shot 0.010 / 0.930), cut 0.430  (197 s)
+  [297/374] sub-verse636  nnunet ordered / matched Dice full 0.003 / 0.255 (zero_shot 0.001 / 0.905), cut 0.193  (244 s)
+  [298/374] sub-verse640  nnunet ordered / matched Dice full 0.009 / 0.375 (zero_shot 0.000 / 0.928), cut 0.255  (145 s)
+  [299/374] sub-verse641_dir-ax  nnunet ordered / matched Dice full 0.876 / 0.876 (zero_shot 0.880 / 0.880), cut 0.826  (61 s)
+  [300/374] sub-verse642_dir-sag  nnunet ordered / matched Dice full 0.001 / 0.199 (zero_shot 0.000 / 0.842), cut 0.119  (80 s)
+  [301/374] sub-verse643  nnunet ordered / matched Dice full 0.012 / 0.324 (zero_shot 0.000 / 0.725), cut 0.631  (89 s)
+  [302/374] sub-verse644  nnunet ordered / matched Dice full 0.096 / 0.236 (zero_shot 0.734 / 0.856), cut 0.068  (70 s)
+  [303/374] sub-verse645  nnunet ordered / matched Dice full 0.010 / 0.363 (zero_shot 0.001 / 0.936), cut 0.391  (60 s)
+  [304/374] sub-verse646_dir-iso  nnunet ordered / matched Dice full 0.005 / 0.260 (zero_shot 0.000 / 0.761), cut 0.161  (312 s)
+  [305/374] sub-verse647_dir-sag  nnunet ordered / matched Dice full 0.901 / 0.901 (zero_shot 0.754 / 0.881), cut 0.901  (4 s)
+  [306/374] sub-verse648_dir-iso  nnunet ordered / matched Dice full 0.779 / 0.784 (zero_shot 0.907 / 0.907), cut 0.831  (92 s)
+  [307/374] sub-verse649_dir-sag  nnunet ordered / matched Dice full 0.076 / 0.282 (zero_shot 0.781 / 0.864), cut 0.045  (140 s)
+  [308/374] sub-verse650_dir-iso  nnunet ordered / matched Dice full 0.862 / 0.862 (zero_shot 0.625 / 0.882), cut 0.636  (55 s)
+  [309/374] sub-verse651_dir-iso  nnunet ordered / matched Dice full 0.916 / 0.916 (zero_shot 0.910 / 0.910), cut 0.837  (30 s)
+  [310/374] sub-verse700_dir-sag  nnunet ordered / matched Dice full 0.181 / 0.376 (zero_shot 0.001 / 0.941), cut 0.211  (316 s)
+  [311/374] sub-verse701  nnunet ordered / matched Dice full 0.053 / 0.420 (zero_shot 0.000 / 0.938), cut 0.345  (172 s)
+  [312/374] sub-verse702_dir-sag  nnunet ordered / matched Dice full 0.271 / 0.540 (zero_shot 0.000 / 0.941), cut 0.362  (219 s)
+  [313/374] sub-verse703  nnunet ordered / matched Dice full 0.051 / 0.376 (zero_shot 0.000 / 0.953), cut 0.377  (101 s)
+  [314/374] sub-verse704_dir-iso  nnunet ordered / matched Dice full 0.080 / 0.271 (zero_shot 0.000 / 0.943), cut 0.184  (259 s)
+  [315/374] sub-verse705  nnunet ordered / matched Dice full 0.048 / 0.196 (zero_shot 0.000 / 0.919), cut 0.163  (221 s)
+  [316/374] sub-verse706_dir-sag  nnunet ordered / matched Dice full 0.033 / 0.256 (zero_shot 0.003 / 0.920), cut 0.198  (281 s)
+  [317/374] sub-verse707  nnunet ordered / matched Dice full 0.108 / 0.448 (zero_shot 0.000 / 0.945), cut 0.338  (169 s)
+  [318/374] sub-verse708_dir-iso  nnunet ordered / matched Dice full 0.058 / 0.320 (zero_shot 0.001 / 0.942), cut 0.275  (219 s)
+  [319/374] sub-verse709  nnunet ordered / matched Dice full 0.141 / 0.490 (zero_shot 0.000 / 0.929), cut 0.381  (137 s)
+  [320/374] sub-verse710_dir-iso  nnunet ordered / matched Dice full 0.100 / 0.404 (zero_shot 0.001 / 0.941), cut 0.339  (72 s)
+  [321/374] sub-verse711  nnunet ordered / matched Dice full 0.197 / 0.555 (zero_shot 0.003 / 0.931), cut 0.274  (170 s)
+  [322/374] sub-verse712_dir-iso  nnunet ordered / matched Dice full 0.233 / 0.527 (zero_shot 0.001 / 0.948), cut 0.373  (139 s)
+  [323/374] sub-verse713  nnunet ordered / matched Dice full 0.130 / 0.417 (zero_shot 0.002 / 0.903), cut 0.276  (156 s)
+  [324/374] sub-verse714_dir-iso  nnunet ordered / matched Dice full 0.070 / 0.411 (zero_shot 0.000 / 0.931), cut 0.279  (148 s)
+  [325/374] sub-verse715  nnunet ordered / matched Dice full 0.096 / 0.386 (zero_shot 0.001 / 0.945), cut 0.342  (296 s)
+  [326/374] sub-verse716_dir-iso  nnunet ordered / matched Dice full 0.160 / 0.499 (zero_shot 0.000 / 0.924), cut 0.416  (206 s)
+  [327/374] sub-verse717  nnunet ordered / matched Dice full 0.031 / 0.343 (zero_shot 0.000 / 0.933), cut 0.257  (255 s)
+  [328/374] sub-verse718_dir-iso  nnunet ordered / matched Dice full 0.073 / 0.556 (zero_shot 0.000 / 0.950), cut 0.424  (84 s)
+  [329/374] sub-verse719  nnunet ordered / matched Dice full 0.005 / 0.580 (zero_shot 0.000 / 0.932), cut 0.377  (118 s)
+  [330/374] sub-verse750_dir-ax  nnunet ordered / matched Dice full 0.001 / 0.215 (zero_shot 0.000 / 0.944), cut 0.131  (283 s)
+  [331/374] sub-verse751_dir-sag  nnunet ordered / matched Dice full 0.003 / 0.404 (zero_shot 0.208 / 0.835), cut 0.255  (206 s)
+  [332/374] sub-verse752_dir-ax  nnunet ordered / matched Dice full 0.038 / 0.241 (zero_shot 0.000 / 0.945), cut 0.220  (399 s)
+  [333/374] sub-verse753  nnunet ordered / matched Dice full 0.027 / 0.510 (zero_shot 0.000 / 0.933), cut 0.460  (125 s)
+  [334/374] sub-verse754_dir-sag  nnunet ordered / matched Dice full 0.111 / 0.357 (zero_shot 0.001 / 0.943), cut 0.494  (56 s)
+  [335/374] sub-verse755  nnunet ordered / matched Dice full 0.015 / 0.191 (zero_shot 0.000 / 0.921), cut 0.204  (294 s)
+  [336/374] sub-verse756_dir-iso  nnunet ordered / matched Dice full 0.085 / 0.286 (zero_shot 0.001 / 0.943), cut 0.162  (238 s)
+  [337/374] sub-verse757  nnunet ordered / matched Dice full 0.011 / 0.307 (zero_shot 0.002 / 0.924), cut 0.267  (117 s)
+  [338/374] sub-verse758_dir-sag  nnunet ordered / matched Dice full 0.125 / 0.261 (zero_shot 0.919 / 0.919), cut 0.074  (1218 s)
+  [339/374] sub-verse759  nnunet ordered / matched Dice full 0.094 / 0.254 (zero_shot 0.899 / 0.899), cut 0.077  (736 s)
+  [340/374] sub-verse760_dir-iso  nnunet ordered / matched Dice full 0.063 / 0.547 (zero_shot 0.001 / 0.953), cut 0.455  (126 s)
+  [341/374] sub-verse761  nnunet ordered / matched Dice full 0.016 / 0.182 (zero_shot 0.000 / 0.928), cut 0.216  (369 s)
+  [342/374] sub-verse762_dir-iso  nnunet ordered / matched Dice full 0.115 / 0.454 (zero_shot 0.000 / 0.931), cut 0.342  (168 s)
+  [343/374] sub-verse763  nnunet ordered / matched Dice full 0.163 / 0.423 (zero_shot 0.000 / 0.928), cut 0.341  (201 s)
+  [344/374] sub-verse764_dir-iso  nnunet ordered / matched Dice full 0.026 / 0.377 (zero_shot 0.001 / 0.932), cut 0.639  (55 s)
+  [345/374] sub-verse765  nnunet ordered / matched Dice full 0.102 / 0.257 (zero_shot 0.000 / 0.932), cut 0.218  (327 s)
+  [346/374] sub-verse766_dir-ax  nnunet ordered / matched Dice full 0.114 / 0.249 (zero_shot 0.876 / 0.876), cut 0.086  (222 s)
+  [347/374] sub-verse767  nnunet ordered / matched Dice full 0.025 / 0.339 (zero_shot 0.004 / 0.921), cut 0.315  (77 s)
+  [348/374] sub-verse768_dir-ax  nnunet ordered / matched Dice full 0.074 / 0.383 (zero_shot 0.000 / 0.850), cut 0.255  (244 s)
+  [349/374] sub-verse769  nnunet ordered / matched Dice full 0.121 / 0.373 (zero_shot 0.001 / 0.917), cut 0.307  (243 s)
+  [350/374] sub-verse801_dir-iso  nnunet ordered / matched Dice full 0.063 / 0.388 (zero_shot 0.000 / 0.948), cut 0.375  (97 s)
+  [351/374] sub-verse802  nnunet ordered / matched Dice full 0.113 / 0.412 (zero_shot 0.001 / 0.948), cut 0.296  (115 s)
+  [352/374] sub-verse803_dir-iso  nnunet ordered / matched Dice full 0.061 / 0.249 (zero_shot 0.000 / 0.909), cut 0.197  (130 s)
+  [353/374] sub-verse804_dir-iso  nnunet ordered / matched Dice full 0.206 / 0.470 (zero_shot 0.000 / 0.933), cut 0.221  (230 s)
+  [354/374] sub-verse805  nnunet ordered / matched Dice full 0.110 / 0.492 (zero_shot 0.000 / 0.948), cut 0.362  (120 s)
+  [355/374] sub-verse806  nnunet ordered / matched Dice full 0.104 / 0.490 (zero_shot 0.000 / 0.941), cut 0.421  (136 s)
+  [356/374] sub-verse807_dir-ax  nnunet ordered / matched Dice full 0.265 / 0.547 (zero_shot 0.000 / 0.958), cut 0.415  (193 s)
+  [357/374] sub-verse808_dir-iso  nnunet ordered / matched Dice full 0.212 / 0.497 (zero_shot 0.000 / 0.945), cut 0.471  (101 s)
+  [358/374] sub-verse809_dir-iso  nnunet ordered / matched Dice full 0.103 / 0.261 (zero_shot 0.942 / 0.942), cut 0.062  (673 s)
+  [359/374] sub-verse810_dir-iso  nnunet ordered / matched Dice full 0.159 / 0.484 (zero_shot 0.289 / 0.815), cut 0.316  (182 s)
+  [360/374] sub-verse811_dir-ax  nnunet ordered / matched Dice full 0.064 / 0.350 (zero_shot 0.000 / 0.948), cut 0.304  (212 s)
+  [361/374] sub-verse813_dir-sag  nnunet ordered / matched Dice full 0.044 / 0.492 (zero_shot 0.000 / 0.945), cut 0.383  (11 s)
+  [362/374] sub-verse814  nnunet ordered / matched Dice full 0.005 / 0.255 (zero_shot 0.000 / 0.921), cut 0.204  (198 s)
+  [363/374] sub-verse815  nnunet ordered / matched Dice full 0.134 / 0.644 (zero_shot 0.000 / 0.955), cut 0.367  (94 s)
+  [364/374] sub-verse816  nnunet ordered / matched Dice full 0.116 / 0.497 (zero_shot 0.000 / 0.807), cut 0.274  (122 s)
+  [365/374] sub-verse817  nnunet ordered / matched Dice full 0.172 / 0.403 (zero_shot 0.000 / 0.950), cut 0.370  (184 s)
+  [366/374] sub-verse818_dir-ax  nnunet ordered / matched Dice full 0.024 / 0.470 (zero_shot 0.000 / 0.951), cut 0.356  (174 s)
+  [367/374] sub-verse820_dir-ax  nnunet ordered / matched Dice full 0.030 / 0.471 (zero_shot 0.000 / 0.953), cut 0.394  (114 s)
+  [368/374] sub-verse821  nnunet ordered / matched Dice full 0.046 / 0.218 (zero_shot 0.000 / 0.853), cut 0.212  (168 s)
+  [369/374] sub-verse823_dir-iso  nnunet ordered / matched Dice full 0.122 / 0.249 (zero_shot 0.928 / 0.928), cut 0.073  (238 s)
+  [370/374] sub-verse824_dir-ax  nnunet ordered / matched Dice full 0.138 / 0.557 (zero_shot 0.000 / 0.929), cut 0.407  (105 s)
+  [371/374] sub-verse825_dir-ax  nnunet ordered / matched Dice full 0.153 / 0.504 (zero_shot 0.000 / 0.953), cut 0.348  (193 s)
+  [372/374] sub-verse826  nnunet ordered / matched Dice full 0.033 / 0.195 (zero_shot 0.000 / 0.944), cut 0.199  (197 s)
+  [373/374] sub-verse833_dir-ax  nnunet ordered / matched Dice full 0.159 / 0.313 (zero_shot 0.000 / 0.934), cut 0.277  (213 s)
+  [374/374] sub-verse835_dir-iso  nnunet ordered / matched Dice full 0.129 / 0.411 (zero_shot 0.000 / 0.951), cut 0.447  (128 s)
+done in 860 min
+
+# VerSe validation: nnU-Net on the binary TotalSegmentator mask (shape only), class-agnostic labels
+
+374 VerSe scans at 0.7 mm from /home/rindoan/Documents/PhD/Data/Verse, checkpoint /home/rindoan/Documents/PhD/Data/segmentation/experiment1/binary/checkpoint_final.pth. Input of nnunet / nnunet_raw = binary zero-shot TotalSegmentator mask (/home/rindoan/Documents/PhD/Data/segmentation/validation/zero_shot/predictions); zero_shot = TotalSegmentator on the CT. Ground truth is class-agnostic, as in training: 1 = most superior vertebra with at least 300 voxels at 1.5 mm, then +1 downwards (centroid order, so T13 / label 28 stays between T12 and L1). full = whole scans; cut = the same scans ending halfway between vertebra j and j+1 (j = 1..7), 2458 scans. nnunet = renumbered by centroid from the top, nnunet_raw = the network's own numbering. Failing vertebra = Dice < 0.9; matched = best one-to-one match (shape only); sliver_dropped = scans scored without a top vertebra that is < 25% visible; size_out = complete neighbour pairs (C3 and lower) whose ordered volumes break the size band (size_out_gt: the ground truth itself), of size_pairs. Scans that failed to run: 0.
+
+## full scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped  size_pairs  size_out  size_out_gt
+output                                                                                                                                                         
+zero_shot     374        0.1934        0.9084   0.7828  0.2032     3881            711     3495          374               0        3864       582           38
+nnunet        374        0.1914        0.4537   0.7771  0.2219     4256           4222     1065          351               0        3864      2822           38
+nnunet_raw    374        0.1869        0.4537   0.7771  0.2139     4254           4222     1076          356               0        3864      2741           38
+```
+
+- nnunet vs zero_shot (full): ordered Dice -0.0020, better in 256, worse in 104 of 374 scans
+- nnunet_raw vs zero_shot (full): ordered Dice -0.0065, better in 237, worse in 116 of 374 scans
+- nnunet vs nnunet_raw (full): ordered Dice +0.0045, better in 163, worse in 104 of 374 scans
+
+## cut scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped  size_pairs  size_out  size_out_gt
+output                                                                                                                                                         
+zero_shot    2458        0.8474        0.9041   0.7385  0.9642     5004           3456     2111         2454            1595       16210      1638          158
+nnunet       2458        0.3635        0.5062   0.7873  0.5919    21866          21844     4015         2322             650       16210     11910          158
+nnunet_raw   2458        0.3567        0.5043   0.7875  0.5342    22140          22044     4263         2357             448       16210     11472          158
+```
+
+- nnunet vs zero_shot (cut): ordered Dice -0.4839, better in 124, worse in 2334 of 2458 scans
+- nnunet_raw vs zero_shot (cut): ordered Dice -0.4907, better in 119, worse in 2339 of 2458 scans
+- nnunet vs nnunet_raw (cut): ordered Dice +0.0068, better in 789, worse in 789 of 2458 scans
+
+## nnunet on full scans by number of ground-truth vertebrae
+
+```
+       scans  dice_ordered  dice_matched
+n_gt                                    
+<=8      113        0.1647        0.5624
+9-12     111        0.4171        0.6113
+13-16     36        0.0827        0.2961
+>16      114        0.0325        0.2424
+```
+
+## Ordered Dice per cut (0 = full scan)
+
+```
+output  zero_shot  nnunet  nnunet_raw
+cut                                  
+0          0.1934  0.1914      0.1869
+1          0.8503  0.3144      0.3030
+2          0.8423  0.3102      0.3031
+3          0.8563  0.3362      0.3323
+4          0.8474  0.3477      0.3394
+5          0.8395  0.3714      0.3619
+6          0.8347  0.4288      0.4241
+7          0.8622  0.4630      0.4611
+```
+
+
+=== finished Sun Dec 13 11:49:28 PM AEDT 2026: training exit 0, VerSe evaluation exit 0

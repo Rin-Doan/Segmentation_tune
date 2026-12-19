@@ -1,0 +1,3 @@
+parameters 6.96 M (shape encoder 3.72 M), 100 epochs x 250 iterations x ~48 vertebrae
+epoch 1/100  loss 1.4529 (crf 0.167)  train acc 0.751  102 s
+epoch 2/100  loss 0.5649 (crf 0.095)  train acc 0.934  100 s

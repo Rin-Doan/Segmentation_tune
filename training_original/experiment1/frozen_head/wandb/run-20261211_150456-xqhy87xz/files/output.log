@@ -1,0 +1,246 @@
+resumed from /home/rindoan/Documents/PhD/Data/segmentation/experiment1/frozen_head/checkpoint_latest.pth (epoch 21)
+trainable parameters 1.33 M (head; TotalSegmentator frozen), 200 epochs x 250 iterations, 4 vertebra windows each, top cut in 50%
+epoch 22/200  loss 1.3123 (mask 0.4159 position 0.8964)  train Dice 0.603  next-centroid error 3.5 mm  270 s
+epoch 23/200  loss 1.3139 (mask 0.4288 position 0.8851)  train Dice 0.589  next-centroid error 3.4 mm  250 s
+epoch 24/200  loss 1.3362 (mask 0.4277 position 0.9122)  train Dice 0.590  next-centroid error 3.5 mm  250 s
+epoch 25/200  loss 1.2983 (mask 0.4178 position 0.8805)  train Dice 0.599  next-centroid error 3.4 mm  250 s
+epoch 26/200  loss 1.2094 (mask 0.3990 position 0.8104)  train Dice 0.618  next-centroid error 3.2 mm  250 s
+epoch 27/200  loss 1.2876 (mask 0.3981 position 0.8895)  train Dice 0.618  next-centroid error 3.5 mm  250 s
+epoch 28/200  loss 1.2123 (mask 0.3931 position 0.8192)  train Dice 0.622  next-centroid error 3.2 mm  250 s
+epoch 29/200  loss 1.1782 (mask 0.3929 position 0.7853)  train Dice 0.623  next-centroid error 3.1 mm  250 s
+epoch 30/200  loss 1.2442 (mask 0.3873 position 0.8569)  train Dice 0.629  next-centroid error 3.3 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.5134 sequential 0.5136  cut: zero_shot 0.9296 chain 0.5647 sequential 0.6490  chain length 7.2  250 s
+epoch 31/200  loss 1.2059 (mask 0.3707 position 0.8352)  train Dice 0.645  next-centroid error 3.3 mm  250 s
+epoch 32/200  loss 1.1172 (mask 0.3569 position 0.7603)  train Dice 0.658  next-centroid error 3.1 mm  250 s
+epoch 33/200  loss 1.0793 (mask 0.3461 position 0.7332)  train Dice 0.669  next-centroid error 3.0 mm  250 s
+epoch 34/200  loss 1.1486 (mask 0.3571 position 0.7916)  train Dice 0.657  next-centroid error 3.2 mm  250 s
+epoch 35/200  loss 1.2137 (mask 0.3539 position 0.8599)  train Dice 0.661  next-centroid error 3.4 mm  250 s
+epoch 36/200  loss 1.2193 (mask 0.3753 position 0.8440)  train Dice 0.640  next-centroid error 3.4 mm  250 s
+epoch 37/200  loss 1.0804 (mask 0.3497 position 0.7306)  train Dice 0.665  next-centroid error 2.9 mm  250 s
+epoch 38/200  loss 1.1447 (mask 0.3395 position 0.8051)  train Dice 0.675  next-centroid error 3.2 mm  250 s
+epoch 39/200  loss 1.0609 (mask 0.3219 position 0.7390)  train Dice 0.691  next-centroid error 3.0 mm  250 s
+epoch 40/200  loss 1.1554 (mask 0.3414 position 0.8141)  train Dice 0.673  next-centroid error 3.2 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.3956 sequential 0.3956  cut: zero_shot 0.9296 chain 0.5990 sequential 0.6049  chain length 7.4  250 s
+epoch 41/200  loss 1.1558 (mask 0.3352 position 0.8206)  train Dice 0.679  next-centroid error 3.2 mm  250 s
+epoch 42/200  loss 1.0508 (mask 0.3092 position 0.7416)  train Dice 0.703  next-centroid error 3.0 mm  250 s
+epoch 43/200  loss 1.0670 (mask 0.3127 position 0.7544)  train Dice 0.700  next-centroid error 3.0 mm  250 s
+epoch 44/200  loss 1.1064 (mask 0.3167 position 0.7897)  train Dice 0.697  next-centroid error 3.1 mm  251 s
+epoch 45/200  loss 1.0568 (mask 0.3107 position 0.7461)  train Dice 0.702  next-centroid error 3.0 mm  250 s
+epoch 46/200  loss 1.0794 (mask 0.3047 position 0.7747)  train Dice 0.707  next-centroid error 3.1 mm  250 s
+epoch 47/200  loss 1.0698 (mask 0.3125 position 0.7573)  train Dice 0.700  next-centroid error 3.1 mm  250 s
+epoch 48/200  loss 1.0455 (mask 0.2945 position 0.7510)  train Dice 0.718  next-centroid error 3.1 mm  250 s
+epoch 49/200  loss 0.9738 (mask 0.2991 position 0.6748)  train Dice 0.713  next-centroid error 2.7 mm  250 s
+epoch 50/200  loss 0.9585 (mask 0.3002 position 0.6583)  train Dice 0.712  next-centroid error 2.7 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.7280 sequential 0.7281  cut: zero_shot 0.9296 chain 0.7656 sequential 0.7965  chain length 8.0  250 s
+epoch 51/200  loss 0.9882 (mask 0.2820 position 0.7063)  train Dice 0.729  next-centroid error 2.9 mm  250 s
+epoch 52/200  loss 0.8842 (mask 0.2604 position 0.6238)  train Dice 0.751  next-centroid error 2.6 mm  250 s
+epoch 53/200  loss 0.9764 (mask 0.2800 position 0.6965)  train Dice 0.732  next-centroid error 2.8 mm  250 s
+epoch 54/200  loss 0.9867 (mask 0.2861 position 0.7005)  train Dice 0.725  next-centroid error 2.9 mm  250 s
+epoch 55/200  loss 0.9609 (mask 0.2952 position 0.6657)  train Dice 0.717  next-centroid error 2.7 mm  250 s
+epoch 56/200  loss 1.0713 (mask 0.3064 position 0.7649)  train Dice 0.706  next-centroid error 3.1 mm  250 s
+epoch 57/200  loss 0.8598 (mask 0.2666 position 0.5932)  train Dice 0.744  next-centroid error 2.5 mm  250 s
+epoch 58/200  loss 0.9576 (mask 0.2790 position 0.6786)  train Dice 0.732  next-centroid error 2.8 mm  251 s
+epoch 59/200  loss 0.9057 (mask 0.2651 position 0.6406)  train Dice 0.746  next-centroid error 2.6 mm  250 s
+epoch 60/200  loss 1.0032 (mask 0.2832 position 0.7201)  train Dice 0.728  next-centroid error 3.0 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.8861 sequential 0.8861  cut: zero_shot 0.9296 chain 0.8445 sequential 0.8443  chain length 8.6  250 s
+epoch 61/200  loss 0.9371 (mask 0.2843 position 0.6528)  train Dice 0.728  next-centroid error 2.6 mm  250 s
+epoch 62/200  loss 0.9847 (mask 0.2823 position 0.7024)  train Dice 0.729  next-centroid error 2.9 mm  250 s
+epoch 63/200  loss 1.0505 (mask 0.2933 position 0.7572)  train Dice 0.719  next-centroid error 3.1 mm  250 s
+epoch 64/200  loss 1.0400 (mask 0.2904 position 0.7497)  train Dice 0.721  next-centroid error 3.0 mm  250 s
+epoch 65/200  loss 0.8200 (mask 0.2594 position 0.5606)  train Dice 0.751  next-centroid error 2.3 mm  250 s
+epoch 66/200  loss 0.9170 (mask 0.2651 position 0.6519)  train Dice 0.746  next-centroid error 2.7 mm  250 s
+epoch 67/200  loss 0.9463 (mask 0.2670 position 0.6793)  train Dice 0.744  next-centroid error 2.9 mm  250 s
+epoch 68/200  loss 0.9741 (mask 0.2839 position 0.6902)  train Dice 0.728  next-centroid error 2.8 mm  250 s
+epoch 69/200  loss 0.9615 (mask 0.2676 position 0.6938)  train Dice 0.743  next-centroid error 2.9 mm  250 s
+epoch 70/200  loss 0.8975 (mask 0.2514 position 0.6461)  train Dice 0.760  next-centroid error 2.6 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.7873 sequential 0.7873  cut: zero_shot 0.9296 chain 0.7615 sequential 0.7613  chain length 7.9  250 s
+epoch 71/200  loss 0.8742 (mask 0.2455 position 0.6286)  train Dice 0.764  next-centroid error 2.6 mm  250 s
+epoch 72/200  loss 0.8800 (mask 0.2369 position 0.6431)  train Dice 0.773  next-centroid error 2.6 mm  252 s
+epoch 73/200  loss 0.8226 (mask 0.2438 position 0.5788)  train Dice 0.766  next-centroid error 2.5 mm  250 s
+epoch 74/200  loss 0.8398 (mask 0.2460 position 0.5938)  train Dice 0.764  next-centroid error 2.5 mm  250 s
+epoch 75/200  loss 0.9026 (mask 0.2477 position 0.6549)  train Dice 0.763  next-centroid error 2.8 mm  250 s
+epoch 76/200  loss 0.9647 (mask 0.2541 position 0.7135)  train Dice 0.756  next-centroid error 2.9 mm  250 s
+epoch 77/200  loss 0.8765 (mask 0.2634 position 0.6131)  train Dice 0.747  next-centroid error 2.6 mm  250 s
+epoch 78/200  loss 0.9702 (mask 0.2648 position 0.7053)  train Dice 0.747  next-centroid error 2.9 mm  250 s
+epoch 79/200  loss 0.8226 (mask 0.2396 position 0.5830)  train Dice 0.770  next-centroid error 2.4 mm  250 s
+epoch 80/200  loss 0.8033 (mask 0.2345 position 0.5688)  train Dice 0.776  next-centroid error 2.4 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.8606 sequential 0.8606  cut: zero_shot 0.9296 chain 0.8426 sequential 0.8797  chain length 8.5  250 s
+epoch 81/200  loss 0.8453 (mask 0.2419 position 0.6035)  train Dice 0.768  next-centroid error 2.5 mm  250 s
+epoch 82/200  loss 0.9587 (mask 0.2555 position 0.7032)  train Dice 0.755  next-centroid error 3.0 mm  250 s
+epoch 83/200  loss 0.8347 (mask 0.2428 position 0.5919)  train Dice 0.767  next-centroid error 2.5 mm  250 s
+epoch 84/200  loss 0.8704 (mask 0.2256 position 0.6448)  train Dice 0.784  next-centroid error 2.6 mm  250 s
+epoch 85/200  loss 0.8475 (mask 0.2400 position 0.6075)  train Dice 0.770  next-centroid error 2.5 mm  250 s
+epoch 86/200  loss 0.7669 (mask 0.2170 position 0.5499)  train Dice 0.792  next-centroid error 2.4 mm  251 s
+epoch 87/200  loss 0.8721 (mask 0.2397 position 0.6324)  train Dice 0.771  next-centroid error 2.6 mm  250 s
+epoch 88/200  loss 0.7501 (mask 0.2244 position 0.5257)  train Dice 0.785  next-centroid error 2.2 mm  250 s
+epoch 89/200  loss 0.8985 (mask 0.2635 position 0.6350)  train Dice 0.748  next-centroid error 2.7 mm  250 s
+epoch 90/200  loss 0.8895 (mask 0.2516 position 0.6405)  train Dice 0.759  next-centroid error 2.7 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.8318 sequential 0.8318  cut: zero_shot 0.9296 chain 0.7881 sequential 0.8310  chain length 8.6  250 s
+epoch 91/200  loss 0.8901 (mask 0.2418 position 0.6482)  train Dice 0.768  next-centroid error 2.8 mm  250 s
+epoch 92/200  loss 0.9053 (mask 0.2452 position 0.6601)  train Dice 0.766  next-centroid error 2.8 mm  250 s
+epoch 93/200  loss 0.8527 (mask 0.2396 position 0.6131)  train Dice 0.771  next-centroid error 2.6 mm  250 s
+epoch 94/200  loss 0.8218 (mask 0.2333 position 0.5885)  train Dice 0.777  next-centroid error 2.4 mm  250 s
+epoch 95/200  loss 0.8146 (mask 0.2216 position 0.5930)  train Dice 0.788  next-centroid error 2.5 mm  250 s
+epoch 96/200  loss 0.8737 (mask 0.2410 position 0.6327)  train Dice 0.769  next-centroid error 2.7 mm  250 s
+epoch 97/200  loss 0.7925 (mask 0.2305 position 0.5620)  train Dice 0.779  next-centroid error 2.3 mm  250 s
+epoch 98/200  loss 0.8582 (mask 0.2327 position 0.6255)  train Dice 0.777  next-centroid error 2.7 mm  250 s
+epoch 99/200  loss 0.8110 (mask 0.2268 position 0.5842)  train Dice 0.783  next-centroid error 2.4 mm  251 s
+epoch 100/200  loss 0.7918 (mask 0.2275 position 0.5643)  train Dice 0.782  next-centroid error 2.4 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.8537 sequential 0.8537  cut: zero_shot 0.9296 chain 0.8854 sequential 0.8853  chain length 8.4  251 s
+epoch 101/200  loss 0.8257 (mask 0.2266 position 0.5991)  train Dice 0.783  next-centroid error 2.6 mm  250 s
+epoch 102/200  loss 0.8357 (mask 0.2300 position 0.6057)  train Dice 0.780  next-centroid error 2.6 mm  250 s
+epoch 103/200  loss 0.7429 (mask 0.2175 position 0.5254)  train Dice 0.791  next-centroid error 2.3 mm  250 s
+epoch 104/200  loss 0.7938 (mask 0.2164 position 0.5774)  train Dice 0.792  next-centroid error 2.4 mm  250 s
+epoch 105/200  loss 0.7334 (mask 0.2117 position 0.5217)  train Dice 0.797  next-centroid error 2.3 mm  250 s
+epoch 106/200  loss 0.7045 (mask 0.2052 position 0.4993)  train Dice 0.803  next-centroid error 2.1 mm  250 s
+epoch 107/200  loss 0.7283 (mask 0.2071 position 0.5212)  train Dice 0.802  next-centroid error 2.2 mm  250 s
+epoch 108/200  loss 0.7776 (mask 0.2328 position 0.5449)  train Dice 0.777  next-centroid error 2.3 mm  250 s
+epoch 109/200  loss 0.7507 (mask 0.2244 position 0.5264)  train Dice 0.785  next-centroid error 2.3 mm  250 s
+epoch 110/200  loss 0.7821 (mask 0.2133 position 0.5688)  train Dice 0.796  next-centroid error 2.3 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.5005 sequential 0.5005  cut: zero_shot 0.9296 chain 0.6805 sequential 0.6804  chain length 8.1  250 s
+epoch 111/200  loss 0.8059 (mask 0.2215 position 0.5867)  train Dice 0.788  next-centroid error 2.5 mm  250 s
+epoch 112/200  loss 0.7101 (mask 0.2018 position 0.5083)  train Dice 0.806  next-centroid error 2.2 mm  250 s
+epoch 113/200  loss 0.6981 (mask 0.2099 position 0.4882)  train Dice 0.799  next-centroid error 2.1 mm  251 s
+epoch 114/200  loss 0.7220 (mask 0.2012 position 0.5207)  train Dice 0.807  next-centroid error 2.2 mm  250 s
+epoch 115/200  loss 0.6885 (mask 0.2035 position 0.4849)  train Dice 0.805  next-centroid error 2.0 mm  250 s
+epoch 116/200  loss 0.6454 (mask 0.1979 position 0.4475)  train Dice 0.811  next-centroid error 1.9 mm  250 s
+epoch 117/200  loss 0.7554 (mask 0.2101 position 0.5453)  train Dice 0.799  next-centroid error 2.3 mm  250 s
+epoch 118/200  loss 0.7400 (mask 0.2145 position 0.5255)  train Dice 0.794  next-centroid error 2.2 mm  250 s
+epoch 119/200  loss 0.7099 (mask 0.2046 position 0.5053)  train Dice 0.804  next-centroid error 2.2 mm  250 s
+epoch 120/200  loss 0.6485 (mask 0.1875 position 0.4610)  train Dice 0.820  next-centroid error 1.9 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.9153 sequential 0.9153  cut: zero_shot 0.9296 chain 0.9169 sequential 0.9167  chain length 8.4  250 s
+epoch 121/200  loss 0.6592 (mask 0.2025 position 0.4567)  train Dice 0.806  next-centroid error 2.0 mm  250 s
+epoch 122/200  loss 0.6855 (mask 0.2041 position 0.4815)  train Dice 0.804  next-centroid error 2.1 mm  250 s
+epoch 123/200  loss 0.6810 (mask 0.1937 position 0.4873)  train Dice 0.814  next-centroid error 2.1 mm  250 s
+epoch 124/200  loss 0.7629 (mask 0.2070 position 0.5559)  train Dice 0.802  next-centroid error 2.4 mm  250 s
+epoch 125/200  loss 0.6772 (mask 0.1908 position 0.4864)  train Dice 0.817  next-centroid error 2.0 mm  250 s
+epoch 126/200  loss 0.6960 (mask 0.1983 position 0.4977)  train Dice 0.810  next-centroid error 2.2 mm  250 s
+epoch 127/200  loss 0.7354 (mask 0.2024 position 0.5330)  train Dice 0.806  next-centroid error 2.2 mm  251 s
+epoch 128/200  loss 0.7166 (mask 0.2111 position 0.5055)  train Dice 0.798  next-centroid error 2.2 mm  250 s
+epoch 129/200  loss 0.7057 (mask 0.2110 position 0.4947)  train Dice 0.798  next-centroid error 2.2 mm  250 s
+epoch 130/200  loss 0.7195 (mask 0.1964 position 0.5231)  train Dice 0.812  next-centroid error 2.3 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.9196 sequential 0.9196  cut: zero_shot 0.9296 chain 0.9199 sequential 0.9197  chain length 8.4  250 s
+epoch 131/200  loss 0.7578 (mask 0.2092 position 0.5486)  train Dice 0.800  next-centroid error 2.4 mm  250 s
+epoch 132/200  loss 0.7468 (mask 0.2054 position 0.5414)  train Dice 0.803  next-centroid error 2.3 mm  250 s
+epoch 133/200  loss 0.6679 (mask 0.1975 position 0.4704)  train Dice 0.811  next-centroid error 2.1 mm  250 s
+epoch 134/200  loss 0.6536 (mask 0.1947 position 0.4589)  train Dice 0.814  next-centroid error 2.0 mm  250 s
+epoch 135/200  loss 0.6435 (mask 0.1976 position 0.4460)  train Dice 0.811  next-centroid error 2.0 mm  250 s
+epoch 136/200  loss 0.7939 (mask 0.2078 position 0.5861)  train Dice 0.801  next-centroid error 2.4 mm  250 s
+epoch 137/200  loss 0.7042 (mask 0.2052 position 0.4990)  train Dice 0.804  next-centroid error 2.1 mm  250 s
+epoch 138/200  loss 0.6723 (mask 0.1975 position 0.4748)  train Dice 0.811  next-centroid error 2.1 mm  250 s
+epoch 139/200  loss 0.6943 (mask 0.2003 position 0.4940)  train Dice 0.808  next-centroid error 2.2 mm  250 s
+epoch 140/200  loss 0.6600 (mask 0.2032 position 0.4568)  train Dice 0.805  next-centroid error 2.0 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.7192 sequential 0.7191  cut: zero_shot 0.9296 chain 0.9029 sequential 0.9027  chain length 8.2  250 s
+epoch 141/200  loss 0.6472 (mask 0.1935 position 0.4536)  train Dice 0.815  next-centroid error 2.0 mm  250 s
+epoch 142/200  loss 0.6467 (mask 0.1952 position 0.4514)  train Dice 0.813  next-centroid error 2.0 mm  250 s
+epoch 143/200  loss 0.6885 (mask 0.1957 position 0.4928)  train Dice 0.812  next-centroid error 2.2 mm  250 s
+epoch 144/200  loss 0.7547 (mask 0.2046 position 0.5501)  train Dice 0.804  next-centroid error 2.3 mm  250 s
+epoch 145/200  loss 0.6918 (mask 0.1964 position 0.4954)  train Dice 0.812  next-centroid error 2.1 mm  250 s
+epoch 146/200  loss 0.5556 (mask 0.1726 position 0.3830)  train Dice 0.835  next-centroid error 1.7 mm  250 s
+epoch 147/200  loss 0.6465 (mask 0.1879 position 0.4586)  train Dice 0.820  next-centroid error 2.0 mm  250 s
+epoch 148/200  loss 0.6267 (mask 0.1952 position 0.4315)  train Dice 0.813  next-centroid error 1.9 mm  250 s
+epoch 149/200  loss 0.6527 (mask 0.1981 position 0.4546)  train Dice 0.810  next-centroid error 2.0 mm  250 s
+epoch 150/200  loss 0.5440 (mask 0.1818 position 0.3622)  train Dice 0.826  next-centroid error 1.6 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.8668 sequential 0.8668  cut: zero_shot 0.9296 chain 0.8171 sequential 0.8169  chain length 8.4  250 s
+epoch 151/200  loss 0.5967 (mask 0.1833 position 0.4133)  train Dice 0.824  next-centroid error 1.8 mm  250 s
+epoch 152/200  loss 0.5753 (mask 0.1834 position 0.3935)  train Dice 0.825  next-centroid error 1.8 mm  250 s
+epoch 153/200  loss 0.6223 (mask 0.1805 position 0.4419)  train Dice 0.827  next-centroid error 2.0 mm  250 s
+epoch 154/200  loss 0.6295 (mask 0.1791 position 0.4504)  train Dice 0.828  next-centroid error 1.9 mm  251 s
+epoch 155/200  loss 0.5381 (mask 0.1709 position 0.3672)  train Dice 0.836  next-centroid error 1.7 mm  251 s
+epoch 156/200  loss 0.5942 (mask 0.1807 position 0.4134)  train Dice 0.827  next-centroid error 1.9 mm  250 s
+epoch 157/200  loss 0.6689 (mask 0.1826 position 0.4864)  train Dice 0.825  next-centroid error 2.1 mm  250 s
+epoch 158/200  loss 0.6478 (mask 0.1947 position 0.4531)  train Dice 0.813  next-centroid error 2.0 mm  250 s
+epoch 159/200  loss 0.6031 (mask 0.1797 position 0.4234)  train Dice 0.828  next-centroid error 1.8 mm  250 s
+epoch 160/200  loss 0.5751 (mask 0.1729 position 0.4021)  train Dice 0.834  next-centroid error 1.7 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.9234 sequential 0.9234  cut: zero_shot 0.9296 chain 0.9226 sequential 0.9224  chain length 8.5  250 s
+epoch 161/200  loss 0.5716 (mask 0.1715 position 0.4001)  train Dice 0.836  next-centroid error 1.8 mm  250 s
+epoch 162/200  loss 0.5485 (mask 0.1719 position 0.3766)  train Dice 0.835  next-centroid error 1.7 mm  250 s
+epoch 163/200  loss 0.6058 (mask 0.1819 position 0.4239)  train Dice 0.825  next-centroid error 1.9 mm  250 s
+epoch 164/200  loss 0.6192 (mask 0.1830 position 0.4363)  train Dice 0.824  next-centroid error 2.0 mm  250 s
+epoch 165/200  loss 0.5583 (mask 0.1692 position 0.3891)  train Dice 0.838  next-centroid error 1.7 mm  250 s
+epoch 166/200  loss 0.5890 (mask 0.1758 position 0.4166)  train Dice 0.831  next-centroid error 1.8 mm  250 s
+epoch 167/200  loss 0.5997 (mask 0.1736 position 0.4261)  train Dice 0.833  next-centroid error 1.9 mm  250 s
+epoch 168/200  loss 0.5582 (mask 0.1703 position 0.3895)  train Dice 0.837  next-centroid error 1.8 mm  251 s
+epoch 169/200  loss 0.5492 (mask 0.1734 position 0.3759)  train Dice 0.833  next-centroid error 1.8 mm  250 s
+epoch 170/200  loss 0.5659 (mask 0.1714 position 0.3945)  train Dice 0.835  next-centroid error 1.8 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.9301 sequential 0.9301  cut: zero_shot 0.9296 chain 0.8971 sequential 0.8967  chain length 8.5  250 s
+epoch 171/200  loss 0.6136 (mask 0.1754 position 0.4382)  train Dice 0.832  next-centroid error 1.9 mm  250 s
+epoch 172/200  loss 0.5729 (mask 0.1682 position 0.4047)  train Dice 0.839  next-centroid error 1.8 mm  250 s
+epoch 173/200  loss 0.5912 (mask 0.1715 position 0.4197)  train Dice 0.836  next-centroid error 1.8 mm  250 s
+epoch 174/200  loss 0.5809 (mask 0.1710 position 0.4098)  train Dice 0.836  next-centroid error 1.8 mm  250 s
+epoch 175/200  loss 0.5794 (mask 0.1717 position 0.4077)  train Dice 0.835  next-centroid error 1.8 mm  250 s
+epoch 176/200  loss 0.5875 (mask 0.1775 position 0.4100)  train Dice 0.830  next-centroid error 1.8 mm  250 s
+epoch 177/200  loss 0.5339 (mask 0.1624 position 0.3715)  train Dice 0.844  next-centroid error 1.7 mm  250 s
+epoch 178/200  loss 0.5721 (mask 0.1761 position 0.3960)  train Dice 0.831  next-centroid error 1.8 mm  250 s
+epoch 179/200  loss 0.5694 (mask 0.1718 position 0.3976)  train Dice 0.835  next-centroid error 1.7 mm  250 s
+epoch 180/200  loss 0.5274 (mask 0.1638 position 0.3636)  train Dice 0.843  next-centroid error 1.7 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.9265 sequential 0.9265  cut: zero_shot 0.9296 chain 0.9249 sequential 0.9245  chain length 8.5  250 s
+epoch 181/200  loss 0.5154 (mask 0.1566 position 0.3588)  train Dice 0.850  next-centroid error 1.6 mm  250 s
+epoch 182/200  loss 0.5638 (mask 0.1632 position 0.4006)  train Dice 0.843  next-centroid error 1.8 mm  251 s
+epoch 183/200  loss 0.4901 (mask 0.1573 position 0.3328)  train Dice 0.849  next-centroid error 1.5 mm  250 s
+epoch 184/200  loss 0.5281 (mask 0.1654 position 0.3627)  train Dice 0.841  next-centroid error 1.6 mm  250 s
+epoch 185/200  loss 0.4762 (mask 0.1557 position 0.3205)  train Dice 0.851  next-centroid error 1.5 mm  250 s
+epoch 186/200  loss 0.5309 (mask 0.1697 position 0.3611)  train Dice 0.837  next-centroid error 1.7 mm  250 s
+epoch 187/200  loss 0.5042 (mask 0.1568 position 0.3473)  train Dice 0.850  next-centroid error 1.6 mm  250 s
+epoch 188/200  loss 0.5120 (mask 0.1614 position 0.3507)  train Dice 0.845  next-centroid error 1.6 mm  250 s
+epoch 189/200  loss 0.5498 (mask 0.1696 position 0.3801)  train Dice 0.837  next-centroid error 1.7 mm  250 s
+epoch 190/200  loss 0.4770 (mask 0.1581 position 0.3189)  train Dice 0.848  next-centroid error 1.5 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.9325 sequential 0.9325  cut: zero_shot 0.9296 chain 0.9100 sequential 0.9098  chain length 8.6  250 s
+epoch 191/200  loss 0.5157 (mask 0.1648 position 0.3509)  train Dice 0.842  next-centroid error 1.6 mm  250 s
+epoch 192/200  loss 0.5057 (mask 0.1607 position 0.3450)  train Dice 0.846  next-centroid error 1.6 mm  250 s
+epoch 193/200  loss 0.4587 (mask 0.1523 position 0.3064)  train Dice 0.854  next-centroid error 1.4 mm  250 s
+epoch 194/200  loss 0.5080 (mask 0.1608 position 0.3472)  train Dice 0.846  next-centroid error 1.6 mm  250 s
+epoch 195/200  loss 0.4639 (mask 0.1555 position 0.3084)  train Dice 0.851  next-centroid error 1.5 mm  250 s
+epoch 196/200  loss 0.4823 (mask 0.1575 position 0.3248)  train Dice 0.849  next-centroid error 1.5 mm  251 s
+epoch 197/200  loss 0.4895 (mask 0.1554 position 0.3355)  train Dice 0.851  next-centroid error 1.5 mm  250 s
+epoch 198/200  loss 0.5322 (mask 0.1624 position 0.3699)  train Dice 0.844  next-centroid error 1.7 mm  250 s
+epoch 199/200  loss 0.4686 (mask 0.1508 position 0.3178)  train Dice 0.855  next-centroid error 1.5 mm  250 s
+epoch 200/200  loss 0.4993 (mask 0.1619 position 0.3374)  train Dice 0.844  next-centroid error 1.6 mm  | val ordered Dice (1.5 mm) full: zero_shot 0.9354 chain 0.9330 sequential 0.9330  cut: zero_shot 0.9296 chain 0.9326 sequential 0.9324  chain length 8.6  250 s
+evaluating on 18 val studies (0.7 mm), full scans + cuts 1..7
+  [1/18] 1.2.826.0.1.3680043.10633  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.924/0 cut 0.929  chain 0.917/2 cut 0.915  sequential 0.918/1 cut 0.916  chain 11  (28 s)
+  [2/18] 1.2.826.0.1.3680043.12281  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.661  chain 0.926/0 cut 0.750  sequential 0.927/0 cut 0.751  chain 10  (23 s)
+  [3/18] 1.2.826.0.1.3680043.15206  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.915/2 cut 0.910  chain 0.908/5 cut 0.902  sequential 0.909/5 cut 0.903  chain 11  (29 s)
+  [4/18] 1.2.826.0.1.3680043.1573  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.931  chain 0.925/0 cut 0.893  sequential 0.927/0 cut 0.894  chain 10  (28 s)
+  [5/18] 1.2.826.0.1.3680043.1868  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.920/1 cut 0.915  chain 0.915/3 cut 0.908  sequential 0.917/3 cut 0.909  chain 11  (25 s)
+  [6/18] 1.2.826.0.1.3680043.19021  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.935/0 cut 0.938  chain 0.933/0 cut 0.821  sequential 0.934/0 cut 0.821  chain 10  (34 s)
+  [7/18] 1.2.826.0.1.3680043.20647  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.911/2 cut 0.902  chain 0.905/4 cut 0.903  sequential 0.906/4 cut 0.904  chain 9  (19 s)
+  [8/18] 1.2.826.0.1.3680043.24606  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.923/1 cut 0.930  chain 0.921/1 cut 0.927  sequential 0.922/1 cut 0.928  chain 11  (43 s)
+  [9/18] 1.2.826.0.1.3680043.29425  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.921/0 cut 0.917  chain 0.922/0 cut 0.842  sequential 0.922/0 cut 0.842  chain 9  (29 s)
+  [10/18] 1.2.826.0.1.3680043.32434  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.934/0 cut 0.939  chain 0.930/0 cut 0.931  sequential 0.931/0 cut 0.932  chain 11  (46 s)
+  [11/18] 1.2.826.0.1.3680043.32436  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.902/4 cut 0.765  chain 0.889/7 cut 0.878  sequential 0.889/7 cut 0.878  chain 11  (28 s)
+  [12/18] 1.2.826.0.1.3680043.32658  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.933/0 cut 0.770  chain 0.927/0 cut 0.929  sequential 0.929/0 cut 0.931  chain 10  (24 s)
+  [13/18] 1.2.826.0.1.3680043.3376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.932/0 cut 0.804  chain 0.926/0 cut 0.923  sequential 0.927/0 cut 0.923  chain 12  (45 s)
+  [14/18] 1.2.826.0.1.3680043.5783  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.909/4 cut 0.913  chain 0.907/4 cut 0.801  sequential 0.908/4 cut 0.802  chain 10  (32 s)
+  [15/18] 1.2.826.0.1.3680043.6376  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.925/0 cut 0.922  chain 0.921/0 cut 0.924  sequential 0.922/0 cut 0.925  chain 10  (22 s)
+  [16/18] 1.2.826.0.1.3680043.780  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.780  chain 0.921/0 cut 0.780  sequential 0.922/0 cut 0.781  chain 9  (20 s)
+  [17/18] 1.2.826.0.1.3680043.8574  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.922/0 cut 0.929  chain 0.920/0 cut 0.926  sequential 0.921/0 cut 0.927  chain 10  (28 s)
+  [18/18] 1.2.826.0.1.3680043.8744  ordered Dice / failing vertebrae (full scan), mean ordered Dice of the cut scans: zero_shot 0.917/1 cut 0.777  chain 0.908/4 cut 0.778  sequential 0.910/3 cut 0.779  chain 9  (20 s)
+# Experiment 1: class-agnostic sequential vertebra head on the frozen TotalSegmentator decoder
+
+18 val studies at 0.7 mm. Class-agnostic labels (1 = top vertebra). full = whole scans; cut = the same scans ending halfway between vertebra j and j+1 (j = 1..7, C1/C2 .. C7/T1), 126 scans. Failing vertebra = Dice < 0.9; ordered = vertebra k vs vertebra k; matched = best one-to-one match (shape only); shifted = found but numbered wrongly; sliver_dropped = scans scored without a top vertebra that is < 25% visible.
+
+## full scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output
+zero_shot      18        0.9228        0.9228   0.9172     1.0       15             15        0            8               0
+chain          18        0.9177        0.9177   0.9110     1.0       30             30        0            9               0
+sequential     18        0.9189        0.9189   0.9120     1.0       28             28        0            9               0
+```
+
+- sequential vs zero_shot (full): ordered Dice -0.0039, better in 1, worse in 17 of 18 scans
+- chain vs zero_shot (full): ordered Dice -0.0051, better in 1, worse in 17 of 18 scans
+- sequential vs chain (full): ordered Dice +0.0012, better in 18, worse in 0 of 18 scans
+
+## cut scans
+
+```
+            scans  dice_ordered  dice_matched  dice_fg  top_ok  failing  failing_shape  shifted  wrong_count  sliver_dropped
+output
+zero_shot     126        0.8683        0.9042   0.8932  0.9524      122            110       26           60              47
+chain         126        0.8739        0.9014   0.8901  0.9762      161            143       26           65              51
+sequential    126        0.8748        0.9023   0.8907  0.9762      158            140       26           65              51
+```
+
+- sequential vs zero_shot (cut): ordered Dice +0.0065, better in 37, worse in 87 of 126 scans
+- chain vs zero_shot (cut): ordered Dice +0.0056, better in 33, worse in 92 of 126 scans
+- sequential vs chain (cut): ordered Dice +0.0009, better in 116, worse in 4 of 126 scans
+
+## Ordered Dice per cut (0 = full scan)
+
+```
+output  zero_shot   chain  sequential
+cut
+0          0.9228  0.9177      0.9189
+1          0.9224  0.8447      0.8458
+2          0.9182  0.9046      0.9058
+3          0.9208  0.8688      0.8699
+4          0.8172  0.8655      0.8664
+5          0.8688  0.8698      0.8703
+6          0.8641  0.8988      0.8995
+7          0.7666  0.8650      0.8657
+```

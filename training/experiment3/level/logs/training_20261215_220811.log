@@ -1,0 +1,281 @@
+training.py -s, then test.py (best checkpoint; TEST=1) (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== training.py -s: attempt 1/3 Tue Dec 15 10:08:11 PM AEDT 2026
+Uninstalled 1 package in 0.55ms
+Installed 1 package in 2ms
+building the level cache for 307 VerSe scans (4 processes)
+  25/307 (89 s)
+  50/307 (110 s)
+  75/307 (126 s)
+  100/307 (183 s)
+  125/307 (215 s)
+  150/307 (236 s)
+  175/307 (318 s)
+  200/307 (402 s)
+  225/307 (501 s)
+  250/307 (576 s)
+  275/307 (590 s)
+  300/307 (656 s)
+245 train / 62 val scans, out /home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level
+train: 245 scans, 3480 vertebrae (756 TotalSegmentator masks, 408 without label, 1624 touching a rib); landmarks in scan: {'skull': 52, 'sternum': 159, 'hip': 182, 'sacrum': 185}
+val: 62 scans, 908 vertebrae (191 TotalSegmentator masks, 103 without label, 426 touching a rib); landmarks in scan: {'skull': 12, 'sternum': 38, 'hip': 48, 'sacrum': 49}
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/rindoan/.netrc.
+wandb: Currently logged in as: rindoan (rindoan-deakin-university) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 37p8ukax
+wandb: Tracking run with wandb version 0.31.0
+wandb: Run data is saved locally in /home/rindoan/Documents/PhD/Code/segmentation/training/experiment3/level/wandb/run-20261215_221938-37p8ukax
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run level
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/37p8ukax
+parameters 6.96 M (shape encoder 3.72 M), 100 epochs x 250 iterations x ~48 vertebrae
+epoch 1/100  loss 1.4940 (crf 0.172)  train acc 0.755  104 s
+epoch 2/100  loss 0.5906 (crf 0.095)  train acc 0.932  102 s
+epoch 3/100  loss 0.4131 (crf 0.087)  train acc 0.949  103 s
+epoch 4/100  loss 0.3075 (crf 0.077)  train acc 0.960  102 s
+epoch 5/100  loss 0.2525 (crf 0.070)  train acc 0.962  | val: vertebrae 0.980, scans 0.952, sub-columns 0.946, transitional 0.910  * new best (val_score 0.9632)  102 s
+epoch 6/100  loss 0.1971 (crf 0.060)  train acc 0.972  102 s
+epoch 7/100  loss 0.1833 (crf 0.063)  train acc 0.969  101 s
+epoch 8/100  loss 0.1697 (crf 0.060)  train acc 0.974  103 s
+epoch 9/100  loss 0.1459 (crf 0.056)  train acc 0.976  101 s
+epoch 10/100  loss 0.1288 (crf 0.051)  train acc 0.979  | val: vertebrae 0.976, scans 0.935, sub-columns 0.939, transitional 0.892  101 s
+epoch 11/100  loss 0.1148 (crf 0.045)  train acc 0.980  101 s
+epoch 12/100  loss 0.1137 (crf 0.051)  train acc 0.982  101 s
+epoch 13/100  loss 0.0884 (crf 0.041)  train acc 0.986  102 s
+epoch 14/100  loss 0.1065 (crf 0.049)  train acc 0.980  103 s
+epoch 15/100  loss 0.1114 (crf 0.057)  train acc 0.981  | val: vertebrae 0.988, scans 0.968, sub-columns 0.979, transitional 0.946  * new best (val_score 0.9834)  102 s
+epoch 16/100  loss 0.0922 (crf 0.043)  train acc 0.984  101 s
+epoch 17/100  loss 0.0822 (crf 0.039)  train acc 0.984  101 s
+epoch 18/100  loss 0.0707 (crf 0.032)  train acc 0.987  102 s
+epoch 19/100  loss 0.0845 (crf 0.041)  train acc 0.983  100 s
+epoch 20/100  loss 0.0701 (crf 0.033)  train acc 0.986  | val: vertebrae 0.983, scans 0.968, sub-columns 0.970, transitional 0.922  101 s
+epoch 21/100  loss 0.0854 (crf 0.042)  train acc 0.985  102 s
+epoch 22/100  loss 0.0822 (crf 0.043)  train acc 0.986  102 s
+epoch 23/100  loss 0.0634 (crf 0.032)  train acc 0.987  101 s
+epoch 24/100  loss 0.0591 (crf 0.030)  train acc 0.989  104 s
+epoch 25/100  loss 0.0616 (crf 0.031)  train acc 0.989  | val: vertebrae 0.985, scans 0.968, sub-columns 0.979, transitional 0.934  106 s
+epoch 26/100  loss 0.0760 (crf 0.040)  train acc 0.987  105 s
+epoch 27/100  loss 0.0514 (crf 0.026)  train acc 0.989  106 s
+epoch 28/100  loss 0.0590 (crf 0.029)  train acc 0.987  107 s
+epoch 29/100  loss 0.0531 (crf 0.028)  train acc 0.990  106 s
+epoch 30/100  loss 0.0573 (crf 0.030)  train acc 0.989  | val: vertebrae 0.983, scans 0.968, sub-columns 0.971, transitional 0.922  105 s
+epoch 31/100  loss 0.0465 (crf 0.023)  train acc 0.991  105 s
+epoch 32/100  loss 0.0508 (crf 0.027)  train acc 0.991  105 s
+epoch 33/100  loss 0.0462 (crf 0.025)  train acc 0.992  106 s
+epoch 34/100  loss 0.0468 (crf 0.024)  train acc 0.991  106 s
+epoch 35/100  loss 0.0500 (crf 0.027)  train acc 0.991  | val: vertebrae 0.976, scans 0.952, sub-columns 0.976, transitional 0.892  106 s
+epoch 36/100  loss 0.0429 (crf 0.022)  train acc 0.993  106 s
+epoch 37/100  loss 0.0393 (crf 0.019)  train acc 0.994  107 s
+epoch 38/100  loss 0.0294 (crf 0.014)  train acc 0.995  106 s
+epoch 39/100  loss 0.0483 (crf 0.028)  train acc 0.991  105 s
+epoch 40/100  loss 0.0334 (crf 0.018)  train acc 0.994  | val: vertebrae 0.981, scans 0.952, sub-columns 0.969, transitional 0.916  106 s
+epoch 41/100  loss 0.0389 (crf 0.020)  train acc 0.992  106 s
+epoch 42/100  loss 0.0302 (crf 0.017)  train acc 0.994  107 s
+epoch 43/100  loss 0.0318 (crf 0.016)  train acc 0.995  105 s
+epoch 44/100  loss 0.0393 (crf 0.021)  train acc 0.992  107 s
+epoch 45/100  loss 0.0328 (crf 0.019)  train acc 0.994  | val: vertebrae 0.972, scans 0.952, sub-columns 0.968, transitional 0.910  105 s
+epoch 46/100  loss 0.0283 (crf 0.015)  train acc 0.994  106 s
+epoch 47/100  loss 0.0307 (crf 0.017)  train acc 0.995  107 s
+epoch 48/100  loss 0.0327 (crf 0.020)  train acc 0.994  105 s
+epoch 49/100  loss 0.0273 (crf 0.014)  train acc 0.994  102 s
+epoch 50/100  loss 0.0197 (crf 0.012)  train acc 0.996  | val: vertebrae 0.979, scans 0.952, sub-columns 0.968, transitional 0.904  101 s
+epoch 51/100  loss 0.0338 (crf 0.020)  train acc 0.994  101 s
+epoch 52/100  loss 0.0292 (crf 0.016)  train acc 0.995  101 s
+epoch 53/100  loss 0.0263 (crf 0.017)  train acc 0.996  102 s
+epoch 54/100  loss 0.0356 (crf 0.020)  train acc 0.994  102 s
+epoch 55/100  loss 0.0285 (crf 0.016)  train acc 0.995  | val: vertebrae 0.980, scans 0.952, sub-columns 0.973, transitional 0.910  101 s
+epoch 56/100  loss 0.0133 (crf 0.008)  train acc 0.998  102 s
+epoch 57/100  loss 0.0181 (crf 0.011)  train acc 0.996  101 s
+epoch 58/100  loss 0.0261 (crf 0.015)  train acc 0.995  102 s
+epoch 59/100  loss 0.0278 (crf 0.018)  train acc 0.995  102 s
+epoch 60/100  loss 0.0155 (crf 0.010)  train acc 0.997  | val: vertebrae 0.979, scans 0.952, sub-columns 0.966, transitional 0.904  102 s
+epoch 61/100  loss 0.0186 (crf 0.010)  train acc 0.997  102 s
+epoch 62/100  loss 0.0155 (crf 0.009)  train acc 0.997  101 s
+epoch 63/100  loss 0.0103 (crf 0.006)  train acc 0.998  102 s
+epoch 64/100  loss 0.0179 (crf 0.011)  train acc 0.997  102 s
+epoch 65/100  loss 0.0155 (crf 0.010)  train acc 0.998  | val: vertebrae 0.979, scans 0.952, sub-columns 0.966, transitional 0.904  102 s
+epoch 66/100  loss 0.0132 (crf 0.008)  train acc 0.997  101 s
+epoch 67/100  loss 0.0163 (crf 0.010)  train acc 0.996  102 s
+epoch 68/100  loss 0.0213 (crf 0.015)  train acc 0.996  102 s
+epoch 69/100  loss 0.0122 (crf 0.007)  train acc 0.998  101 s
+epoch 70/100  loss 0.0180 (crf 0.013)  train acc 0.998  | val: vertebrae 0.981, scans 0.952, sub-columns 0.971, transitional 0.916  102 s
+epoch 71/100  loss 0.0140 (crf 0.010)  train acc 0.998  102 s
+epoch 72/100  loss 0.0115 (crf 0.008)  train acc 0.997  103 s
+epoch 73/100  loss 0.0084 (crf 0.006)  train acc 0.999  102 s
+epoch 74/100  loss 0.0149 (crf 0.009)  train acc 0.997  101 s
+epoch 75/100  loss 0.0111 (crf 0.007)  train acc 0.998  | val: vertebrae 0.980, scans 0.952, sub-columns 0.968, transitional 0.910  102 s
+epoch 76/100  loss 0.0101 (crf 0.006)  train acc 0.998  102 s
+epoch 77/100  loss 0.0121 (crf 0.008)  train acc 0.998  102 s
+epoch 78/100  loss 0.0124 (crf 0.009)  train acc 0.999  101 s
+epoch 79/100  loss 0.0165 (crf 0.011)  train acc 0.997  101 s
+epoch 80/100  loss 0.0095 (crf 0.007)  train acc 0.999  | val: vertebrae 0.980, scans 0.952, sub-columns 0.969, transitional 0.910  101 s
+epoch 81/100  loss 0.0124 (crf 0.009)  train acc 0.998  101 s
+epoch 82/100  loss 0.0109 (crf 0.007)  train acc 0.998  101 s
+epoch 83/100  loss 0.0066 (crf 0.005)  train acc 0.999  103 s
+epoch 84/100  loss 0.0087 (crf 0.007)  train acc 0.998  107 s
+epoch 85/100  loss 0.0158 (crf 0.011)  train acc 0.997  | val: vertebrae 0.978, scans 0.952, sub-columns 0.970, transitional 0.898  106 s
+epoch 86/100  loss 0.0050 (crf 0.004)  train acc 0.999  106 s
+epoch 87/100  loss 0.0077 (crf 0.006)  train acc 0.999  106 s
+epoch 88/100  loss 0.0082 (crf 0.006)  train acc 0.999  107 s
+epoch 89/100  loss 0.0120 (crf 0.008)  train acc 0.998  106 s
+epoch 90/100  loss 0.0064 (crf 0.005)  train acc 0.999  | val: vertebrae 0.978, scans 0.952, sub-columns 0.970, transitional 0.898  105 s
+epoch 91/100  loss 0.0135 (crf 0.010)  train acc 0.999  106 s
+epoch 92/100  loss 0.0101 (crf 0.008)  train acc 0.998  106 s
+epoch 93/100  loss 0.0053 (crf 0.004)  train acc 0.999  106 s
+epoch 94/100  loss 0.0086 (crf 0.006)  train acc 0.999  102 s
+epoch 95/100  loss 0.0069 (crf 0.005)  train acc 0.999  | val: vertebrae 0.978, scans 0.952, sub-columns 0.970, transitional 0.898  102 s
+epoch 96/100  loss 0.0088 (crf 0.006)  train acc 0.999  105 s
+epoch 97/100  loss 0.0068 (crf 0.005)  train acc 0.999  106 s
+epoch 98/100  loss 0.0101 (crf 0.008)  train acc 0.998  106 s
+epoch 99/100  loss 0.0083 (crf 0.007)  train acc 0.999  106 s
+epoch 100/100  loss 0.0089 (crf 0.006)  train acc 0.999  | val: vertebrae 0.978, scans 0.952, sub-columns 0.970, transitional 0.898  106 s
+best model: epoch 15 (('val_score', 'val_scan_acc') (0.9833780090402607, 0.967741935483871)) -> /home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level/checkpoint_best.pth
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: uploading output.log
+wandb: 
+wandb: Run history:
+wandb:               epoch ▁▁▁▁▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇███
+wandb:                  lr ▄████████▇▇▇▇▇▆▆▆▅▅▅▅▄▄▄▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁
+wandb:             seconds ▃▄▂▂▃▃▃▁▂▃▇▇█▇▇█▇▇▆▃▂▂▃▃▂▃▃▃▂▃▃▁▂▂▄▇▇▇██
+wandb:           train_acc ▁▆▇▇▇███████████████████████████████████
+wandb:       train_bad_seq ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:          train_loss █▄▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      train_loss_crf █▅▆▅▅▄▅▄▄▄▄▃▃▄▃▃▂▂▂▂▂▂▂▂▁▁▂▂▂▁▁▁▁▂▁▁▁▁▁▁
+wandb: train_loss_junction █▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    train_loss_level █▆▄▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   train_loss_region █▄▂▂▂▂▁▁▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                  +7 ...
+wandb: 
+wandb: Run summary:
+wandb:          best_epoch 15
+wandb:          best_score 0.98338
+wandb:               epoch 100
+wandb:                  lr 0.0
+wandb:             seconds 105.8455
+wandb:           train_acc 0.99903
+wandb:       train_bad_seq 0
+wandb:          train_loss 0.0089
+wandb:      train_loss_crf 0.00611
+wandb: train_loss_junction 0.00132
+wandb:                 +10 ...
+wandb: 
+wandb: 🚀 View run level at: https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation/runs/37p8ukax
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/rindoan-deakin-university/segmentation
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261215_221938-37p8ukax/logs
+=== test.py -s: attempt 1/3 Wed Dec 16 01:14:31 AM AEDT 2026
+Uninstalled 1 package in 11ms
+Installed 1 package in 3ms
+building the level cache for 67 verse_test gt scans (4 processes)
+  25/67 (48 s)
+  50/67 (195 s)
+building the level cache for 67 verse_test stage1 scans (4 processes)
+  25/67 (43 s)
+  50/67 (195 s)
+building the level cache for 87 rsna gt scans (4 processes)
+  25/87 (6 s)
+  50/87 (13 s)
+  75/87 (19 s)
+building the level cache for 87 rsna stage1 scans (4 processes)
+  25/87 (6 s)
+  50/87 (13 s)
+  75/87 (18 s)
+/home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level/checkpoint_best.pth (epoch 15)
+  verse_test gt: 10/67 scans (7 s)
+  verse_test gt: 20/67 scans (14 s)
+  verse_test gt: 30/67 scans (34 s)
+  verse_test gt: 40/67 scans (59 s)
+  verse_test gt: 50/67 scans (79 s)
+  verse_test gt: 60/67 scans (94 s)
+# verse_test, gt vertebrae: level model vs zero-shot TotalSegmentator
+
+Run level, checkpoint best (epoch 15). 67 scans, 905 ground-truth vertebrae. Right = the level of the vertebra mask holding >= 50% of the ground-truth vertebra (TotalSegmentator: its label covering >= 50%).
+
+| | level model | zero-shot TotalSegmentator |
+|---|---|---|
+| vertebrae right | 808/905 (89.3 %) | 664/905 (73.4 %) |
+| scans all right | 44/67 (65.7 %) | 2/67 (3.0 %) |
+| vertebrae missed | 0/905 (0.0 %) | 7/905 (0.8 %) |
+| off by 1 level | 92/905 (10.2 %) | 220/905 (24.3 %) |
+| off by 2 levels | 5/905 (0.6 %) | 14/905 (1.5 %) |
+| mean probability of the true level | 0.892 | - |
+  verse_test stage1: 10/67 scans (7 s)
+  verse_test stage1: 20/67 scans (13 s)
+  verse_test stage1: 30/67 scans (32 s)
+  verse_test stage1: 40/67 scans (55 s)
+  verse_test stage1: 50/67 scans (79 s)
+  verse_test stage1: 60/67 scans (93 s)
+# verse_test, stage1 vertebrae: level model vs zero-shot TotalSegmentator
+
+Run level, checkpoint best (epoch 15). 67 scans, 905 ground-truth vertebrae. Right = the level of the vertebra mask holding >= 50% of the ground-truth vertebra (TotalSegmentator: its label covering >= 50%).
+
+| | level model | zero-shot TotalSegmentator |
+|---|---|---|
+| vertebrae right | 785/905 (86.7 %) | 664/905 (73.4 %) |
+| scans all right | 36/67 (53.7 %) | 2/67 (3.0 %) |
+| vertebrae missed | 0/905 (0.0 %) | 7/905 (0.8 %) |
+| off by 1 level | 110/905 (12.2 %) | 220/905 (24.3 %) |
+| off by 2 levels | 10/905 (1.1 %) | 14/905 (1.5 %) |
+| mean probability of the true level | 0.866 | - |
+# verse_test: level model vs zero-shot TotalSegmentator
+
+Run level, checkpoint best (epoch 15).
+
+| | vertebrae right | scans all right | transitional scans right | sub-columns: vertebrae right |
+|---|---|---|---|---|
+| zero-shot TotalSegmentator | 664/905 (73.4 %) | 2/67 (3.0 %) | 0/26 (0.0 %) | - |
+| level model, gt vertebrae | 808/905 (89.3 %) | 44/67 (65.7 %) | 20/26 (76.9 %) | 1446/1661 (87.1 %) |
+| level model, stage1 vertebrae | 785/905 (86.7 %) | 36/67 (53.7 %) | 17/26 (65.4 %) | - |
+
+  rsna gt: 10/87 scans (2 s)
+  rsna gt: 20/87 scans (4 s)
+  rsna gt: 30/87 scans (6 s)
+  rsna gt: 40/87 scans (9 s)
+  rsna gt: 50/87 scans (11 s)
+  rsna gt: 60/87 scans (13 s)
+  rsna gt: 70/87 scans (16 s)
+  rsna gt: 80/87 scans (17 s)
+# rsna, gt vertebrae: level model vs zero-shot TotalSegmentator
+
+Run level, checkpoint best (epoch 15). 87 scans, 829 ground-truth vertebrae. Right = the level of the vertebra mask holding >= 50% of the ground-truth vertebra (TotalSegmentator: its label covering >= 50%).
+
+| | level model | zero-shot TotalSegmentator |
+|---|---|---|
+| vertebrae right | 829/829 (100.0 %) | 829/829 (100.0 %) |
+| scans all right | 87/87 (100.0 %) | 87/87 (100.0 %) |
+| vertebrae missed | 0/829 (0.0 %) | 0/829 (0.0 %) |
+| off by 1 level | 0/829 (0.0 %) | 0/829 (0.0 %) |
+| off by 2 levels | 0/829 (0.0 %) | 0/829 (0.0 %) |
+| mean probability of the true level | 1.000 | - |
+  rsna stage1: 10/87 scans (2 s)
+  rsna stage1: 20/87 scans (3 s)
+  rsna stage1: 30/87 scans (5 s)
+  rsna stage1: 40/87 scans (7 s)
+  rsna stage1: 50/87 scans (9 s)
+  rsna stage1: 60/87 scans (10 s)
+  rsna stage1: 70/87 scans (12 s)
+  rsna stage1: 80/87 scans (13 s)
+# rsna, stage1 vertebrae: level model vs zero-shot TotalSegmentator
+
+Run level, checkpoint best (epoch 15). 87 scans, 829 ground-truth vertebrae. Right = the level of the vertebra mask holding >= 50% of the ground-truth vertebra (TotalSegmentator: its label covering >= 50%).
+
+| | level model | zero-shot TotalSegmentator |
+|---|---|---|
+| vertebrae right | 781/829 (94.2 %) | 829/829 (100.0 %) |
+| scans all right | 50/87 (57.5 %) | 87/87 (100.0 %) |
+| vertebrae missed | 5/829 (0.6 %) | 0/829 (0.0 %) |
+| off by 1 level | 42/829 (5.1 %) | 0/829 (0.0 %) |
+| off by 2 levels | 1/829 (0.1 %) | 0/829 (0.0 %) |
+| mean probability of the true level | 0.948 | - |
+# rsna: level model vs zero-shot TotalSegmentator
+
+Run level, checkpoint best (epoch 15).
+
+| | vertebrae right | scans all right | transitional scans right | sub-columns: vertebrae right |
+|---|---|---|---|---|
+| zero-shot TotalSegmentator | 829/829 (100.0 %) | 87/87 (100.0 %) | - | - |
+| level model, gt vertebrae | 829/829 (100.0 %) | 87/87 (100.0 %) | - | 1392/1416 (98.3 %) |
+| level model, stage1 vertebrae | 781/829 (94.2 %) | 50/87 (57.5 %) | - | - |
+
+=== finished Wed Dec 16 01:26:53 AM AEDT 2026: training exit 0, test exit 0

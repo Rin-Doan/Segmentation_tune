@@ -1,0 +1,266 @@
+test_set,mode,scan,level,pred,p_pred,kind,cause
+verse_test,gt,sub-verse024,T8,T7,0.8953,level model,"top of the scan: partial vertebrae, skipped level"
+verse_test,gt,sub-verse067,T12,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse067,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse067,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse067,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse067,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse067,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse088,T9,T8,1.0,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,T10,T9,1.0,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,T11,T10,1.0,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,T12,T11,1.0,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,L1,T12,0.9994,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,L2,L1,1.0,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,L3,L2,1.0,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,L4,L3,0.9997,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse088,L5,L4,0.9714,level model,rib found on L1: L1 called T12
+verse_test,gt,sub-verse252,T8,T9,0.9817,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,T9,T10,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,T10,T11,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,T11,T12,0.9994,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,T12,L1,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,L1,L2,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,L2,L3,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,L3,L4,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse252,L4,L5,0.9978,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse503_dir-ax,L4,L5,0.9743,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse507_dir-ax,T9,T10,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,T10,T11,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,T11,T12,0.9994,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,T12,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse507_dir-ax,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse524_dir-iso,L1,L2,0.7122,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse524_dir-iso,L2,L3,0.75,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse524_dir-iso,L3,L4,0.7651,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse524_dir-iso,L4,L5,0.8888,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse531,T10,T11,0.6158,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse531,T11,T12,0.9377,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse531,T12,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse531,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse531,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse531,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse531,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse531,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse544_dir-ax,T10,T11,0.8066,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse544_dir-ax,T11,T12,0.9917,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse552_dir-ax,L4,L5,0.9991,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse559,T7,T8,0.7055,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse559,T8,T9,0.993,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse559,T9,T10,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse559,T10,T11,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse559,T11,T12,0.9994,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse582_dir-iso,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse582_dir-iso,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse582_dir-iso,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse582_dir-iso,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse582_dir-iso,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse582_dir-iso,T13,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse591_dir-iso,L1,L2,0.5064,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse591_dir-iso,L2,L3,0.9941,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse591_dir-iso,L3,L4,0.9995,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse591_dir-iso,L4,L5,0.9978,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse594_dir-ax,L4,L5,0.9986,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse596_dir-ax,T7,T8,0.5462,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse596_dir-ax,T8,T9,0.9959,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse596_dir-ax,T9,T10,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse596_dir-ax,T10,T11,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse596_dir-ax,T11,T12,0.9994,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,gt,sub-verse601,L4,L5,0.8528,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse616_dir-iso,T9,T8,1.0,level model,top of the scan: partial vertebrae + 0.9 ml fragment
+verse_test,gt,sub-verse616_dir-iso,T10,T9,0.9993,level model,top of the scan: partial vertebrae + 0.9 ml fragment
+verse_test,gt,sub-verse627,L2,L3,0.5758,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse627,L3,L4,0.645,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse627,L4,L5,0.9984,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,gt,sub-verse635,T11,T12,0.9974,level model,tiny TotalSegmentator fragment (0.9 ml) taken as a vertebra
+verse_test,gt,sub-verse635,T12,T13,0.9974,level model,tiny TotalSegmentator fragment (0.9 ml) taken as a vertebra
+verse_test,gt,sub-verse636,T4,T5,0.837,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse636,T5,T6,0.9493,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse636,T6,T7,0.9598,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse636,T7,T8,0.9975,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse636,T8,T9,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse636,T9,T10,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse636,T10,T11,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse636,T11,T12,0.9994,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse642_dir-sag,T8,T9,0.9838,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse642_dir-sag,T9,T10,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse642_dir-sag,T10,T11,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse642_dir-sag,T11,T12,0.9994,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,gt,sub-verse646_dir-iso,T8,T9,0.9959,level model,first rib counted on C7: thoracic count one too high
+verse_test,gt,sub-verse646_dir-iso,T9,T10,1.0,level model,first rib counted on C7: thoracic count one too high
+verse_test,gt,sub-verse646_dir-iso,T10,T11,1.0,level model,first rib counted on C7: thoracic count one too high
+verse_test,gt,sub-verse646_dir-iso,T11,T12,1.0,level model,first rib counted on C7: thoracic count one too high
+verse_test,gt,sub-verse646_dir-iso,T12,T13,1.0,level model,first rib counted on C7: thoracic count one too high
+verse_test,gt,sub-verse803_dir-iso,L4,L5,0.9999,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-gl279_dir-ax,T3,T2,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+verse_test,stage1,sub-gl279_dir-ax,T4,T3,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-gl279_dir-ax,T5,T4,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-gl279_dir-ax,T6,T5,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-gl279_dir-ax,T7,T6,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-gl279_dir-ax,T8,T7,0.9997,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-gl279_dir-ax,L3,L2,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+verse_test,stage1,sub-gl279_dir-ax,L4,L3,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-gl279_dir-ax,L5,L4,0.9996,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-gl279_dir-ax,L6,L5,0.9974,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-verse067,T8,T9,0.9429,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,T9,T10,0.945,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,T10,T11,0.9532,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,T11,T12,0.9562,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,T12,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse067,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse070,L5,S1,1.0,segmentation,stage 1: vertebra replaced by the TotalSegmentator sacrum (TS calls it S1)
+verse_test,stage1,sub-verse088,T9,T8,1.0,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,T10,T9,1.0,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,T11,T10,1.0,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,T12,T11,1.0,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,L1,T12,0.9994,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,L2,L1,0.9999,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,L3,L2,0.9998,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,L4,L3,0.9992,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse088,L5,L4,0.949,level model,rib found on L1: L1 called T12
+verse_test,stage1,sub-verse252,T8,T9,0.9776,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,T9,T10,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,T10,T11,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,T11,T12,0.9994,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,T12,L1,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,L1,L2,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,L2,L3,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,L3,L4,1.0,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse252,L4,L5,0.9978,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse417_split-verse278,L5,S1,1.0,segmentation,stage 1: vertebra replaced by the TotalSegmentator sacrum (TS calls it S1)
+verse_test,stage1,sub-verse503_dir-ax,L4,L5,0.8515,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse507_dir-ax,T9,T10,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,T10,T11,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,T11,T12,0.9994,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,T12,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse507_dir-ax,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse524_dir-iso,L1,L2,0.9106,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse524_dir-iso,L2,L3,0.9334,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse524_dir-iso,L3,L4,0.9386,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse524_dir-iso,L4,L5,0.9776,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse531,T10,T11,0.5093,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse531,T11,T12,0.8513,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse531,T12,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse531,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse531,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse531,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse531,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse531,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse544_dir-ax,T10,T11,0.6528,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse544_dir-ax,T11,T12,0.9794,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse552_dir-ax,L4,L5,0.9986,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse559,T8,T9,0.9757,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse559,T9,T10,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse559,T10,T11,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse559,T11,T12,0.9994,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse564_dir-iso,L5,S1,1.0,segmentation,stage 1: vertebra replaced by the TotalSegmentator sacrum (TS calls it S1)
+verse_test,stage1,sub-verse582_dir-iso,L1,L2,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse582_dir-iso,L2,L3,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse582_dir-iso,L3,L4,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse582_dir-iso,L4,L5,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse582_dir-iso,L5,L6,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse582_dir-iso,T13,L1,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse586_dir-iso,L5,L4,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+verse_test,stage1,sub-verse586_dir-iso,L6,L5,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-verse591_dir-iso,L2,L3,0.9713,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse591_dir-iso,L3,L4,0.9968,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse591_dir-iso,L4,L5,0.9978,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse594_dir-ax,L2,L3,0.5804,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse594_dir-ax,L3,L4,0.7499,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse594_dir-ax,L4,L5,0.9983,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse596_dir-ax,T8,T9,0.9885,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse596_dir-ax,T9,T10,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse596_dir-ax,T10,T11,1.0,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse596_dir-ax,T11,T12,0.9994,level model,last thoracic rib not found (> 8 mm from the vertebra): last thoracic called L1
+verse_test,stage1,sub-verse597_dir-iso,L5,L6,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+verse_test,stage1,sub-verse601,L4,L5,0.745,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse615,L5,S1,1.0,segmentation,stage 1: vertebra replaced by the TotalSegmentator sacrum (TS calls it S1)
+verse_test,stage1,sub-verse616_dir-iso,T9,T8,0.9994,level model,top of the scan: partial vertebrae + 0.9 ml fragment
+verse_test,stage1,sub-verse616_dir-iso,T10,T9,0.9974,level model,top of the scan: partial vertebrae + 0.9 ml fragment
+verse_test,stage1,sub-verse627,L4,L5,0.9952,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+verse_test,stage1,sub-verse635,L4,L5,0.9998,level model,tiny TotalSegmentator fragment (0.9 ml) taken as a vertebra
+verse_test,stage1,sub-verse635,L5,S1,1.0,segmentation,stage 1: vertebra replaced by the TotalSegmentator sacrum (TS calls it S1)
+verse_test,stage1,sub-verse636,T3,T4,0.5322,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T4,T5,0.9578,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T5,T6,0.9881,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T6,T7,0.9896,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T7,T8,0.9992,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T8,T9,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T9,T10,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T10,T11,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse636,T11,T12,0.9994,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse642_dir-sag,T8,T9,0.9688,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse642_dir-sag,T9,T10,0.9999,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse642_dir-sag,T10,T11,1.0,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse642_dir-sag,T11,T12,0.9994,level model,"11 thoracic vertebrae (3 in train): last rib-bearing called T12, a mid-thoracic level skipped"
+verse_test,stage1,sub-verse642_dir-sag,L6,S1,1.0,segmentation,stage 1: vertebra replaced by the TotalSegmentator sacrum (TS calls it S1)
+verse_test,stage1,sub-verse644,L3,L4,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-verse644,L4,L5,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-verse644,L5,L6,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+verse_test,stage1,sub-verse646_dir-iso,T8,T9,0.9494,level model,first rib counted on C7: thoracic count one too high
+verse_test,stage1,sub-verse646_dir-iso,T9,T10,0.9996,level model,first rib counted on C7: thoracic count one too high
+verse_test,stage1,sub-verse646_dir-iso,T10,T11,0.9997,level model,first rib counted on C7: thoracic count one too high
+verse_test,stage1,sub-verse646_dir-iso,T11,T12,0.9997,level model,first rib counted on C7: thoracic count one too high
+verse_test,stage1,sub-verse646_dir-iso,T12,T13,0.9997,level model,first rib counted on C7: thoracic count one too high
+verse_test,stage1,sub-verse766_dir-ax,C5,C6,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+verse_test,stage1,sub-verse803_dir-iso,L4,L5,0.9998,level model,four lumbar vertebrae on the sacrum (none in train/val): last one called L5
+rsna,stage1,1.2.826.0.1.3680043.11988,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.1363,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.1480,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.15206,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.1542,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.1573,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.16092,T1,missed,nan,segmentation,stage 1: no instance holds >= 50 % of the vertebra
+rsna,stage1,1.2.826.0.1.3680043.19333,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.20120,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.20647,T2,missed,nan,segmentation,stage 1: no instance holds >= 50 % of the vertebra
+rsna,stage1,1.2.826.0.1.3680043.20928,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.21321,C6,C5,0.9659,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.2243,T2,T1,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.2243,T3,T2,0.9997,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.23904,C7,T1,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.23904,T1,T2,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.23904,T2,T3,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.23904,T3,T4,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.24140,C3,C4,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.24140,C4,C5,1.0,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.24140,C5,C6,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+rsna,stage1,1.2.826.0.1.3680043.24617,C3,C4,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+rsna,stage1,1.2.826.0.1.3680043.24891,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.25704,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.26979,C3,C4,0.9445,segmentation,stage 1: merged with / leaked into a neighbour
+rsna,stage1,1.2.826.0.1.3680043.26979,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.26990,C3,C4,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+rsna,stage1,1.2.826.0.1.3680043.26990,T3,missed,nan,segmentation,stage 1: no instance holds >= 50 % of the vertebra
+rsna,stage1,1.2.826.0.1.3680043.27016,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.28327,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.30067,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.30640,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.3168,T1,C7,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.32370,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.32436,C4,C5,0.8964,segmentation,stage 1: merged with / leaked into a neighbour
+rsna,stage1,1.2.826.0.1.3680043.32658,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.3882,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.3992,C3,C4,0.9672,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.3992,C4,C5,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+rsna,stage1,1.2.826.0.1.3680043.5002,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.5783,C6,C7,1.0,segmentation,stage 1: merged with / leaked into a neighbour
+rsna,stage1,1.2.826.0.1.3680043.5783,T3,T2,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.6078,T3,missed,nan,segmentation,stage 1: no instance holds >= 50 % of the vertebra
+rsna,stage1,1.2.826.0.1.3680043.6125,T1,C7,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.8024,T1,T3,0.9246,segmentation,stage 1: count shifted by a merged / split / extra instance
+rsna,stage1,1.2.826.0.1.3680043.8024,T2,T3,0.9246,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above
+rsna,stage1,1.2.826.0.1.3680043.8744,T2,missed,nan,segmentation,stage 1: no instance holds >= 50 % of the vertebra
+rsna,stage1,1.2.826.0.1.3680043.9926,T2,T1,1.0,segmentation,stage 1: bottom vertebra of the scan absorbed by the instance above

@@ -1,0 +1,18 @@
+{
+ "tta": true,
+ "components": {
+  "run": "components",
+  "checkpoint": "best",
+  "path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment2/components/components/checkpoint_best.pth",
+  "epoch": 80,
+  "mtime": 1797304281.6556075
+ },
+ "four_colour": {
+  "run": "four_colour",
+  "checkpoint": "best",
+  "path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/checkpoint_best.pth",
+  "epoch": 100,
+  "mtime": 1797304628.678016
+ },
+ "gpu": "NVIDIA GB10"
+}

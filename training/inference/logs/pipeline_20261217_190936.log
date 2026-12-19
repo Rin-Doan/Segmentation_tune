@@ -1,0 +1,179 @@
+pipeline: stages 2 (memory cap: systemd-run --user --scope -q -p MemoryMax=64G -p MemorySwapMax=0)
+=== stage2.py -s --level-run level_exp2_split: attempt 1/3 Thu Dec 17 07:09:36 PM AEDT 2026
+Uninstalled 1 package in 0.57ms
+Installed 1 package in 3ms
+level model /home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level_exp2_split/checkpoint_best.pth (epoch 45, skip only at a gap (SKIP_GAP 1.3)); landmarks run (/home/rindoan/Documents/PhD/Data/segmentation/inference/pipeline/stage2/landmarks); stage 1 masks /home/rindoan/Documents/PhD/Data/segmentation/inference/pipeline/stage1
+=== VerSe test: 67 of 67 studies to run -> /home/rindoan/Documents/PhD/Code/segmentation/training/inference/evaluation/pipeline/stage2/level_exp2_split/best/verse_test
+[1/67] sub-gl144 (normal): 11/11 vertebrae right, TS 9/11 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[2/67] sub-gl279_dir-ax (L6): 3/17 vertebrae right (T3->T2 T4->T3 T5->T4 T6->T5 T7->T6 T8->T7), TS 9/17 | 17 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[3/67] sub-verse024 (normal): 10/10 vertebrae right, TS 6/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[4/67] sub-verse067 (normal): 10/10 vertebrae right, TS 7/10 | 13 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[5/67] sub-verse070 (normal): 8/9 vertebrae right (L5->missed), TS 6/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[6/67] sub-verse083 (L6): 6/6 vertebrae right, TS 3/6 | 7 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[7/67] sub-verse085 (normal): 5/5 vertebrae right, TS 4/5 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[8/67] sub-verse088 (normal): 0/9 vertebrae right (T9->T8 T10->T9 T11->T10 T12->T11 L1->T12 L2->L1), TS 4/9 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[9/67] sub-verse108 (normal): 24/24 vertebrae right, TS 22/24 | 24 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[10/67] sub-verse113 (L6): 5/5 vertebrae right, TS 2/5 | 6 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[11/67] sub-verse252 (normal): 12/17 vertebrae right (T12->L1 L1->L2 L2->L3 L3->L4 L4->L5), TS 9/17 | 19 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[12/67] sub-verse260 (normal): 16/16 vertebrae right, TS 11/16 | 20 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[13/67] sub-verse410_split-verse227 (normal): 8/8 vertebrae right, TS 8/8 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[14/67] sub-verse410_split-verse267 (normal): 17/17 vertebrae right, TS 11/17 | 19 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[15/67] sub-verse417_split-verse277 (normal): 16/16 vertebrae right, TS 16/16 | 19 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[16/67] sub-verse417_split-verse278 (normal): 6/7 vertebrae right (L5->missed), TS 6/7 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[17/67] sub-verse503_dir-ax (normal): 6/6 vertebrae right, TS 4/6 | 7 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[18/67] sub-verse505 (L6): 10/10 vertebrae right, TS 7/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[19/67] sub-verse507_dir-ax (normal): 0/9 vertebrae right (T9->T10 T10->T11 T11->T12 T12->L1 L1->L2 L2->L3), TS 3/9 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[20/67] sub-verse522 (L6): 10/10 vertebrae right, TS 7/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[21/67] sub-verse524_dir-iso (normal): 18/18 vertebrae right, TS 16/18 | 20 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[22/67] sub-verse525_dir-sag (L6): 6/6 vertebrae right, TS 2/6 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[23/67] sub-verse529 (normal): 13/13 vertebrae right, TS 11/13 | 16 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[24/67] sub-verse530 (L6): 8/8 vertebrae right, TS 6/8 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[25/67] sub-verse531 (normal): 15/21 vertebrae right (T12->L1 L1->L2 L2->L3 L3->L4 L4->L5 L5->L6), TS 17/21 | 22 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[26/67] sub-verse532_dir-ax (L6): 9/9 vertebrae right, TS 6/9 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[27/67] sub-verse544_dir-ax (11T): 12/12 vertebrae right, TS 10/12 | 15 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[28/67] sub-verse549 (normal): 23/23 vertebrae right, TS 20/23 | 23 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[29/67] sub-verse551_dir-iso (L6): 17/17 vertebrae right, TS 14/17 | 18 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[30/67] sub-verse552_dir-ax (normal): 16/16 vertebrae right, TS 13/16 | 19 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[31/67] sub-verse559 (11T): 21/21 vertebrae right, TS 15/21 | 23 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[32/67] sub-verse560_dir-iso (L6): 18/18 vertebrae right, TS 15/18 | 20 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[33/67] sub-verse564_dir-iso (normal): 8/9 vertebrae right (L5->missed), TS 7/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[34/67] sub-verse565_dir-ax (L6): 10/10 vertebrae right, TS 7/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[35/67] sub-verse573 (normal): 23/23 vertebrae right, TS 21/23 | 23 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[36/67] sub-verse576 (L6): 18/18 vertebrae right, TS 14/18 | 19 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[37/67] sub-verse582_dir-iso (T13): 15/21 vertebrae right (L1->L2 L2->L3 L3->L4 L4->L5 L5->L6 T13->L1), TS 17/21 | 22 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[38/67] sub-verse584_dir-ax (normal): 8/8 vertebrae right, TS 6/8 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[39/67] sub-verse585 (L6): 25/25 vertebrae right, TS 22/25 | 25 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[40/67] sub-verse586_dir-iso (L6): 18/18 vertebrae right, TS 15/18 | 20 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[41/67] sub-verse590_dir-iso (normal): 3/8 vertebrae right (L1->T13 L2->L1 L3->L2 L4->L3 L5->L4), TS 4/8 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[42/67] sub-verse591_dir-iso (normal): 7/7 vertebrae right, TS 4/7 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[43/67] sub-verse594_dir-ax (normal): 9/9 vertebrae right, TS 7/9 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[44/67] sub-verse596_dir-ax (normal): 10/10 vertebrae right, TS 5/10 | 14 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[45/67] sub-verse597_dir-iso (L6): 8/8 vertebrae right, TS 6/8 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[46/67] sub-verse598 (L6): 18/18 vertebrae right, TS 16/18 | 20 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[47/67] sub-verse601 (T13): 17/17 vertebrae right, TS 6/17 | 19 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[48/67] sub-verse602_dir-iso (T13): 25/25 vertebrae right, TS 23/25 | 25 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[49/67] sub-verse604_dir-iso (L6): 9/9 vertebrae right, TS 5/9 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~1 min left
+[50/67] sub-verse609 (normal): 6/6 vertebrae right, TS 3/6 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[51/67] sub-verse614 (L6): 10/10 vertebrae right, TS 7/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[52/67] sub-verse615 (normal): 16/17 vertebrae right (L5->missed), TS 13/17 | 17 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[53/67] sub-verse616_dir-iso (normal): 5/9 vertebrae right (T9->T8 T10->T9 T11->T10 T12->T11), TS 5/9 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[54/67] sub-verse627 (normal): 8/8 vertebrae right, TS 6/8 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[55/67] sub-verse635 (normal): 7/8 vertebrae right (L5->missed), TS 0/8 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[56/67] sub-verse636 (11T): 5/17 vertebrae right (C7->T1 T1->T2 T2->T3 T3->T4 T4->T5 T5->T6), TS 9/17 | 18 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[57/67] sub-verse642_dir-sag (L6+11T): 5/20 vertebrae right (C5->C6 C6->C7 C7->T1 T1->T2 T2->T3 T3->T4), TS 7/20 | 20 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[58/67] sub-verse643 (normal): 10/10 vertebrae right, TS 6/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[59/67] sub-verse644 (normal): 21/24 vertebrae right (L3->L4 L4->L5 L5->L6), TS 19/24 | 25 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[60/67] sub-verse646_dir-iso (normal): 18/18 vertebrae right, TS 13/18 | 19 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[61/67] sub-verse647_dir-sag (normal): 9/9 vertebrae right, TS 7/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[62/67] sub-verse649_dir-sag (normal): 24/24 vertebrae right, TS 21/24 | 24 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[63/67] sub-verse650_dir-iso (normal): 10/10 vertebrae right, TS 7/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[64/67] sub-verse751_dir-sag (L6): 12/12 vertebrae right, TS 9/12 | 13 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[65/67] sub-verse766_dir-ax (normal): 22/24 vertebrae right (C4->missed C5->C6), TS 23/24 | 24 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[66/67] sub-verse803_dir-iso (normal): 16/16 vertebrae right, TS 13/16 | 18 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[67/67] sub-verse821 (normal): 16/16 vertebrae right, TS 13/16 | 18 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+=== RSNA2022 (external test set): 87 of 87 studies to run -> /home/rindoan/Documents/PhD/Code/segmentation/training/inference/evaluation/pipeline/stage2/level_exp2_split/best/rsna
+[1/87] 1.2.826.0.1.3680043.10633 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[2/87] 1.2.826.0.1.3680043.10921 (normal): 10/10 vertebrae right, TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[3/87] 1.2.826.0.1.3680043.11827 (normal): 11/11 vertebrae right, TS 11/11 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[4/87] 1.2.826.0.1.3680043.11988 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[5/87] 1.2.826.0.1.3680043.12281 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[6/87] 1.2.826.0.1.3680043.12292 (normal): 7/8 vertebrae right (T1->C7), TS 8/8 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[7/87] 1.2.826.0.1.3680043.12833 (normal): 11/11 vertebrae right, TS 11/11 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[8/87] 1.2.826.0.1.3680043.1363 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[9/87] 1.2.826.0.1.3680043.14267 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[10/87] 1.2.826.0.1.3680043.1480 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[11/87] 1.2.826.0.1.3680043.15206 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[12/87] 1.2.826.0.1.3680043.1542 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[13/87] 1.2.826.0.1.3680043.1573 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[14/87] 1.2.826.0.1.3680043.16092 (normal): 6/10 vertebrae right (C7->T1 T1->T2 T2->T3 T3->T4), TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[15/87] 1.2.826.0.1.3680043.16919 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[16/87] 1.2.826.0.1.3680043.17481 (normal): 9/9 vertebrae right, TS 9/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[17/87] 1.2.826.0.1.3680043.17960 (normal): 10/10 vertebrae right, TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[18/87] 1.2.826.0.1.3680043.18480 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[19/87] 1.2.826.0.1.3680043.1868 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[20/87] 1.2.826.0.1.3680043.18906 (normal): 8/8 vertebrae right, TS 8/8 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[21/87] 1.2.826.0.1.3680043.18935 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[22/87] 1.2.826.0.1.3680043.18968 (normal): 9/9 vertebrae right, TS 9/9 | 13 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[23/87] 1.2.826.0.1.3680043.19021 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[24/87] 1.2.826.0.1.3680043.19333 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[25/87] 1.2.826.0.1.3680043.19388 (normal): 9/9 vertebrae right, TS 9/9 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[26/87] 1.2.826.0.1.3680043.20120 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[27/87] 1.2.826.0.1.3680043.20647 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[28/87] 1.2.826.0.1.3680043.20928 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[29/87] 1.2.826.0.1.3680043.21321 (normal): 7/10 vertebrae right (C3->C4 C4->C5 C5->C6), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[30/87] 1.2.826.0.1.3680043.21651 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[31/87] 1.2.826.0.1.3680043.2243 (normal): 9/10 vertebrae right (C6->C7), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[32/87] 1.2.826.0.1.3680043.23904 (normal): 6/10 vertebrae right (C7->T2 T1->T3 T2->T4 T3->T5), TS 10/10 | 13 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[33/87] 1.2.826.0.1.3680043.24140 (normal): 9/10 vertebrae right (C5->missed), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[34/87] 1.2.826.0.1.3680043.24606 (normal): 10/10 vertebrae right, TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[35/87] 1.2.826.0.1.3680043.24617 (normal): 10/11 vertebrae right (C3->C4), TS 11/11 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[36/87] 1.2.826.0.1.3680043.24891 (normal): 9/10 vertebrae right (T1->T2), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[37/87] 1.2.826.0.1.3680043.25704 (normal): 8/9 vertebrae right (T1->T2), TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[38/87] 1.2.826.0.1.3680043.25833 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[39/87] 1.2.826.0.1.3680043.26068 (normal): 10/10 vertebrae right, TS 10/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[40/87] 1.2.826.0.1.3680043.26110 (normal): 10/10 vertebrae right, TS 10/10 | 14 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[41/87] 1.2.826.0.1.3680043.26442 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[42/87] 1.2.826.0.1.3680043.26492 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[43/87] 1.2.826.0.1.3680043.26498 (normal): 10/10 vertebrae right, TS 10/10 | 13 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[44/87] 1.2.826.0.1.3680043.26740 (normal): 9/9 vertebrae right, TS 9/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[45/87] 1.2.826.0.1.3680043.26898 (normal): 9/9 vertebrae right, TS 9/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[46/87] 1.2.826.0.1.3680043.26979 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[47/87] 1.2.826.0.1.3680043.26990 (normal): 9/10 vertebrae right (C3->C4), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[48/87] 1.2.826.0.1.3680043.27016 (normal): 7/9 vertebrae right (T1->T3 T2->T3), TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[49/87] 1.2.826.0.1.3680043.27292 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[50/87] 1.2.826.0.1.3680043.27752 (normal): 10/10 vertebrae right, TS 10/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[51/87] 1.2.826.0.1.3680043.28025 (normal): 10/10 vertebrae right, TS 10/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[52/87] 1.2.826.0.1.3680043.28327 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[53/87] 1.2.826.0.1.3680043.28665 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[54/87] 1.2.826.0.1.3680043.29425 (normal): 8/8 vertebrae right, TS 8/8 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[55/87] 1.2.826.0.1.3680043.30067 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[56/87] 1.2.826.0.1.3680043.30487 (normal): 10/10 vertebrae right, TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[57/87] 1.2.826.0.1.3680043.30524 (normal): 10/10 vertebrae right, TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[58/87] 1.2.826.0.1.3680043.30565 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[59/87] 1.2.826.0.1.3680043.30640 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[60/87] 1.2.826.0.1.3680043.31077 (normal): 10/10 vertebrae right, TS 10/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[61/87] 1.2.826.0.1.3680043.3168 (normal): 7/8 vertebrae right (T1->missed), TS 8/8 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[62/87] 1.2.826.0.1.3680043.32071 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[63/87] 1.2.826.0.1.3680043.32280 (normal): 8/8 vertebrae right, TS 8/8 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[64/87] 1.2.826.0.1.3680043.32370 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[65/87] 1.2.826.0.1.3680043.32434 (normal): 10/10 vertebrae right, TS 10/10 | 12 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[66/87] 1.2.826.0.1.3680043.32436 (normal): 10/11 vertebrae right (T4->missed), TS 11/11 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[67/87] 1.2.826.0.1.3680043.32590 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[68/87] 1.2.826.0.1.3680043.32658 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[69/87] 1.2.826.0.1.3680043.3376 (normal): 6/10 vertebrae right (C3->C4 C4->C5 C5->C6 C6->C7), TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[70/87] 1.2.826.0.1.3680043.3882 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[71/87] 1.2.826.0.1.3680043.3992 (normal): 8/8 vertebrae right, TS 8/8 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[72/87] 1.2.826.0.1.3680043.4202 (normal): 10/10 vertebrae right, TS 10/10 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[73/87] 1.2.826.0.1.3680043.4769 (normal): 9/9 vertebrae right, TS 9/9 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[74/87] 1.2.826.0.1.3680043.5002 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[75/87] 1.2.826.0.1.3680043.5671 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[76/87] 1.2.826.0.1.3680043.5782 (normal): 9/9 vertebrae right, TS 9/9 | 11 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[77/87] 1.2.826.0.1.3680043.5783 (normal): 8/10 vertebrae right (C6->C7 T3->T2), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[78/87] 1.2.826.0.1.3680043.6078 (normal): 9/10 vertebrae right (T3->missed), TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[79/87] 1.2.826.0.1.3680043.6125 (normal): 7/8 vertebrae right (T1->C7), TS 8/8 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[80/87] 1.2.826.0.1.3680043.6376 (normal): 9/10 vertebrae right (T3->T2), TS 10/10 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[81/87] 1.2.826.0.1.3680043.780 (normal): 8/8 vertebrae right, TS 8/8 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[82/87] 1.2.826.0.1.3680043.8024 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[83/87] 1.2.826.0.1.3680043.8330 (normal): 9/9 vertebrae right, TS 9/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[84/87] 1.2.826.0.1.3680043.8574 (normal): 10/10 vertebrae right, TS 10/10 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[85/87] 1.2.826.0.1.3680043.8744 (normal): 9/9 vertebrae right, TS 9/9 | 9 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[86/87] 1.2.826.0.1.3680043.8884 (normal): 9/9 vertebrae right, TS 9/9 | 10 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+[87/87] 1.2.826.0.1.3680043.9926 (normal): 8/9 vertebrae right (T2->T1), TS 9/9 | 8 vertebrae in the sequence | stage 2 nan s (landmarks reused, cache cached) | ~0 min left
+# Vertebra pipeline: CT -> stage 1 (vertebrae) -> stage 2 (levels)
+
+Stage 1 = stage1.py (shared frozen TotalSegmentator encoder, TS decoder + components decoder, 4 colours); stage 2 = stage2.py (landmark models, level model run level_exp2_split, checkpoint best). Details: stage1/<set>/summary.md, stage2/<run>/<checkpoint>/<set>/summary.md.
+
+| set | studies | stage 1: count ok | stage 1: clean kept vertebrae | stage 1: GT vertebrae detected | levels: vertebrae right | levels: scans all right | levels: transitional scans right | level model on GT vertebrae: scans all right | TotalSegmentator: scans all right |
+|---|---|---|---|---|---|---|---|---|---|
+| VerSe test | 67 | 0.537 | 0.983 | 0.996 | 810/905 (89.5 %) | 50/67 (74.6 %) | 22/26 (84.6 %) | 57/67 (85.1 %) | 2/67 (3.0 %) |
+| RSNA2022 (external test set) | 87 | 0.862 | 0.920 | 0.957 | 780/829 (94.1 %) | 51/87 (58.6 %) | - | 87/87 (100.0 %) | 87/87 (100.0 %) |
+
+## Time per study (seconds, CT file to level map in memory; stage 1 and stage 2 each time their own steps)
+
+| set | studies | stage 1 mean | stage 2 mean | total mean | total median | total p90 | total max |
+|---|---|---|---|---|---|---|---|
+
+Stage 2 resamples the CT to 1.5 mm again for the landmark models (stage 1 already does it for the TotalSegmentator encoder): sharing it would save the "landmarks: CT to 1.5 mm" step.
+
+=== finished Thu Dec 17 07:11:45 PM AEDT 2026: exit 0 
+NOTIFY=0: no email. Subject would be: DGX Spark: vertebra pipeline completed (stages 2)

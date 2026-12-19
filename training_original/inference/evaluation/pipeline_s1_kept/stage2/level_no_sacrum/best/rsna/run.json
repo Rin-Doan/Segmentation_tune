@@ -1,0 +1,41 @@
+{
+ "level_run": "level_no_sacrum",
+ "checkpoint": "best",
+ "epoch": 45,
+ "checkpoint_path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment3/level/level_no_sacrum/checkpoint_best.pth",
+ "checkpoint_mtime": 1797471613.694936,
+ "landmark_features": 37,
+ "decoder": "skip only at a gap (SKIP_GAP 1.3)",
+ "landmarks": "run",
+ "gpu": "NVIDIA GB10",
+ "stage1": {
+  "components": {
+   "run": "components_frozen_encoder",
+   "checkpoint": "best",
+   "path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment2/components/components_frozen_encoder/checkpoint_best.pth",
+   "epoch": 30,
+   "mtime": 1797379263.046228
+  },
+  "four_colour": {
+   "run": "four_colour",
+   "checkpoint": "best",
+   "path": "/home/rindoan/Documents/PhD/Data/segmentation/experiment2/four_colour/four_colour/checkpoint_best.pth",
+   "epoch": 100,
+   "mtime": 1797304628.678016
+  },
+  "totalsegmentator": {
+   "path": "/home/rindoan/Documents/PhD/Data/totalsegmentator_weights/Dataset292_TotalSegmentator_part2_vertebrae_1532subj/nnUNetTrainerNoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+   "mtime": 1688091094.0,
+   "encoder_tensors_identical": 96
+  },
+  "tta": true,
+  "design": "shared frozen TS encoder, TS decoder + components decoder, C1/C2/sacrum masked",
+  "mask_levels": [
+   "C1",
+   "C2",
+   "sacrum"
+  ],
+  "gpu": "NVIDIA GB10"
+ },
+ "scans": 87
+}

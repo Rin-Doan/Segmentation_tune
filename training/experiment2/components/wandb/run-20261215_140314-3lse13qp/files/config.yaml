@@ -1,0 +1,117 @@
+_wandb:
+    value:
+        cli_version: 0.31.0
+        e:
+            01a277a7-7994-78e3-9b57-fe743e44d9ed:
+                args:
+                    - -s
+                codePath: training/experiment2/components/training.py
+                codePathLocal: training.py
+                cpu:
+                    model: Cortex-A725
+                cpu_count: 20
+                cpu_count_logical: 20
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "4031871553536"
+                        used: "1632083746816"
+                email: doanvanngoctuong@gmail.com
+                executable: /home/rindoan/Documents/PhD/.venv/bin/python
+                git:
+                    commit: df6b9d8241e8d1e13db64cc9c4af12a991185028
+                    remote: git@github.com:Rin-Doan/Segmentation_tune.git
+                gpu: NVIDIA GB10
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Blackwell
+                      cudaCores: 6144
+                      name: NVIDIA GB10
+                      pciBusId: 0000000F:01:00.0
+                      uuid: GPU-0899e36d-4e49-4bd3-2297-24631eb5dba5
+                host: spark-b506
+                memory:
+                    total: "128517693440"
+                os: Linux-7.0.0-1025-nvidia-aarch64-with-glibc2.39
+                program: /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/components/training.py
+                python: CPython 3.12.3
+                root: /home/rindoan/Documents/PhD/Code/segmentation/training/experiment2/components
+                startedAt: "2026-12-15T03:03:14.066852Z"
+                writerId: 01a277a7-7994-78e3-9b57-fe743e44d9ed
+        m: []
+        python_version: 3.12.3
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 5
+                - 13
+                - 14
+                - 16
+                - 62
+            "4": 3.12.3
+            "5": 0.31.0
+            "12": 0.31.0
+            "13": linux-aarch64
+architecture:
+    value: 'TotalSegmentator (Dataset292) fine-tuned: CT -> body / arch / spinous'
+batch:
+    value: 2
+crop_margin_mm:
+    value: 160
+epochs:
+    value: 100
+experiment:
+    value: experiment2
+freeze_encoder:
+    value: false
+grad_clip:
+    value: 12
+init:
+    value: Dataset292_TotalSegmentator_part2_vertebrae_1532subj
+input:
+    value: CT (whole scan)
+iters_per_epoch:
+    value: 250
+labels:
+    value: 0 background, 1 body, 2 arch, 3 spinous, 255 ignore
+lr:
+    value: 0.01
+machine:
+    value: spark
+max_rotate_deg:
+    value: 20
+max_shift:
+    value: 40
+momentum:
+    value: 0.99
+n_train:
+    value: 222
+n_val:
+    value: 56
+p_fg:
+    value: 0.67
+p_mirror:
+    value: 0.5
+p_rotate:
+    value: 0.3
+p_scale:
+    value: 0.3
+patch:
+    value: 128
+scale_range:
+    value:
+        - 0.8
+        - 1.25
+seed:
+    value: 0
+spacing:
+    value: 1.5
+task:
+    value: vertebra parts (body / arch / spinous)
+warmup_epochs:
+    value: 5
+weight_decay:
+    value: 3e-05
