@@ -1,6 +1,6 @@
 # Run order: nnU-Net ResEnc L
 
-On the cluster. Paths are relative to the cluster copy of `Code/segmentation/baseline/models`. Submit every job
+On the cluster. Code is `/home/s222440401/project/segmentation/baseline/models`. Submit every job
 from its own folder. `<out>` = `/vast/s222440401/segmentation/baseline`. Settings and paper: [README.md](README.md).
 
 | step | folder | command | GPUs | needs |
@@ -17,9 +17,9 @@ Skip this if you did it for another baseline. Run it on a V100 node, with the sa
 scripts:
 
 ```bash
-srun --gres=gpu:v100:1 --qos=batch-short --time=00:10:00 --mem=8G --pty bash
+srun --gres=gpu:v100:1 --qos=interactive --time=00:10:00 --mem=8G --pty bash
 module purge; module load Anaconda3; source activate; conda activate segmentation
-cd <cluster copy>/Code/segmentation/baseline/models
+cd /home/s222440401/project/segmentation/baseline/models
 uv run python -c "import torch; print(torch.__version__, torch.cuda.get_arch_list(), torch.cuda.get_device_name(0))"
 exit
 ```
@@ -40,7 +40,7 @@ sbatch prepare_nnunet.sh
   - Do not submit it twice at the same time.
 - **To start sooner:** `sbatch prepare_nnunet.sh --plans nnUNetResEncUNetLPlans` prepares only this model's plans.
   A later run without `--plans` adds the others and skips what is done.
-- **Done when** `prepare_nnunet_<jobid>.out` shows `nnUNetResEncUNetLPlans: ready` and `exit 0`.
+- **Done when** `<out>/logs/prepare_nnunet_<jobid>.out` shows `nnUNetResEncUNetLPlans: ready` and `exit 0`.
 - **Writes** ~65 GB of raw data plus the preprocessed data: ~70–140 GB for this model's 0.7 mm plans, ~100–200 GB
   for all three plans.
 
@@ -56,7 +56,7 @@ sbatch training.sh
 - **Duration:** several jobs. nnU-Net Revisited reports 35 h on one A100.
 - **Progress:**
   - `squeue -u $USER` (job name `bl_resenc_l`);
-  - `training_<jobid>.out` (one per job);
+  - `<out>/logs/nnunet_resenc_l_training_<jobid>.out` (one per job);
   - nnU-Net's `training_log_*.txt` and `progress.png` in
     `<out>/nnUNet/nnUNet_results/Dataset701_VerSeOfficial/nnUNetTrainerBaseline__nnUNetResEncUNetLPlans__3d_fullres/fold_0/`.
 - **Done when** the log shows `nnU-Net ResEnc L: training finished` and `checkpoint_final.pth` is in that `fold_0/`.
@@ -70,8 +70,8 @@ sbatch test.sh
 
 - **Jobs:** 1 V100. Predicts level maps for VerSe test (113 scans) then RSNA2022 (87), and scores each set.
   Resumes by itself; job name `bl_resenc_l_test`.
-- **Done when** both `evaluation/results/nnunet_resenc_l/final/verse_test/summary.md` and
-  `evaluation/results/nnunet_resenc_l/final/rsna/summary.md` exist, under `baseline/models`.
+- **Done when** both `<out>/evaluation/results/nnunet_resenc_l/final/verse_test/summary.md` and
+  `<out>/evaluation/results/nnunet_resenc_l/final/rsna/summary.md` exist.
 - **Level maps:** `<out>/predictions/nnunet_resenc_l/final/<set>/`.
 - **Optional:** `sbatch test.sh --checkpoint best` uses the val-selected checkpoint. It writes to `.../best/...`
   folders.

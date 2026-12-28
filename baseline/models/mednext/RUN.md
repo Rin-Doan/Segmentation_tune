@@ -1,6 +1,6 @@
 # Run order: MedNeXt L (kernel 3)
 
-On the cluster. Paths are relative to the cluster copy of `Code/segmentation/baseline/models`. Submit every job
+On the cluster. Code is `/home/s222440401/project/segmentation/baseline/models`. Submit every job
 from its own folder. `<out>` = `/vast/s222440401/segmentation/baseline`. Settings and paper: [README.md](README.md).
 
 | step | folder | command | GPUs | needs |
@@ -19,9 +19,9 @@ Skip this if you did it for another baseline. Run it on a V100 node, with the sa
 scripts:
 
 ```bash
-srun --gres=gpu:v100:1 --qos=batch-short --time=00:10:00 --mem=8G --pty bash
+srun --gres=gpu:v100:1 --qos=interactive --time=00:10:00 --mem=8G --pty bash
 module purge; module load Anaconda3; source activate; conda activate segmentation
-cd <cluster copy>/Code/segmentation/baseline/models
+cd /home/s222440401/project/segmentation/baseline/models
 uv run python -c "import torch; print(torch.__version__, torch.cuda.get_arch_list(), torch.cuda.get_device_name(0))"
 exit
 ```
@@ -42,7 +42,7 @@ sbatch prepare_nnunet.sh
   - Do not submit it twice at the same time.
 - **To start sooner:** `sbatch prepare_nnunet.sh --plans nnUNetPlans_1mm128` prepares only the 1 mm plans of
   MedNeXt and Swin UNETR. A later run without `--plans` adds the others and skips what is done.
-- **Done when** `prepare_nnunet_<jobid>.out` shows `nnUNetPlans_1mm128: ready` and `exit 0`.
+- **Done when** `<out>/logs/prepare_nnunet_<jobid>.out` shows `nnUNetPlans_1mm128: ready` and `exit 0`.
 - **Writes** ~65 GB of raw data plus ~25–50 GB preprocessed at 1 mm (~100–200 GB for all three plans).
 
 ## 2. Train
@@ -57,7 +57,7 @@ sbatch training.sh
 - **Duration:** expect the longest chain of the baselines. nnU-Net Revisited reports 68 h on one A100.
 - **Progress:**
   - `squeue -u $USER` (job name `bl_mednext`);
-  - `training_<jobid>.out` (one per job);
+  - `<out>/logs/mednext_training_<jobid>.out` (one per job);
   - nnU-Net's `training_log_*.txt` and `progress.png` in
     `<out>/nnUNet/nnUNet_results/Dataset701_VerSeOfficial/nnUNetTrainerMedNeXtL3__nnUNetPlans_1mm128__3d_fullres/fold_0/`.
 - **Done when** the log shows `MedNeXt L (kernel 3): training finished` and `checkpoint_final.pth` is in that
@@ -72,8 +72,8 @@ sbatch test.sh
 
 - **Jobs:** 1 V100. Predicts level maps for VerSe test (113 scans) then RSNA2022 (87), and scores each set.
   Resumes by itself; job name `bl_mednext_test`.
-- **Done when** both `evaluation/results/mednext_l_k3/final/verse_test/summary.md` and
-  `evaluation/results/mednext_l_k3/final/rsna/summary.md` exist, under `baseline/models`.
+- **Done when** both `<out>/evaluation/results/mednext_l_k3/final/verse_test/summary.md` and
+  `<out>/evaluation/results/mednext_l_k3/final/rsna/summary.md` exist.
 - **Level maps:** `<out>/predictions/mednext_l_k3/final/<set>/`. These are SLoRD's input; once both sets are
   complete, `../slord/test.sh` can run.
 - **Optional:** `sbatch test.sh --checkpoint best` uses the val-selected checkpoint (`.../best/...` folders).

@@ -167,9 +167,11 @@ def main(argv=None):
         cdir = P.predictions_dir(paths, args.coarse, args.coarse_checkpoint, test_set)
         miss = [s for s in scans if C.find_volume(cdir, s) is None]
         if miss:
-            print(f'{len(miss)} of {len(scans)} coarse level maps missing in {cdir} (e.g. {miss[0]}): run the '
-                  f'{args.coarse} test first', flush=True)
-            return C.EXIT_STOP
+            # MedNeXt may still be training or testing. Exit 75 so run.sh / test.sh queue the next job
+            # instead of ending the chain (exit 2).
+            print(f'{len(miss)} of {len(scans)} coarse level maps missing in {cdir} (e.g. {miss[0]}): '
+                  f'waiting for the {args.coarse} test; exit {C.EXIT_RESUBMIT}', flush=True)
+            return C.EXIT_RESUBMIT
     try:
         refiner = Refiner(paths, args.checkpoint, args.device)
     except FileNotFoundError as e:

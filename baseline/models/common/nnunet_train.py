@@ -18,7 +18,8 @@ import torch
 
 from . import config as C
 from . import nnunet_setup as S
-from .jobs import add_watchdog_arg, free_port, single_threaded_torch, start_watchdog
+from .jobs import (add_watchdog_arg, ddp_worker_died, free_port, init_ddp, single_threaded_torch,
+                   start_watchdog)
 
 
 def parse_args(model, argv=None):
@@ -55,8 +56,7 @@ def _worker(rank, model, pretrained, world, device):
     from torch.backends import cudnn
     if world > 1:
         single_threaded_torch()             # a spawned process: torch's thread settings start from the defaults
-        dist.init_process_group('nccl', rank=rank, world_size=world)
-        torch.cuda.set_device(torch.device('cuda', rank))
+        init_ddp(rank, world)
     trainer = build_trainer(model, device)
     out = trainer.output_folder
     resume = [f for f in ('checkpoint_latest.pth', 'checkpoint_best.pth') if os.path.exists(os.path.join(out, f))]
@@ -83,6 +83,11 @@ def main(model, argv=None):
     deadline = C.Deadline(args.hours)
     spec = S.MODELS[model]
     n_gpu = 1 if args.device == 'cpu' else (args.gpus or max(1, torch.cuda.device_count()))
+    # Plans use batch 2. Some cluster nodes expose every GPU on the machine, and DDP then fails
+    # because the batch is smaller than the world size.
+    if n_gpu > 2:
+        print(f'{n_gpu} visible GPUs: using 2 for DDP (batch size 2)', flush=True)
+        n_gpu = 2
     S.set_env(paths, args.da_workers or max(2, C.n_cpus() // n_gpu - 1))
     S.require_ready(spec['plans'])
     out = os.path.join(S.results_dir(model), 'fold_0')
@@ -107,7 +112,13 @@ def main(model, argv=None):
         import torch.multiprocessing as mp
         os.environ['MASTER_ADDR'] = 'localhost'
         os.environ.setdefault('MASTER_PORT', str(free_port()))
-        mp.spawn(_worker, args=(model, pretrained, n_gpu, args.device), nprocs=n_gpu, join=True)
+        try:
+            mp.spawn(_worker, args=(model, pretrained, n_gpu, args.device), nprocs=n_gpu, join=True)
+        except Exception as e:
+            if ddp_worker_died(e):
+                print(f'{spec["title"]}: DDP worker aborted ({e}): exit {C.EXIT_RESUBMIT}', flush=True)
+                return C.EXIT_RESUBMIT
+            raise
     else:
         _worker(0, model, pretrained, 1, args.device)
     if os.path.exists(os.path.join(out, 'checkpoint_final.pth')):

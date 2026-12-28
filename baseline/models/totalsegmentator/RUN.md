@@ -1,6 +1,6 @@
 # Run order: TotalSegmentator (zero-shot and fine-tuned)
 
-On the cluster. Paths are relative to the cluster copy of `Code/segmentation/baseline/models`. Submit every job
+On the cluster. Code is `/home/s222440401/project/segmentation/baseline/models`. Submit every job
 from its own folder. `<out>` = `/vast/s222440401/segmentation/baseline`. Settings and paper: [README.md](README.md).
 
 There are two rows with separate chains. The zero-shot row needs no training and can run at any time.
@@ -28,9 +28,9 @@ Skip this if you did it for another baseline. Run it on a V100 node, with the sa
 scripts:
 
 ```bash
-srun --gres=gpu:v100:1 --qos=batch-short --time=00:10:00 --mem=8G --pty bash
+srun --gres=gpu:v100:1 --qos=interactive --time=00:10:00 --mem=8G --pty bash
 module purge; module load Anaconda3; source activate; conda activate segmentation
-cd <cluster copy>/Code/segmentation/baseline/models
+cd /home/s222440401/project/segmentation/baseline/models
 uv run python -c "import torch; print(torch.__version__, torch.cuda.get_arch_list(), torch.cuda.get_device_name(0))"
 exit
 ```
@@ -46,9 +46,9 @@ sbatch zero_shot.sh
 ```
 
 - **Jobs:** 1 V100, no training. Predicts level maps for VerSe test (113 scans) then RSNA2022 (87), and scores each
-  set. Resumes by itself; job name `bl_ts_zs`, log `zero_shot_<jobid>.out`.
-- **Done when** both `evaluation/results/totalsegmentator_zs/final/verse_test/summary.md` and
-  `evaluation/results/totalsegmentator_zs/final/rsna/summary.md` exist, under `baseline/models`.
+  set. Resumes by itself; job name `bl_ts_zs`, log `<out>/logs/totalsegmentator_zero_shot_<jobid>.out`.
+- **Done when** both `<out>/evaluation/results/totalsegmentator_zs/final/verse_test/summary.md` and
+  `<out>/evaluation/results/totalsegmentator_zs/final/rsna/summary.md` exist.
 - **Level maps:** `<out>/predictions/totalsegmentator_zs/final/<set>/`.
 
 ## F1. Prepare the nnU-Net data (shared by the four nnU-Net baselines)
@@ -63,7 +63,7 @@ sbatch prepare_nnunet.sh
   - Do not submit it twice at the same time.
 - **To start sooner:** `sbatch prepare_nnunet.sh --plans nnUNetPlans_TS` prepares only TotalSegmentator's 1.5 mm
   plans. A later run without `--plans` adds the others and skips what is done.
-- **Done when** `prepare_nnunet_<jobid>.out` shows `nnUNetPlans_TS: ready` and `exit 0`.
+- **Done when** `<out>/logs/prepare_nnunet_<jobid>.out` shows `nnUNetPlans_TS: ready` and `exit 0`.
 - **Writes** ~65 GB of raw data plus ~8–15 GB preprocessed at 1.5 mm (~100–200 GB for all three plans).
 
 ## F2. Fine-tune
@@ -78,7 +78,7 @@ sbatch training.sh
   `checkpoint_latest.pth`, exits 75 and queues the next job itself, up to 40 times.
 - **Progress:**
   - `squeue -u $USER` (job name `bl_ts_ft`);
-  - `training_<jobid>.out` (one per job);
+  - `<out>/logs/totalsegmentator_training_<jobid>.out` (one per job);
   - nnU-Net's `training_log_*.txt` and `progress.png` in
     `<out>/nnUNet/nnUNet_results/Dataset701_VerSeOfficial/nnUNetTrainerTSFinetune__nnUNetPlans_TS__3d_fullres/fold_0/`.
 - **Done when** the log shows `TotalSegmentator, fine-tuned: training finished` and `checkpoint_final.pth` is in
@@ -92,8 +92,8 @@ sbatch test.sh
 ```
 
 - **Jobs:** 1 V100. VerSe test then RSNA2022: level maps, then scores. Resumes by itself; job name `bl_ts_ft_test`.
-- **Done when** both `evaluation/results/totalsegmentator_ft/final/verse_test/summary.md` and
-  `evaluation/results/totalsegmentator_ft/final/rsna/summary.md` exist.
+- **Done when** both `<out>/evaluation/results/totalsegmentator_ft/final/verse_test/summary.md` and
+  `<out>/evaluation/results/totalsegmentator_ft/final/rsna/summary.md` exist.
 - **Level maps:** `<out>/predictions/totalsegmentator_ft/final/<set>/`.
 - **Optional:** `sbatch test.sh --checkpoint best` uses the val-selected checkpoint (`.../best/...` folders).
 

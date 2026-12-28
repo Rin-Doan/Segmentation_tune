@@ -1,5 +1,5 @@
 """Job helpers of the GPU training scripts (nnU-Net launcher, SLoRD): torch thread settings, the hang watchdog, a
-free port for DDP.
+free port for DDP, and NCCL process-group start.
 
 single_threaded_torch: on the GPU torch's own thread pool is switched off first, as nnU-Net's nnUNetv2_train does.
 Data loading processes are forked from the training process, and a fork after torch has used its OpenMP pool can
@@ -9,6 +9,10 @@ batchgeneratorsv2's fft_conv, no epoch ever started; 0 in 12 after the fix).
 start_watchdog: a job that hangs anyway (a stuck worker, a file system that stops answering) would sit until SLURM
 ends it, and the chain of jobs would stop there (no exit 75, no next job). The watchdog ends the process with exit 75
 when the training log has not changed for --watchdog-min minutes: the hang costs one job, the next one resumes.
+
+init_ddp: bind this rank to cuda:rank, then join the NCCL group. Calling init_process_group first leaves every rank
+on cuda:0; the first collective then hangs until NCCL's 10 min timeout (seen on the cluster: MedNeXt and nnU-Net
+ResEnc L, both ranks waiting on ALLGATHER of 1 element).
 """
 import glob
 import os
@@ -64,3 +68,19 @@ def free_port():
     port = s.getsockname()[1]
     s.close()
     return port
+
+
+def init_ddp(rank, world):
+    """set_device(rank), then NCCL init_process_group with that device_id. world is unused except as a reminder
+    that this is only called for DDP (world > 1)."""
+    import torch
+    import torch.distributed as dist
+    torch.cuda.set_device(rank)
+    dist.init_process_group('nccl', rank=rank, world_size=world, device_id=torch.device('cuda', rank))
+    print(f'DDP rank {rank}/{world} on cuda:{rank} ({torch.cuda.get_device_name(rank)})', flush=True)
+
+
+def ddp_worker_died(exc):
+    """True when a spawned DDP worker was aborted (NCCL timeout raises SIGABRT). Those jobs should exit 75."""
+    text = str(exc)
+    return 'SIGABRT' in text or 'NCCL' in text or 'collective' in text.lower()

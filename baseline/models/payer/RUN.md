@@ -1,9 +1,10 @@
 # Run order: Payer et al. 2020
 
-On the cluster. Paths are relative to the cluster copy of `Code/segmentation/baseline/models`. Submit every job
+On the cluster. Code is `/home/s222440401/project/segmentation/baseline/models`. Submit every job
 from its own folder. `<out>` = `/vast/s222440401/segmentation/baseline`. Settings and paper: [README.md](README.md).
 
-Payer runs in its own environment (TensorFlow 2.15, `payer/.venv`), not the project's torch environment. The torch
+Payer runs in its own environment (TensorFlow 2.15,
+`/vast/s222440401/segmentation/baseline/payer_venv`), not the project's torch environment. The torch
 check of the other baselines does not apply.
 
 | step | folder | command | GPUs | needs |
@@ -19,13 +20,16 @@ check of the other baselines does not apply.
 
 ```bash
 module purge; module load Anaconda3; source activate; conda activate segmentation    # as the job scripts, for uv
-cd <cluster copy>/Code/segmentation/baseline/models/payer
+cd /home/s222440401/project/segmentation/baseline/models/payer
+export UV_CACHE_DIR=/vast/s222440401/.cache/uv
+export UV_PROJECT_ENVIRONMENT=/vast/s222440401/segmentation/baseline/payer_venv
 uv sync
 uv run python -c "import tensorflow as tf; print(tf.__version__)"                       # 2.15.1
 ```
 
-- `uv sync` installs TensorFlow 2.15.1 and the CUDA 12.2 libraries from pip into `payer/.venv`, plus Python 3.11
-  if the node has none. That is several GB, so run it where there is internet.
+- `uv sync` installs TensorFlow 2.15.1 and the CUDA 12.2 libraries from pip into
+  `/vast/s222440401/segmentation/baseline/payer_venv`, plus Python 3.11 if the node has none. That is several GB,
+  so run it where there is internet. Skip this if that folder already has `bin/python`.
 - The jobs then run `uv run` in this folder and use that environment.
 
 ## 1. Prepare
@@ -39,7 +43,8 @@ sbatch prepare.sh
   - the 141 train + 120 val scans with labels and landmarks;
   - the test inputs `images_verse_test/` (113) and `images_rsna/` (87);
   - the setup files.
-- **Jobs:** CPU work, 8 workers, resumable; job name `bl_payer_prep`, log `prepare_<jobid>.out`.
+- **Jobs:** CPU work, 8 workers, resumable; job name `bl_payer_prep`, log
+  `<out>/logs/payer_prepare_<jobid>.out`.
 - **Done when** the log ends with a JSON block containing `"complete": true` and `exit 0`, and
   `<out>/payer/verse2020_dataset/prepare.json` exists. Size: ~30 GB.
 
@@ -65,7 +70,7 @@ Then delete the check's outputs:
 - `<out>/payer/runs/*_iters300`;
 - `<out>/payer/inference/final_iters300`;
 - `<out>/predictions/payer_iters300`;
-- `evaluation/results/payer_iters300`.
+- `<out>/evaluation/results/payer_iters300`.
 
 ## 3. Train the three networks
 
@@ -87,7 +92,7 @@ sbatch training.sh
   ```
 
 - **Progress:**
-  - `training_<jobid>.out` (`=== <stage>: iteration ...` lines);
+  - `<out>/logs/payer_training_<jobid>.out` (`=== <stage>: iteration ...` lines);
   - `<out>/payer/runs/<stage>/train.csv` (every 100 iterations);
   - checkpoints `<out>/payer/runs/<stage>/weights/ckpt-<iteration>` (every 5,000).
 - **Done when** all three `done.json` files exist:
@@ -109,8 +114,8 @@ sbatch test.sh
   itself; job name `bl_payer_test`.
 - **It stops at once (exit 2)** if a `done.json` is missing (`not every stage is trained`) or if a test input is
   missing (`... inputs missing ...: run prepare.py`).
-- **Done when** both `evaluation/results/payer/final/verse_test/summary.md` and
-  `evaluation/results/payer/final/rsna/summary.md` exist, under `baseline/models`.
+- **Done when** both `<out>/evaluation/results/payer/final/verse_test/summary.md` and
+  `<out>/evaluation/results/payer/final/rsna/summary.md` exist.
 - **Outputs:**
   - level maps: `<out>/predictions/payer/final/<set>/`;
   - work files of the stages: `<out>/payer/inference/final/<set>/`.

@@ -38,10 +38,15 @@ The code needs TensorFlow with Keras 2. This folder is therefore its own uv proj
 Install it once on a login node, which has internet (several GB, mostly the CUDA libraries):
 
 ```bash
-cd baseline/models/payer && uv sync
+cd /home/s222440401/project/segmentation/baseline/models/payer
+UV_CACHE_DIR=/vast/s222440401/.cache/uv \
+UV_PROJECT_ENVIRONMENT=/vast/s222440401/segmentation/baseline/payer_venv \
+uv sync
 ```
 
-The SLURM scripts run `uv run <script>.py -c` in this folder, so they use `payer/.venv`, not the main environment.
+The SLURM scripts run `uv run <script>.py -c` in this folder with
+`UV_PROJECT_ENVIRONMENT=/vast/s222440401/segmentation/baseline/payer_venv`, not the main environment and not a
+`.venv` under the home directory.
 The scripts import `../common` (config, evaluate, jobs), which needs only numpy, scipy and nibabel.
 
 ## Run order (cluster, `-c` is the default)

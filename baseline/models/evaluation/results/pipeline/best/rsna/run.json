@@ -6,5 +6,7 @@
   "pred_dir": "/home/rindoan/Documents/PhD/Data/segmentation/training_original/inference/pipeline/stage2/levels/level_no_sacrum_official/best/rsna",
   "scored": 87,
   "missing": [],
-  "time": "2026-12-18 16:42:30"
+  "time": "2026-12-18 16:42:30",
+  "drop_last_vertebra": true,
+  "rescored_from": "stored per-vertebra rows; level maps not on this cluster"
 }

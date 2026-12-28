@@ -30,7 +30,8 @@ import torch.nn.functional as F
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from common import config as C                                                     # noqa: E402
-from common.jobs import add_watchdog_arg, free_port, single_threaded_torch, start_watchdog   # noqa: E402
+from common.jobs import (add_watchdog_arg, ddp_worker_died, free_port, init_ddp,              # noqa: E402
+                         single_threaded_torch, start_watchdog)
 from slord import data as D                                                        # noqa: E402
 from slord import geometry as G                                                    # noqa: E402
 from slord.network import SLoRD, n_params                                          # noqa: E402
@@ -186,8 +187,7 @@ def worker(rank, world, args, paths, deadline_end):
     from torch.nn.parallel import DistributedDataParallel as DDP
     if world > 1:
         single_threaded_torch()
-        dist.init_process_group('nccl', rank=rank, world_size=world)
-        torch.cuda.set_device(rank)
+        init_ddp(rank, world)
     device = torch.device(args.device if args.device == 'cpu' else f'cuda:{rank}' if world > 1 else args.device)
     torch.backends.cudnn.benchmark = True
     out = run_dir(paths)
@@ -314,6 +314,11 @@ def main(argv=None):
         return C.EXIT_STOP
     os.makedirs(out, exist_ok=True)
     world = 1 if args.device == 'cpu' else (args.gpus or max(1, torch.cuda.device_count()))
+    # The recipe is 2 GPUs x batch 8. Some cluster nodes expose every GPU, and SLURM has also
+    # allocated 4 GPUs to a 2-GPU request; keep the published split.
+    if world > 2:
+        print(f'{world} visible GPUs: using 2 for DDP (batch {args.batch})', flush=True)
+        world = 2
     if args.batch % world:
         print(f'--batch {args.batch} is not divisible by {world} GPUs', flush=True)
         return C.EXIT_STOP
@@ -323,7 +328,13 @@ def main(argv=None):
         import torch.multiprocessing as mp
         os.environ['MASTER_ADDR'] = 'localhost'
         os.environ.setdefault('MASTER_PORT', str(free_port()))
-        mp.spawn(worker, args=(world, args, paths, end), nprocs=world, join=True)
+        try:
+            mp.spawn(worker, args=(world, args, paths, end), nprocs=world, join=True)
+        except Exception as e:
+            if ddp_worker_died(e):
+                print(f'SLoRD: DDP worker aborted ({e}): exit {C.EXIT_RESUBMIT}', flush=True)
+                return C.EXIT_RESUBMIT
+            raise
     else:
         worker(0, 1, args, paths, end)
     if os.path.exists(final):

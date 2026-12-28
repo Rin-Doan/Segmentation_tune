@@ -45,9 +45,19 @@ def parse_args():
     return p.parse_args()
 
 
-def compare(test_set):
+def compare(test_set, paths=None):
     rows = []
-    for d in sorted(glob.glob(os.path.join(E.RESULTS_DIR, '*', '*', test_set))):
+    roots = [E.results_root(paths)]
+    if E.RESULTS_DIR not in roots:
+        roots.append(E.RESULTS_DIR)          # pipeline rows already scored in the code tree
+    seen, found = set(), []
+    for root in roots:
+        found += sorted(glob.glob(os.path.join(root, '*', '*', test_set)))
+    for d in found:
+        key = tuple(d.split(os.sep)[-3:])
+        if key in seen:
+            continue
+        seen.add(key)
         method, checkpoint = d.split(os.sep)[-3], d.split(os.sep)[-2]
         if not os.path.exists(os.path.join(d, 'per_scan.csv')):
             continue
@@ -64,18 +74,33 @@ def compare(test_set):
          f'predicted label on >= {E.MIN_SHARE:.0%} of a ground-truth vertebra is its level; whole = label-blind '
          'Hungarian Dice (detected >= 0.5); Dice / Hausdorff / id rate = VerSe metrics of the same label. '
          'Trained on the official VerSe split (train 141 / val 120), tested on the '
-         f'{n_max} scans of this set.', '',
+         f'{n_max} scans of this set.'
+         + (' RSNA2022: the most caudal ground-truth vertebra of each study is left out of the scores.'
+            if test_set == 'rsna' else ''), '',
          '| method | checkpoint | scans | ' + ' | '.join(keys) + ' |', '|---|---|---|' + '---|' * len(keys)]
     for _, method, checkpoint, vr, sr, info in rows:
         h = E.headline(vr, sr)
         flag = '' if len(sr) == n_max else ' (incomplete)'
         L.append(f'| {TITLES.get(method, method)} | {checkpoint} | {len(sr)}{flag} | ' +
                  ' | '.join(h[k] for k in keys) + ' |')
-    out = os.path.join(C.MODELS_DIR, 'evaluation', f'comparison_{test_set}.md')
-    with open(out, 'w') as f:
-        f.write('\n'.join(L) + '\n')
-    print(f'comparison -> {out}', flush=True)
-    return out
+    text = '\n'.join(L) + '\n'
+    outs = []
+    if paths and paths.get('eval'):
+        outs.append(os.path.join(paths['eval'], f'comparison_{test_set}.md'))
+    code_out = os.path.join(C.MODELS_DIR, 'evaluation', f'comparison_{test_set}.md')
+    if code_out not in outs:
+        outs.append(code_out)
+    written = None
+    for out in outs:
+        try:
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            with open(out, 'w') as f:
+                f.write(text)
+            print(f'comparison -> {out}', flush=True)
+            written = out
+        except OSError as e:
+            print(f'comparison not written to {out}: {e}', flush=True)
+    return written
 
 
 def main():
@@ -97,7 +122,7 @@ def main():
                            scans, pred_dir)
     if args.compare or not args.method:
         for test_set in args.sets:
-            compare(test_set)
+            compare(test_set, paths)
 
 
 if __name__ == '__main__':

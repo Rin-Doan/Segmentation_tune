@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH --job-name="bl_swin"
-#SBATCH --output=training_%j.out
-#SBATCH --error=training_%j.err
+#SBATCH --output=/vast/s222440401/segmentation/baseline/logs/swin_unetr_training_%j.out
+#SBATCH --error=/vast/s222440401/segmentation/baseline/logs/swin_unetr_training_%j.err
 #SBATCH --nodes=1
 #SBATCH --gres=gpu:v100:2
 #SBATCH --exclude=v100-f-07
@@ -12,7 +12,11 @@
 #SBATCH --mail-type=ALL
 #SBATCH --mail-user=s222440401@deakin.edu.au
 # Train Swin UNETR (nnU-Net v2 trainer, DDP on the 2 GPUs).
-# Submit from this folder: sbatch training.sh [extra arguments of training.py]. Runs uv run training.py -c; when the job's time runs out the
-# script saves, exits 75 and this file queues the next job (../common/slurm_job.sh), which resumes.
-source ../common/slurm_job.sh
+# Runs ../prepare_nnunet.py --plans nnUNetPlans_1mm128 when those plans are not ready, then training.py.
+# Submit from this folder: sbatch training.sh [extra arguments of training.py].
+# Exit 75 queues the next job (../common/slurm_job.sh), which resumes.
+cd "${SLURM_SUBMIT_DIR:-.}" || exit 2
+source /home/s222440401/project/segmentation/baseline/models/common/slurm_job.sh
+begin_job
+ensure_nnunet_plans nnUNetPlans_1mm128 training.sh "$@"
 run_and_requeue training.py training.sh "$@"

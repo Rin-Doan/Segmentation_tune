@@ -22,13 +22,13 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS_DIR = os.path.dirname(HERE)                                   # baseline/models
-SEGMENTATION_DIR = os.path.dirname(os.path.dirname(MODELS_DIR))      # Code/segmentation
+SEGMENTATION_DIR = os.path.dirname(os.path.dirname(MODELS_DIR))      # .../segmentation  (cluster: /home/s222440401/project/segmentation)
 SPLIT_CSV = os.path.join(MODELS_DIR, 'split.csv')
 SOURCE_SPLITS = (os.path.join(SEGMENTATION_DIR, 'training_original', 'experiment2', 'split.csv'),
                  os.path.join(SEGMENTATION_DIR, 'training_original', 'experiment3', 'level', 'split.csv'))
 
 SPARK_DATA = '/home/rindoan/Documents/PhD/Data'
-CLUSTER_DATA = '/vast/s222440401'       # edit to the cluster layout
+CLUSTER_DATA = '/vast/s222440401'       # this cluster: /vast/s222440401 (same tree as /scratch/s222440401)
 TS_FOLDER = ('Dataset292_TotalSegmentator_part2_vertebrae_1532subj/nnUNetTrainerNoMirroring__nnUNetPlans__3d_fullres')
 PATHS = {
     'spark': dict(
@@ -39,7 +39,8 @@ PATHS = {
                   comp=f'{SPARK_DATA}/RSNA2022_components/segmentations_nii'),
         ts=f'{SPARK_DATA}/totalsegmentator_weights/{TS_FOLDER}',
         pipeline=f'{SPARK_DATA}/segmentation/training_original/inference/pipeline/stage2/levels',
-        out=f'{SPARK_DATA}/segmentation/baseline'),
+        out=f'{SPARK_DATA}/segmentation/baseline',
+        eval=os.path.join(MODELS_DIR, 'evaluation')),
     'cluster': dict(
         verse=dict(image=f'{CLUSTER_DATA}/Verse_validation/images_nii', gt=f'{CLUSTER_DATA}/Verse_validation/segmentations_nii',
                    comp=f'{CLUSTER_DATA}/VerSe_components/segmentations_nii'),
@@ -47,7 +48,8 @@ PATHS = {
                   comp=f'{CLUSTER_DATA}/RSNA2022_components/segmentations_nii'),
         ts=f'{CLUSTER_DATA}/totalsegmentator_weights/{TS_FOLDER}',
         pipeline=f'{CLUSTER_DATA}/segmentation/training_original/inference/pipeline/stage2/levels',
-        out=f'{CLUSTER_DATA}/segmentation/baseline'),
+        out=f'{CLUSTER_DATA}/segmentation/baseline',
+        eval=f'{CLUSTER_DATA}/segmentation/baseline/evaluation'),
 }
 
 SRC_SPACING = 0.7                       # mm, the prepared scans

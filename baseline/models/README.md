@@ -49,15 +49,25 @@ paper and why.
   - levels right per vertebra and per scan, and transitional scans;
   - label-blind whole-vertebra Dice and detection;
   - VerSe Dice, Hausdorff distance and identification rate.
+  - RSNA2022: the most caudal ground-truth vertebra of each study is left out of the scores.
 
   `evaluation/evaluate.py --compare` writes the tables `evaluation/comparison_<set>.md`. They already hold the
   pipeline's row.
 
 ## Running on the cluster (`-c`, the default of every script)
 
-Every step is a SLURM script in its folder. Submit it from that folder (`cd <folder> && sbatch <script>.sh`):
-- The header is the one of training_original's cluster jobs: V100s, 1-day `batch-short` jobs, 100 GB, 10 CPUs.
+Cluster layout:
+- code: `/home/s222440401/project/segmentation/baseline/models`
+- data: `/vast/s222440401/{Verse_validation,agg_data,totalsegmentator_weights}`
+- outputs and job logs: `/vast/s222440401/segmentation/baseline` (`logs/`, `evaluation/`, `nnUNet/`, `predictions/`)
+
+Each baseline has one `run.sh` that prepares, trains and tests. Submit it from that folder
+(`cd <folder> && sbatch run.sh`):
+- 3-day `batch-short` jobs, V100s, 100 GB, 10 CPUs. Training still uses 2 GPUs, so the same job keeps those
+  2 GPUs for the test step.
 - `common/slurm_job.sh` activates the `segmentation` conda environment and runs `uv run <script>.py -c`.
+- Job logs go to `/vast/s222440401/segmentation/baseline/logs/`.
+- The older `prepare.sh` / `training.sh` / `test.sh` files are still there if a step has to be rerun alone.
 - Exit codes:
   - **75**: the job's time ran out after saving. The script queues itself again (at most 40 times), and the
     next job resumes.
@@ -66,16 +76,13 @@ Every step is a SLURM script in its folder. Submit it from that folder (`cd <fol
 - A watchdog ends a hung training with exit 75 when its log has not changed for 60 min (`--watchdog-min`).
 - On the Spark, the same scripts run with `-s` (DGX Spark paths). Run one GPU job at a time there.
 
-Launch order (later steps need the outputs of earlier ones):
+Launch (one file per baseline; later steps inside the job skip work that is already done):
 
-| step | jobs | needs |
-|---|---|---|
-| 1 | `sbatch prepare_nnunet.sh` (this folder) · `slord/prepare.sh` · `payer/prepare.sh` | the prepared scans; prepare_nnunet also reads TotalSegmentator's plans from its weights folder (`common/config.py` PATHS 'ts') |
-| 2 | `training.sh` in nnunet_resenc_l, mednext, swin_unetr, totalsegmentator (2 GPUs each) · `slord/training.sh` (2 GPUs) · `payer/training.sh` (1 GPU) | the prepare step of that model |
-| 2' | `totalsegmentator/zero_shot.sh` (1 GPU) | only TotalSegmentator's weights; can run at any time |
-| 3 | `test.sh` in each trained folder (1 GPU) | its training |
-| 4 | `slord/test.sh` | `mednext/test.sh` (it refines MedNeXt's level maps) |
-| 5 | `uv run evaluation/evaluate.py -c --compare` (no GPU) | the test jobs |
+| jobs | needs |
+|---|---|
+| `sbatch run.sh` in nnunet_resenc_l, mednext, swin_unetr, totalsegmentator, slord (2 GPUs) · `payer/run.sh` (1 GPU) | the prepared scans; nnU-Net models also read TotalSegmentator's weights |
+| `totalsegmentator/zero_shot.sh` (1 GPU) | only TotalSegmentator's weights; can run at any time |
+| `slord/run.sh` test step | MedNeXt level maps, so submit `slord/run.sh` again after `mednext/run.sh` if the first SLoRD job stopped at test |
 
 Each baseline folder has a `RUN.md` with its own steps in order: the commands, what each job needs, how to
 tell it is done, and what to do when a job stops. See [nnunet_resenc_l](nnunet_resenc_l/RUN.md),
@@ -83,9 +90,11 @@ tell it is done, and what to do when a job stops. See [nnunet_resenc_l](nnunet_r
 [slord](slord/RUN.md) and [payer](payer/RUN.md).
 
 The trainings are independent of each other and can run side by side.
-- Payer runs in its own uv environment, TensorFlow 2.15 (`payer/pyproject.toml`). Run `cd payer && uv sync`
-  once on a login node before its first job.
-- Every other model uses the project environment.
+- Payer runs in its own uv environment, TensorFlow 2.15 (`payer/pyproject.toml`). The cluster copy of that
+  environment is `/vast/s222440401/segmentation/baseline/payer_venv`. If it is missing, run this once on a login
+  node:
+  `cd payer && UV_CACHE_DIR=/vast/s222440401/.cache/uv UV_PROJECT_ENVIRONMENT=/vast/s222440401/segmentation/baseline/payer_venv uv sync`
+- Every other model uses the project environment (`/home/s222440401/project/.venv`).
 
 ## Disk (cluster, `<out>` = /vast/s222440401/segmentation/baseline)
 
@@ -116,18 +125,16 @@ Further checks:
 Not tested here:
 - DDP on 2 V100s.
 - TensorFlow on a GPU: the Spark has no CUDA build of TensorFlow 2.15.
-- **The cluster's torch build.** On the Spark, the project's pyproject.toml takes torch from the CUDA 13.0 index:
-  2.14.1+cu130 is built for sm_80 – sm_120 only (`torch.cuda.get_arch_list()`). CUDA 13 has no Volta support.
-  If the cluster resolves the same lock, no torch job can run on its V100s (sm_70), and training_original's
-  cluster jobs are affected the same way. Before the first job, run this on a V100 node:
+- **The cluster's torch build.** This cluster's project environment currently has torch 2.8.0+cu128. Before the
+  first job, run this on a V100 node (`srun` needs `--qos=interactive`; `batch-short` is for `sbatch` only):
 
   ```bash
   uv run python -c "import torch; print(torch.__version__, torch.cuda.get_arch_list())"
   ```
 
-  It must list `sm_70`. If it does not, the cluster needs a CUDA 12 build of torch that does. Without one, the
-  first training job fails within minutes with "no kernel image is available for execution on the device"
-  (exit 1, nothing queued). Payer is not affected: its own environment uses TensorFlow 2.15 with CUDA 12.2.
+  It must list `sm_70`. If it does not, the first training job fails within minutes with "no kernel image is
+  available for execution on the device" (exit 1, nothing queued). Payer is not affected: its own environment
+  uses TensorFlow 2.15 with CUDA 12.2.
 
 ## Files
 

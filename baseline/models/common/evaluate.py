@@ -14,6 +14,10 @@ VerSe challenge metrics (Sekuboyina et al., Med. Image Anal. 2021): Dice and Hau
 vertebra with the predicted mask of the same label (a missing label: Dice 0, no Hausdorff distance), identification
 (the centroid of the predicted mask of the same label is within 20 mm of the ground-truth centroid and is the
 closest predicted centroid to it) and the localisation distance of the identified label's centroid.
+
+RSNA2022: the most caudal ground-truth vertebra of each study is left out of every score. Those studies are
+cervical CT, and that last vertebra is usually cut by the field of view. Its voxels are treated as ignore bone, so
+a prediction there is neither required nor counted as an extra vertebra.
 """
 import csv
 import json
@@ -35,7 +39,14 @@ IGNORE = 255
 ID_MM = 20.0
 ORDER = [1, 2, 3, 4, 5, 6, 7] + list(range(8, 20)) + [28] + list(range(20, 26)) + [26]
 ANATOMY_ORDER = ('normal', 'L6', 'T13', '11T', 'L6+11T')
-RESULTS_DIR = os.path.join(C.MODELS_DIR, 'evaluation', 'results')
+RESULTS_DIR = os.path.join(C.MODELS_DIR, 'evaluation', 'results')  # Spark / code-tree default
+
+
+def results_root(paths=None):
+    """Score files: cluster writes under <out>/evaluation/results on /vast; Spark keeps the code tree."""
+    if paths and paths.get('eval'):
+        return os.path.join(paths['eval'], 'results')
+    return RESULTS_DIR
 
 
 def name(v):
@@ -114,6 +125,27 @@ def union_slices(a, b, shape, margin=2):
                  for x, y, n in zip(a, b, shape))
 
 
+def last_gt_level(gt):
+    """Most caudal ground-truth vertebra, by the VerSe order C1 .. T12, T13, L1 .. L6."""
+    levels = [int(v) for v in np.unique(gt) if v]
+    ranked = [v for v in levels if v in ORDER]
+    return max(ranked, key=ORDER.index) if ranked else None
+
+
+def drop_last_vertebra(gt, gcomp):
+    """Leave out the most caudal ground-truth vertebra. -> (gt, gcomp, dropped level or None).
+    The dropped voxels become ignore bone (component 255), so a prediction on them is not an extra vertebra."""
+    last = last_gt_level(gt)
+    if last is None:
+        return gt, gcomp, None
+    dropped = gt == last
+    gt = np.array(gt, copy=True)
+    gt[dropped] = 0
+    gcomp = np.zeros(gt.shape, np.uint8) if gcomp is None else np.array(gcomp, copy=True)
+    gcomp[dropped] = IGNORE
+    return gt, gcomp, last
+
+
 def score_scan(pred, gt, gcomp, info):
     """-> (per-vertebra rows, scan row). info: scan, anatomy, fov, release."""
     sl = bbox_slices(gt > 0, pred > 0, margin=2)
@@ -131,6 +163,8 @@ def score_scan(pred, gt, gcomp, info):
     g_cent = dict(zip(levels, np.array(ndimage.center_of_mass(gt > 0, gt, levels)).reshape(-1, 3) * spacing))
     p_cent = dict(zip(pred_labels, np.array(ndimage.center_of_mass(pred > 0, pred, pred_labels)).reshape(-1, 3)
                       * spacing)) if pred_labels else {}
+    dropped = info.pop('dropped_number', None)
+    id_cent = {k: v for k, v in p_cent.items() if k != dropped} if dropped else p_cent
     vrows = []
     for g in levels:
         gs = gobj[g - 1]
@@ -150,7 +184,7 @@ def score_scan(pred, gt, gcomp, info):
         dist, identified = np.nan, 0
         if g in p_cent:
             dist = float(np.linalg.norm(p_cent[g] - g_cent[g]))
-            closest = min(p_cent, key=lambda l: np.linalg.norm(p_cent[l] - g_cent[g]))
+            closest = min(id_cent, key=lambda l: np.linalg.norm(id_cent[l] - g_cent[g])) if id_cent else None
             identified = int(dist < ID_MM and closest == g)
         vrows.append(dict(**info, level=name(g), number=g, region=C.region(g), voxels=cnt, pred=name(p),
                           right=int(p == g), off_by=level_offset(p, g), share=round(float(share), 3),
@@ -164,6 +198,8 @@ def score_scan(pred, gt, gcomp, info):
                 **{k: (round(v, 4) if isinstance(v, float) else v) for k, v in w.items()},
                 gt=' '.join(r['level'] for r in vrows), pred=' '.join(r['pred'] for r in vrows),
                 labels=' '.join(name(l) for l in sorted(pred_labels, key=lambda l: ORDER.index(l) if l in ORDER else 99)))
+    if info.get('dropped'):
+        srow['dropped'] = info['dropped']
     return vrows, srow
 
 
@@ -237,7 +273,10 @@ def summary_md(title, test_set, vrows, srows, info):
          f'{len(srows)} scans, {len(vrows)} ground-truth vertebrae. {info}', '',
          f'Right = the predicted label on >= {MIN_SHARE:.0%} of the ground-truth vertebra is its level (else missed); '
          f'whole = label-blind Hungarian matching (detected: Dice >= {DETECT_DICE}); Dice / Hausdorff / id rate = '
-         f'VerSe challenge metrics (common/evaluate.py).', '', '| | |', '|---|---|']
+         f'VerSe challenge metrics (common/evaluate.py).'
+         + (' RSNA2022: the most caudal ground-truth vertebra of each study is left out of the scores.'
+            if test_set == 'rsna' else ''),
+         '', '| | |', '|---|---|']
     L += [f'| {k} | {v} |' for k, v in headline(vrows, srows).items()]
     for key, title_ in (('anatomy', 'anatomy'), ('fov', 'field of view'), ('release', 'release'),
                         ('region', 'region')):
@@ -268,8 +307,8 @@ def summary_md(title, test_set, vrows, srows, info):
     return '\n'.join(L) + '\n'
 
 
-def result_dir(name, checkpoint, test_set):
-    return os.path.join(RESULTS_DIR, name, checkpoint, test_set)
+def result_dir(name, checkpoint, test_set, paths=None):
+    return os.path.join(results_root(paths), name, checkpoint, test_set)
 
 
 def evaluate_set(paths, name, title, checkpoint, test_set, dataset, scans, pred_dir, limit=False):
@@ -289,11 +328,16 @@ def evaluate_set(paths, name, title, checkpoint, test_set, dataset, scans, pred_
             raise ValueError(f'{scan}: level map {pred.shape} vs ground truth {gt.shape}')
         gcomp = C.load_comp(dataset, scan, paths)
         info = scan_info(dataset, scan, [int(v) for v in np.unique(gt) if v], split_rows)
+        if dataset == 'rsna':
+            gt, gcomp, dropped = drop_last_vertebra(gt, gcomp)
+            if dropped is not None:
+                info['dropped'] = C.VERSE_NAME.get(int(dropped), str(int(dropped)))
+                info['dropped_number'] = dropped
         v, s = score_scan(pred, gt, gcomp, info)
         vrows += v
         if s is not None:
             srows.append(s)
-    out = result_dir(name, checkpoint, test_set)
+    out = result_dir(name, checkpoint, test_set, paths)
     if limit:
         out += '_limit'
     write_csv(os.path.join(out, 'per_vertebra.csv'), vrows)
@@ -306,7 +350,8 @@ def evaluate_set(paths, name, title, checkpoint, test_set, dataset, scans, pred_
                            read_csv(os.path.join(out, 'per_scan.csv')) if srows else [], note))
     with open(os.path.join(out, 'run.json'), 'w') as f:
         json.dump(dict(name=name, title=title, checkpoint=checkpoint, test_set=test_set, pred_dir=pred_dir,
-                       scored=len(srows), missing=missing, time=time.strftime('%Y-%m-%d %H:%M:%S')), f, indent=2)
+                       scored=len(srows), missing=missing, time=time.strftime('%Y-%m-%d %H:%M:%S'),
+                       drop_last_vertebra=dataset == 'rsna'), f, indent=2)
     print(f'{title} on {test_set}: {len(srows)} scans scored in {time.time() - t0:.0f} s -> {out}/summary.md',
           flush=True)
     return out
