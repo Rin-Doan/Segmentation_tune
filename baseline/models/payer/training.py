@@ -147,6 +147,10 @@ def train_stage(stage, paths, args, deadline, gpu):
     if final is None or int(final.rsplit('-', 1)[1]) != loop.max_iter:
         print(f'{stage}: no checkpoint of iteration {loop.max_iter} ({final})', flush=True)
         return 1
+    if not args.iters:      # the real run: keep the final weights of the stage in <out>/models_weight/payer/<stage>
+        for ext in ('.index', '.data-00000-of-00001'):
+            C.copy_weights(final + ext, os.path.join(C.weights_dir(paths, 'payer'), stage))
+        C.copy_weights(os.path.join(out, 'weights', 'checkpoint'), os.path.join(C.weights_dir(paths, 'payer'), stage))
     with open(D.done_file(paths, stage, args.iters), 'w') as f:
         json.dump(dict(stage=stage, max_iter=loop.max_iter, checkpoint=os.path.relpath(final, out),
                        time=time.strftime('%Y-%m-%d %H:%M:%S')), f, indent=2)

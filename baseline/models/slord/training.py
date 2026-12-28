@@ -203,6 +203,9 @@ def worker(rank, world, args, paths, deadline_end):
         scaler = torch.cuda.amp.GradScaler(enabled=device.type == 'cuda')
     start, best, history = 0, float('inf'), []
     latest = os.path.join(out, 'checkpoint_latest.pth')
+    if rank == 0:
+        for name in ('checkpoint_best.pth', 'checkpoint_final.pth'):     # saved by an earlier job
+            C.copy_weights(os.path.join(out, name), C.weights_dir(paths, 'slord'))
     if os.path.exists(latest):
         ck = torch.load(latest, map_location=device, weights_only=False)
         model.load_state_dict(ck['model'])
@@ -271,9 +274,11 @@ def worker(rank, world, args, paths, deadline_end):
             if is_best:
                 save(dict(model=model.state_dict(), epoch=epoch + 1, k=k, patch=D.PATCH, val=row),
                      os.path.join(out, 'checkpoint_best.pth'))
+                C.copy_weights(os.path.join(out, 'checkpoint_best.pth'), C.weights_dir(paths, 'slord'))
             if last:
                 save(dict(model=model.state_dict(), epoch=epoch + 1, k=k, patch=D.PATCH, val=row),
                      os.path.join(out, 'checkpoint_final.pth'))
+                C.copy_weights(os.path.join(out, 'checkpoint_final.pth'), C.weights_dir(paths, 'slord'))
             with open(os.path.join(out, 'history.json'), 'w') as f:
                 json.dump(history, f, indent=1)
             log(out, ' '.join(f'{a}={b:.4g}' if isinstance(b, float) else f'{a}={b}' for a, b in row.items())

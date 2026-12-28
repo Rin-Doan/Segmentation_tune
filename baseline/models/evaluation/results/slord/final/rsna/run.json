@@ -1,0 +1,11 @@
+{
+  "name": "slord",
+  "title": "SLoRD (MedNeXt L coarse)",
+  "checkpoint": "final",
+  "test_set": "rsna",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/slord/final/rsna",
+  "scored": 87,
+  "missing": [],
+  "time": "2026-12-24 04:43:50",
+  "drop_last_vertebra": true
+}

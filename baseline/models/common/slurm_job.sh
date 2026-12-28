@@ -44,6 +44,7 @@ begin_job() {
     source activate
     conda activate segmentation
     export PYTHONUNBUFFERED=1
+    export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
     JOB_START=$(date +%s)
     if [ -n "${SLURM_JOB_END_TIME:-}" ]; then
         JOB_BUDGET_H=$(python -c "import time; print(max(0.5, round((${SLURM_JOB_END_TIME} - time.time()) / 3600.0 - 1.0, 3)))")

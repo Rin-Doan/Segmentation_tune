@@ -1,0 +1,11 @@
+{
+  "name": "swin_unetr",
+  "title": "Swin UNETR",
+  "checkpoint": "final",
+  "test_set": "rsna",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/swin_unetr/final/rsna",
+  "scored": 87,
+  "missing": [],
+  "time": "2026-12-23 13:48:37",
+  "drop_last_vertebra": true
+}

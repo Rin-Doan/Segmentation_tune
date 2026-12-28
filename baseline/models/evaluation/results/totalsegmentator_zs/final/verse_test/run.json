@@ -1,0 +1,10 @@
+{
+  "name": "totalsegmentator_zs",
+  "title": "TotalSegmentator, zero-shot",
+  "checkpoint": "final",
+  "test_set": "verse_test",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/totalsegmentator_zs/final/verse_test",
+  "scored": 113,
+  "missing": [],
+  "time": "2026-12-20 05:11:47"
+}

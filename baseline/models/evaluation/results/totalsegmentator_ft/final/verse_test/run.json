@@ -1,0 +1,10 @@
+{
+  "name": "totalsegmentator_ft",
+  "title": "TotalSegmentator, fine-tuned",
+  "checkpoint": "final",
+  "test_set": "verse_test",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/totalsegmentator_ft/final/verse_test",
+  "scored": 113,
+  "missing": [],
+  "time": "2026-12-21 10:15:21"
+}

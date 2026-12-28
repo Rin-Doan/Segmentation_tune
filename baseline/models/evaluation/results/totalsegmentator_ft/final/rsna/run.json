@@ -1,0 +1,11 @@
+{
+  "name": "totalsegmentator_ft",
+  "title": "TotalSegmentator, fine-tuned",
+  "checkpoint": "final",
+  "test_set": "rsna",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/totalsegmentator_ft/final/rsna",
+  "scored": 87,
+  "missing": [],
+  "time": "2026-12-22 14:09:19",
+  "drop_last_vertebra": true
+}

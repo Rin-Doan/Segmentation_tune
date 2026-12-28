@@ -101,6 +101,19 @@ def _lerp_axis(p, s, axis, base):
     return p.index_select(axis, i0) * (1 - w) + p.index_select(axis, i1) * w
 
 
+MIN_CORE = 64           # rows of a slab that are kept (the slab itself = core + a margin of half a patch on each side)
+
+
+def _argmax_rows(logits, chunk_voxels=2 ** 25):
+    """logits (C, z, y, x) -> class of the most likely channel (uint8, (z, y, x)), a few rows at a time:
+    logits.argmax(0) would allocate an int64 copy of the whole slab (3.8 GB and more on the largest scans)."""
+    out = torch.empty(logits.shape[1:], dtype=torch.uint8, device=logits.device)
+    step = max(1, chunk_voxels // max(1, logits.shape[2] * logits.shape[3]))
+    for r in range(0, logits.shape[1], step):
+        out[r:r + step] = logits[:, r:r + step].argmax(0).to(torch.uint8)
+    return out
+
+
 @torch.inference_mode()
 def predict_labels(model, ct_ipl, slab_gb=4.0, chunk_voxels=2 ** 24):
     """CT (I, P, L) at 0.7 mm -> class labels (uint8, model classes) on the same grid."""
@@ -118,7 +131,10 @@ def predict_labels(model, ct_ipl, slab_gb=4.0, chunk_voxels=2 ** 24):
     patch = list(cm.patch_size)
     margin = patch[0] // 2
     per_row = C_ * net_shape[1] * net_shape[2] * 2                   # fp16 logits of one slice
-    core = max(patch[0], int(slab_gb * 2 ** 30 // per_row) - 2 * margin)
+    # Rows of one slab that fit slab_gb. The core never goes below MIN_CORE: the old minimum (one patch, 256 rows
+    # + 2 x 128 margin) made 12.7 GB of fp16 logits on the largest scans, which together with nnU-Net's own
+    # buffers filled a 32 GB GPU (CUDA OOM, or a very slow fallback to the CPU).
+    core = max(MIN_CORE, int(slab_gb * 2 ** 30 // per_row) - 2 * margin)
     zs_nat = _src(nat_shape[0], net_shape[0], 0, nat_shape[0], torch.device('cpu')).numpy()
     for a in range(0, net_shape[0], core):
         b = min(net_shape[0], a + core)
@@ -126,8 +142,8 @@ def predict_labels(model, ct_ipl, slab_gb=4.0, chunk_voxels=2 ** 24):
         logits = model.pred.predict_sliding_window_return_logits(data[:, ea:eb])    # (C, eb-ea, y, x) fp16
         logits = logits.to(dev) if dev.type == 'cuda' else logits
         if same:
-            lab = logits[:, a - ea:b - ea].argmax(0)
-            out[a:b] = lab.to(torch.uint8).cpu().numpy()
+            lab = _argmax_rows(logits[:, a - ea:b - ea])
+            out[a:b] = lab.cpu().numpy()
             del logits, lab
             continue
         rows = np.nonzero((zs_nat >= a) & ((zs_nat < b) | (b == net_shape[0])))[0]
@@ -136,7 +152,7 @@ def predict_labels(model, ct_ipl, slab_gb=4.0, chunk_voxels=2 ** 24):
         A, B = int(rows[0]), int(rows[-1]) + 1
         zlo, zhi = int(np.floor(zs_nat[A])), min(net_shape[0] - 1, int(np.floor(zs_nat[B - 1])) + 1)
         sub = logits[:, zlo - ea:zhi - ea + 1]
-        bone = sub.argmax(0) > 0
+        bone = _argmax_rows(sub) > 0
         if not bool(bone.any()):
             del logits, sub, bone
             continue
@@ -159,7 +175,7 @@ def predict_labels(model, ct_ipl, slab_gb=4.0, chunk_voxels=2 ** 24):
             p = _lerp_axis(prob, sz, 1, zlo)
             p = _lerp_axis(p, sy, 2, ylo)
             p = _lerp_axis(p, sx, 3, xlo)
-            out[r0:r1, ja:jb, ka:kb] = p.argmax(0).to(torch.uint8).cpu().numpy()
+            out[r0:r1, ja:jb, ka:kb] = _argmax_rows(p).cpu().numpy()
             del p
         del prob
     full = np.zeros(tuple(int(v) for v in props['shape_before_cropping']), np.uint8)

@@ -91,6 +91,9 @@ def main(model, argv=None):
     S.set_env(paths, args.da_workers or max(2, C.n_cpus() // n_gpu - 1))
     S.require_ready(spec['plans'])
     out = os.path.join(S.results_dir(model), 'fold_0')
+    os.environ['BASELINE_WEIGHTS_DIR'] = C.weights_dir(paths, model)
+    for name in ('checkpoint_best.pth', 'checkpoint_final.pth'):     # saved by an earlier job
+        C.copy_weights(os.path.join(out, name), C.weights_dir(paths, model))
     if os.path.exists(os.path.join(out, 'checkpoint_final.pth')):
         print(f'{spec["title"]}: finished ({out}/checkpoint_final.pth)', flush=True)
         return 0

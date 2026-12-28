@@ -5,6 +5,7 @@ only the job handling differs:
   - stops cleanly before the job's deadline (environment BASELINE_DEADLINE, unix time, set by
     common/nnunet_train.py): saves checkpoint_latest and returns; the launcher exits 75 and training.sh queues the
     next job, which resumes from checkpoint_latest,
+  - every new checkpoint_best and the checkpoint_final are also copied to $BASELINE_WEIGHTS_DIR (<out>/models_weight/<model>),
   - no torch.compile unless nnUNet_compile is set (V100s, MedNeXt's gradient checkpointing),
   - BASELINE_EPOCHS / BASELINE_ITERS (smoke tests only) shorten the training.
 nnU-Net's final validation (perform_actual_validation) is not run by the launcher: the baselines are tested by
@@ -52,6 +53,13 @@ class nnUNetTrainerBaseline(nnUNetTrainer):
         tmp = filename + '.tmp'
         super().save_checkpoint(tmp)
         os.replace(tmp, filename)
+        dest = os.environ.get('BASELINE_WEIGHTS_DIR')       # <out>/models_weight/<model>, set by nnunet_train.py
+        name = os.path.basename(filename)
+        if dest and name in ('checkpoint_best.pth', 'checkpoint_final.pth'):
+            import shutil
+            os.makedirs(dest, exist_ok=True)
+            shutil.copyfile(filename, os.path.join(dest, name + '.tmp'))
+            os.replace(os.path.join(dest, name + '.tmp'), os.path.join(dest, name))
 
     # ------------------------------------------------------------------------------------------- job time
     def _out_of_time(self) -> bool:

@@ -23,6 +23,7 @@ def main():
     if not os.path.exists(os.path.join(paths['ts'], 'fold_0', 'checkpoint_final.pth')):
         print(f'TotalSegmentator weights missing in {paths["ts"]}', flush=True)
         return C.EXIT_STOP
+    C.copy_weights(os.path.join(paths['ts'], 'fold_0', 'checkpoint_final.pth'), C.weights_dir(paths, NAME))
     model = P.load_totalsegmentator(paths, args.device)
     print(f'{TITLE}: {model.info()}', flush=True)
     return P.run_sets(NAME, TITLE, model, args, paths, deadline, 'final')

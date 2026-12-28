@@ -1,0 +1,11 @@
+{
+  "name": "mednext_l_k3",
+  "title": "MedNeXt L (kernel 3)",
+  "checkpoint": "final",
+  "test_set": "rsna",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/mednext_l_k3/final/rsna",
+  "scored": 87,
+  "missing": [],
+  "time": "2026-12-24 02:12:21",
+  "drop_last_vertebra": true
+}

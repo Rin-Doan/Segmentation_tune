@@ -76,6 +76,34 @@ def region(v):
     return 'C' if v <= 7 else 'T' if v <= 19 or v == 28 else 'L' if v <= 25 else 'S'
 
 
+# ----------------------------------------------------------------------------------------------- saved weights
+# The best weights of every trained baseline are also gathered in one place: <out>/models_weight/<model>/ (cluster:
+# /vast/s222440401/segmentation/baseline/models_weight) -- checkpoint_best.pth and checkpoint_final.pth; Payer: the
+# final checkpoints of its three stages (the authors pick no best: the last iteration is their model);
+# totalsegmentator_zs: the pre-trained Dataset292 checkpoint it uses. The training scripts update them whenever a
+# checkpoint is saved, and at the start of a job (so a run that finished earlier is synced too).
+def weights_dir(paths, model):
+    return os.path.join(paths['out'], 'models_weight', model)
+
+
+def copy_weights(src, dest_dir, name=None):
+    """Copy a weights file into dest_dir (atomically: a temporary file, then a rename). Skipped when the copy has
+    the same size and is not older. -> True when copied."""
+    import shutil
+    if not os.path.exists(src):
+        return False
+    os.makedirs(dest_dir, exist_ok=True)
+    dst = os.path.join(dest_dir, name or os.path.basename(src))
+    if (os.path.exists(dst) and os.path.getsize(dst) == os.path.getsize(src)
+            and os.path.getmtime(dst) >= os.path.getmtime(src)):
+        return False
+    tmp = dst + '.tmp'
+    shutil.copyfile(src, tmp)
+    os.replace(tmp, dst)
+    print(f'weights copied: {src} -> {dst}', flush=True)
+    return True
+
+
 # ----------------------------------------------------------------------------------------------- arguments
 def add_location_args(parser):
     loc = parser.add_mutually_exclusive_group()

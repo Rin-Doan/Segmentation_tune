@@ -1,0 +1,11 @@
+{
+  "name": "mednext_l_k3",
+  "title": "MedNeXt L (kernel 3)",
+  "checkpoint": "final",
+  "test_set": "verse_test",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/mednext_l_k3/final/verse_test",
+  "scored": 113,
+  "missing": [],
+  "time": "2026-12-24 01:26:31",
+  "drop_last_vertebra": false
+}

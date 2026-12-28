@@ -1,0 +1,11 @@
+{
+  "name": "payer",
+  "title": "Payer et al. 2020",
+  "checkpoint": "final",
+  "test_set": "rsna",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/payer/final/rsna",
+  "scored": 87,
+  "missing": [],
+  "time": "2026-12-22 14:11:09",
+  "drop_last_vertebra": true
+}

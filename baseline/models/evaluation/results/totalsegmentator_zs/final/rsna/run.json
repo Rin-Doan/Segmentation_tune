@@ -1,0 +1,11 @@
+{
+  "name": "totalsegmentator_zs",
+  "title": "TotalSegmentator, zero-shot",
+  "checkpoint": "final",
+  "test_set": "rsna",
+  "pred_dir": "/vast/s222440401/segmentation/baseline/predictions/totalsegmentator_zs/final/rsna",
+  "scored": 87,
+  "missing": [],
+  "time": "2026-12-22 14:07:27",
+  "drop_last_vertebra": true
+}
